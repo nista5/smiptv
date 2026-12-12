@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:27 PM 12-12-2026",
-  "total_matches": 130,
+  "last_update_time": "09:45:22 PM 12-12-2026",
+  "total_matches": 128,
   "live_match": 21,
   "upcoming_match": 107,
-  "ended_match": 2,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -2205,40 +2205,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_cf1a3ad985ad"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Benetton Treviso Vs Lyon Olympique Universitaire",
-      "eventInfo": {
-        "teamA": "Benetton Treviso",
-        "teamB": "Lyon Olympique Universitaire",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/52812/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_3b887c06ee05"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Sharks Vs Scarlets",
-      "eventInfo": {
-        "teamA": "Sharks",
-        "teamB": "Scarlets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4187/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4205/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_7ff3f1a78b93"
     },
     {
       "status": "UPCOMING",
