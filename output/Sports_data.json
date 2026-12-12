@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:30 PM 12-12-2026",
-  "total_matches": 168,
-  "live_match": 30,
-  "upcoming_match": 133,
-  "ended_match": 5,
+  "last_update_time": "05:15:25 PM 12-12-2026",
+  "total_matches": 163,
+  "live_match": 27,
+  "upcoming_match": 130,
+  "ended_match": 6,
   "matches": [
     {
       "status": "LIVE",
@@ -69,102 +69,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Snooker",
-      "event_name": "SNOOKER Vs SNOOKER",
-      "eventInfo": {
-        "teamA": "SNOOKER",
-        "teamB": "SNOOKER",
-        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "eventName": "Shoot Out 2026",
-        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "startTime": "12/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "EUROSPORT EN - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
-          "drm_key": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae"
-        },
-        {
-          "channel_name": "EUROSPORT CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_38767554414b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Ettifaq Vs Al-Hazem",
-      "eventInfo": {
-        "teamA": "Al-Ettifaq",
-        "teamB": "Al-Hazem",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "12/12/2026 08:25:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_e041b485235d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "1. FC Köln Vs RB Leipzig",
-      "eventInfo": {
-        "teamA": "1. FC Köln",
-        "teamB": "RB Leipzig",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "12/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTV BR - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8513636d6bdc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Borussia Dortmund Vs FC Augsburg",
-      "eventInfo": {
-        "teamA": "Borussia Dortmund",
-        "teamB": "FC Augsburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "12/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_663c0e1eb2fd"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "ILT T20 Vs ILT T20",
       "eventInfo": {
@@ -217,60 +121,6 @@
       ],
       "isHot": false,
       "id": "evt_60143c17cc46"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "SC Paderborn 07 Vs SV 07 Elversberg",
-      "eventInfo": {
-        "teamA": "SC Paderborn 07",
-        "teamB": "SV 07 Elversberg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "12/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugx0gqs3ns/out/v1/917d2afe9b614b59b1115548aecd5318/cenc.mpd",
-          "drm_key": "f79edcc2a15508b2491458b19894eb04:30aaf496d208fbbce64fbcf944055bc8"
-        },
-        {
-          "channel_name": "HD",
-          "stream_url": "https://hlsdemo2.furcaloid.com/live/00588112.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ebf16f1ecd2e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "VfB Stuttgart Vs 1. FC Union Berlin",
-      "eventInfo": {
-        "teamA": "VfB Stuttgart",
-        "teamB": "1. FC Union Berlin",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "12/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd",
-          "drm_key": "62803ceea31d438a90cdfda7a9b6d9ca:0a1762acc30eba2f22890e838c8ce455"
-        },
-        {
-          "channel_name": "HD",
-          "stream_url": "https://hlsdemo2.furcaloid.com/live/00588119.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_de7826b94682"
     },
     {
       "status": "LIVE",
@@ -745,23 +595,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Sports",
-      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
-      "eventInfo": {
-        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "startTime": "10:20 AM BDT"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_fcd750f543fe"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Lecce Vs Sassuolo",
       "eventInfo": {
@@ -778,7 +611,7 @@
       "id": "evt_d48e1959e045"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Palmeiras Vs Mamelodi Sundowns",
       "eventInfo": {
@@ -795,7 +628,7 @@
       "id": "evt_1c5d939a9697"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Switzerland Vs Czechia",
       "eventInfo": {
@@ -810,6 +643,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_f3427745f02e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "10:20 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fcd750f543fe"
     },
     {
       "status": "UPCOMING",
@@ -2937,121 +2787,153 @@
     },
     {
       "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Fidelity ADT Lions Vs Stade Toulousain",
+      "Category": "Snooker",
+      "event_name": "SNOOKER Vs SNOOKER",
       "eventInfo": {
-        "teamA": "Fidelity ADT Lions",
-        "teamB": "Stade Toulousain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4184/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4217/image",
-        "eventName": "European Rugby Champions Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/401/image/dark",
+        "teamA": "SNOOKER",
+        "teamB": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "eventName": "Shoot Out 2026",
+        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
         "startTime": "12/12/2026 07:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "PREMIER RUGBY AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd",
-          "drm_key": "941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fecfb761cc99"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Ospreys Vs Harlequin FC",
-      "eventInfo": {
-        "teamA": "Ospreys",
-        "teamB": "Harlequin FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4201/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 07:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
         {
-          "channel_name": "PREMIER SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_10348e8e93d7"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Ulster Rugby Vs Aviron Bayonnais",
-      "eventInfo": {
-        "teamA": "Ulster Rugby",
-        "teamB": "Aviron Bayonnais",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5748/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 07:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
+          "drm_key": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae"
+        },
         {
-          "channel_name": "PREMIER SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_165d08083803"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Cagliari Vs Venezia",
-      "eventInfo": {
-        "teamA": "Cagliari",
-        "teamB": "Venezia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "12/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Sport CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "isHot": false,
-      "id": "evt_339552a87ff4"
+      "id": "evt_38767554414b"
     },
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Inter Kashi FC Vs NorthEast United FC",
+      "event_name": "Al-Ettifaq Vs Al-Hazem",
       "eventInfo": {
-        "teamA": "Inter Kashi FC",
-        "teamB": "NorthEast United FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "12/12/2026 08:00:00 PM"
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Hazem",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "12/12/2026 08:25:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_e041b485235d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "1. FC Köln Vs RB Leipzig",
+      "eventInfo": {
+        "teamA": "1. FC Köln",
+        "teamB": "RB Leipzig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2671/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "12/12/2026 08:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
-        },
-        {
-          "channel_name": "SONYLIV HIN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
+          "channel_name": "SPORTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
         }
       ],
       "isHot": false,
-      "id": "evt_2c71019bb024"
+      "id": "evt_8513636d6bdc"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Borussia Dortmund Vs FC Augsburg",
+      "eventInfo": {
+        "teamA": "Borussia Dortmund",
+        "teamB": "FC Augsburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "12/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_663c0e1eb2fd"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "SC Paderborn 07 Vs SV 07 Elversberg",
+      "eventInfo": {
+        "teamA": "SC Paderborn 07",
+        "teamB": "SV 07 Elversberg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2561/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2598/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "12/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugx0gqs3ns/out/v1/917d2afe9b614b59b1115548aecd5318/cenc.mpd",
+          "drm_key": "f79edcc2a15508b2491458b19894eb04:30aaf496d208fbbce64fbcf944055bc8"
+        },
+        {
+          "channel_name": "HD",
+          "stream_url": "https://hlsdemo2.furcaloid.com/live/00588112.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ebf16f1ecd2e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "VfB Stuttgart Vs 1. FC Union Berlin",
+      "eventInfo": {
+        "teamA": "VfB Stuttgart",
+        "teamB": "1. FC Union Berlin",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2547/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "12/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd",
+          "drm_key": "62803ceea31d438a90cdfda7a9b6d9ca:0a1762acc30eba2f22890e838c8ce455"
+        },
+        {
+          "channel_name": "HD",
+          "stream_url": "https://hlsdemo2.furcaloid.com/live/00588119.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_de7826b94682"
     },
     {
       "status": "UPCOMING",
