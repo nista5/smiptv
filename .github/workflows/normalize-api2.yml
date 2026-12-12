@@ -1,9 +1,6 @@
 name: Normalize API2
 
 on:
-  schedule:
-    # প্রতি ১৫ মিনিটে (UTC) — Bangladesh time-এ ৩ মিনিট offset
-    - cron: "*/15 * * * *"
   workflow_dispatch:       # manual trigger-এর জন্য
   push:
     branches: [main]
