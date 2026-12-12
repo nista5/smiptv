@@ -9,7 +9,7 @@ Output    : output/Sports_data.json  (master format, DD/MM/YYYY, id assigned, dr
   1. startTime: "YYYY-MM-DD HH:MM:SS AM/PM" → "DD/MM/YYYY HH:MM:SS AM/PM"
   2. streams: kid/key → drm_key ("kid:key"), kid/key removed
   3. id: missing হলে hash-based evt_xxxxxxxxxxxx assign
-  4. placeholder event (teamA == teamB) বাদ
+  4. placeholder event (teamA == teamB) — বাদ দেওয়া হয় না (raw API2-র মতো রাখা হয়)
   5. id-based + identity-based dedup (একই match একবারই থাকবে)
   6. telegram_channel / owner: master-এর নিজের value দিয়ে replace
   7. ended_match field যোগ (count)
@@ -105,7 +105,11 @@ def join_kid_key(kid, key):
 
 
 def is_placeholder(match):
-    """teamA == teamB হলে placeholder, বাদ দাও।"""
+    """teamA == teamB হলে placeholder।
+
+    ⚠️ এই function রয়ে গেছে কিন্তু main()-এ call হচ্ছে না।
+    ভবিষ্যতে placeholder বাদ দিতে চাইলে main()-এ call করতে পারবেন।
+    """
     info = match.get("eventInfo", {}) or {}
     ta = normalize_team_name(info.get("teamA", ""))
     tb = normalize_team_name(info.get("teamB", ""))
@@ -212,7 +216,7 @@ def normalize_match(match):
 
 
 # ============================================================
-# DEDUP (NEW)
+# DEDUP
 # ============================================================
 
 def dedup_normalized(matches):
@@ -285,21 +289,17 @@ def main():
         raw_matches = data.get("matches", []) if isinstance(data, dict) else []
         print(f"  Raw matches: {len(raw_matches)}")
 
+        # ✅ is_placeholder() check বাদ দেওয়া হয়েছে — সব match রাখা হবে
         normalized = []
-        skipped_placeholder = 0
         for m in raw_matches:
             n = normalize_match(m)
             if n is None:
                 continue
-            if is_placeholder(n):
-                skipped_placeholder += 1
-                continue
             normalized.append(n)
 
         print(f"[NORMALIZE] Kept: {len(normalized)}")
-        print(f"[NORMALIZE] Placeholder (teamA==teamB) skipped: {skipped_placeholder}")
 
-        # ---------- DEDUP (NEW) ----------
+        # ---------- DEDUP ----------
         before_dedup = len(normalized)
         normalized = dedup_normalized(normalized)
         removed = before_dedup - len(normalized)
