@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:30:26 PM 12-12-2026",
-  "total_matches": 136,
-  "live_match": 21,
+  "last_update_time": "08:45:27 PM 12-12-2026",
+  "total_matches": 131,
+  "live_match": 20,
   "upcoming_match": 110,
-  "ended_match": 5,
+  "ended_match": 1,
   "matches": [
     {
       "status": "LIVE",
@@ -268,23 +268,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_d4d31e39a6d9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "CS Marítimo Vs Rio Ave",
-      "eventInfo": {
-        "teamA": "CS Marítimo",
-        "teamB": "Rio Ave",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3007/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "13/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_52d41dffff53"
     },
     {
       "status": "LIVE",
@@ -2260,87 +2243,19 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Al-Nassr Vs Al-Shabab",
+      "event_name": "CS Marítimo Vs Rio Ave",
       "eventInfo": {
-        "teamA": "Al-Nassr",
-        "teamB": "Al-Shabab",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
+        "teamA": "CS Marítimo",
+        "teamB": "Rio Ave",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3007/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "13/12/2026 12:00:00 AM"
       },
       "streams": [],
       "isHot": false,
-      "id": "evt_c19eb2ae950b"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Borussia M'gladbach Vs Eintracht Frankfurt",
-      "eventInfo": {
-        "teamA": "Borussia M'gladbach",
-        "teamB": "Eintracht Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2527/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_152118896d7c"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Málaga CF Vs FC Barcelona",
-      "eventInfo": {
-        "teamA": "Málaga CF",
-        "teamB": "FC Barcelona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_a44b56805756"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Manchester City Vs Chelsea",
-      "eventInfo": {
-        "teamA": "Manchester City",
-        "teamB": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_a5ccc84fb792"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Real Oviedo Vs Real Sociedad B",
-      "eventInfo": {
-        "teamA": "Real Oviedo",
-        "teamB": "Real Sociedad B",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2851/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "12/12/2026 11:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_ef0266bd5f68"
+      "id": "evt_52d41dffff53"
     },
     {
       "status": "UPCOMING",
