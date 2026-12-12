@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:20:01 PM 12-12-2026",
-  "total_matches": 160,
+  "last_update_time": "04:28:17 PM 12-12-2026",
+  "total_matches": 152,
   "live_match": 27,
-  "upcoming_match": 133,
+  "upcoming_match": 125,
   "ended_match": 0,
   "matches": [
     {
@@ -1823,23 +1823,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Crystal Palace Vs Manchester City",
-      "eventInfo": {
-        "teamA": "Crystal Palace",
-        "teamB": "Manchester City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/234204/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/142658/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "13/12/2026 06:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_f1d1af948194"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Manchester United Vs Brighton",
       "eventInfo": {
         "teamA": "Manchester United",
@@ -1853,40 +1836,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_9fc07da7edeb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Manchester United Vs Brighton",
-      "eventInfo": {
-        "teamA": "Manchester United",
-        "teamB": "Brighton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/266376/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "13/12/2026 06:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9fc07da7edeb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "St. Johnstone Vs Rangers",
-      "eventInfo": {
-        "teamA": "St. Johnstone",
-        "teamB": "Rangers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2348/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "13/12/2026 06:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_b9c9b5645d1c"
     },
     {
       "status": "UPCOMING",
@@ -1921,23 +1870,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_0d97c0b04084"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs Bangladesh",
-      "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "Bangladesh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "startTime": "13/12/2026 06:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_145913b89abb"
     },
     {
       "status": "UPCOMING",
@@ -2027,23 +1959,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Çaykur Rizespor Vs Başakşehir FK",
-      "eventInfo": {
-        "teamA": "Çaykur Rizespor",
-        "teamB": "Başakşehir FK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3086/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "13/12/2026 07:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_e77e6013e9a5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Eibar Vs Sporting Gijón",
       "eventInfo": {
         "teamA": "Eibar",
@@ -2057,40 +1972,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_94cd1c8e6c9f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Eibar Vs Sporting Gijón",
-      "eventInfo": {
-        "teamA": "Eibar",
-        "teamB": "Sporting Gijón",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "13/12/2026 07:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_94cd1c8e6c9f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Göztepe Vs Konyaspor",
-      "eventInfo": {
-        "teamA": "Göztepe",
-        "teamB": "Konyaspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3085/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "13/12/2026 07:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9799b54476a9"
     },
     {
       "status": "UPCOMING",
@@ -2125,23 +2006,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_803545e1ece8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Groningen Vs Feyenoord",
-      "eventInfo": {
-        "teamA": "FC Groningen",
-        "teamB": "Feyenoord",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2951/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2959/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "13/12/2026 07:30:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_560a63cc0c27"
     },
     {
       "status": "UPCOMING",
