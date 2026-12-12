@@ -10,8 +10,9 @@ Output    : output/Sports_data.json  (master format, DD/MM/YYYY, id assigned, dr
   2. streams: kid/key → drm_key ("kid:key"), kid/key removed
   3. id: missing হলে hash-based evt_xxxxxxxxxxxx assign
   4. placeholder event (teamA == teamB) বাদ
-  5. telegram_channel / owner: master-এর নিজের value দিয়ে replace
-  6. ended_match field যোগ (count)
+  5. id-based + identity-based dedup (একই match একবারই থাকবে)
+  6. telegram_channel / owner: master-এর নিজের value দিয়ে replace
+  7. ended_match field যোগ (count)
 """
 
 import hashlib
@@ -131,6 +132,24 @@ def normalize_start_time(raw):
     return s  # unparseable, as-is
 
 
+def _match_identity(m):
+    """normalized match থেকে identity (category + team_pair + date)।"""
+    info = m.get("eventInfo", {}) or {}
+    ta = normalize_team_name(info.get("teamA", ""))
+    tb = normalize_team_name(info.get("teamB", ""))
+    date_part = ""
+    start = str(info.get("startTime", "")).strip()
+    if start:
+        first = start.split(" ")[0] if " " in start else start
+        if re.match(r"^\d{1,2}/\d{1,2}/\d{4}$", first):
+            date_part = first
+        else:
+            date_part = first[:10]
+    category = normalize_text(m.get("Category", ""))
+    team_pair = tuple(sorted([ta, tb]))
+    return (category, team_pair, date_part)
+
+
 # ============================================================
 # NORMALIZE ONE MATCH
 # ============================================================
@@ -193,6 +212,62 @@ def normalize_match(match):
 
 
 # ============================================================
+# DEDUP (NEW)
+# ============================================================
+
+def dedup_normalized(matches):
+    """Normalized list-এ dedup — id-based + identity-based।
+
+    - একই `id` থাকলে merge (সবচেয়ে নির্ভরযোগ্য)
+    - না থাকলে identity (category + team_pair + date) দিয়ে merge
+    - stream URL আলাদা হলে append, একই হলে metadata enrich
+    - status: prefer LIVE > UPCOMING > ENDED
+    """
+    by_id = {}
+    by_key = {}
+    result = []
+
+    status_rank = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
+
+    for m in matches:
+        mid = str(m.get("id", "")).strip()
+
+        # ---------- ১. id দিয়ে চেক ----------
+        if mid and mid in by_id:
+            existing = by_id[mid]
+            existing_urls = {s.get("stream_url") for s in existing.get("streams", [])}
+            for s in m.get("streams", []):
+                if s.get("stream_url") not in existing_urls:
+                    existing["streams"].append(s)
+                    existing_urls.add(s.get("stream_url"))
+            existing["isHot"] = bool(existing.get("isHot") or m.get("isHot"))
+            if status_rank.get(m.get("status"), 3) < status_rank.get(existing.get("status"), 3):
+                existing["status"] = m["status"]
+            continue
+
+        # ---------- ২. identity দিয়ে চেক ----------
+        key = _match_identity(m)
+        if key[1][0] or key[1][1]:  # team pair আছে
+            if key in by_key:
+                existing = by_key[key]
+                existing_urls = {s.get("stream_url") for s in existing.get("streams", [])}
+                for s in m.get("streams", []):
+                    if s.get("stream_url") not in existing_urls:
+                        existing["streams"].append(s)
+                        existing_urls.add(s.get("stream_url"))
+                existing["isHot"] = bool(existing.get("isHot") or m.get("isHot"))
+                if status_rank.get(m.get("status"), 3) < status_rank.get(existing.get("status"), 3):
+                    existing["status"] = m["status"]
+                continue
+
+        by_id[mid] = m
+        by_key[key] = m
+        result.append(m)
+
+    return result
+
+
+# ============================================================
 # MAIN
 # ============================================================
 
@@ -223,6 +298,12 @@ def main():
 
         print(f"[NORMALIZE] Kept: {len(normalized)}")
         print(f"[NORMALIZE] Placeholder (teamA==teamB) skipped: {skipped_placeholder}")
+
+        # ---------- DEDUP (NEW) ----------
+        before_dedup = len(normalized)
+        normalized = dedup_normalized(normalized)
+        removed = before_dedup - len(normalized)
+        print(f"[DEDUP] {before_dedup} -> {len(normalized)} (removed {removed})")
 
         # status counts
         live = sum(1 for m in normalized if m.get("status") == "LIVE")
