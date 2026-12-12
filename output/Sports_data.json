@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:30 PM 12-12-2026",
-  "total_matches": 72,
+  "last_update_time": "11:45:20 PM 12-12-2026",
+  "total_matches": 71,
   "live_match": 3,
   "upcoming_match": 68,
-  "ended_match": 1,
+  "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
@@ -1135,28 +1135,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_a21b10ab40cc"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Gil Vicente Vs Sporting CP",
-      "eventInfo": {
-        "teamA": "Gil Vicente",
-        "teamB": "Sporting CP",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "13/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b9f7b7d117bb"
     },
     {
       "status": "UPCOMING",
