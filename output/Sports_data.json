@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:25 PM 12-12-2026",
-  "total_matches": 152,
-  "live_match": 27,
-  "upcoming_match": 125,
-  "ended_match": 0,
+  "last_update_time": "04:32:06 PM 12-12-2026",
+  "total_matches": 168,
+  "live_match": 30,
+  "upcoming_match": 133,
+  "ended_match": 5,
   "matches": [
     {
       "status": "LIVE",
@@ -46,121 +46,59 @@
     },
     {
       "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Fidelity ADT Lions Vs Stade Toulousain",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
       "eventInfo": {
-        "teamA": "Fidelity ADT Lions",
-        "teamB": "Stade Toulousain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4184/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4217/image",
-        "eventName": "European Rugby Champions Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/401/image/dark",
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "12/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORT 1 DE AQ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_cec275d186cf"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Snooker",
+      "event_name": "SNOOKER Vs SNOOKER",
+      "eventInfo": {
+        "teamA": "SNOOKER",
+        "teamB": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "eventName": "Shoot Out 2026",
+        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
         "startTime": "12/12/2026 07:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "PREMIER RUGBY AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd",
-          "drm_key": "941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fecfb761cc99"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Ospreys Vs Harlequin FC",
-      "eventInfo": {
-        "teamA": "Ospreys",
-        "teamB": "Harlequin FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4201/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 07:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
         {
-          "channel_name": "PREMIER SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_10348e8e93d7"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Ulster Rugby Vs Aviron Bayonnais",
-      "eventInfo": {
-        "teamA": "Ulster Rugby",
-        "teamB": "Aviron Bayonnais",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5748/image",
-        "eventName": "European Rugby Challenge Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
-        "startTime": "12/12/2026 07:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
+          "drm_key": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae"
+        },
         {
-          "channel_name": "PREMIER SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_165d08083803"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Cagliari Vs Venezia",
-      "eventInfo": {
-        "teamA": "Cagliari",
-        "teamB": "Venezia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "12/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Sport CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "isHot": false,
-      "id": "evt_339552a87ff4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Inter Kashi FC Vs NorthEast United FC",
-      "eventInfo": {
-        "teamA": "Inter Kashi FC",
-        "teamB": "NorthEast United FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "12/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
-        },
-        {
-          "channel_name": "SONYLIV HIN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2c71019bb024"
+      "id": "evt_38767554414b"
     },
     {
       "status": "LIVE",
@@ -224,6 +162,61 @@
       ],
       "isHot": false,
       "id": "evt_663c0e1eb2fd"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "ILT T20 Vs ILT T20",
+      "eventInfo": {
+        "teamA": "ILT T20",
+        "teamB": "ILT T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "eventName": "International League T20",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "startTime": "12/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1/4d1fafeb73e24a0d9100ad138e334849/cenc.mpd",
+          "drm_key": "82a46f6536f59365e3447250bd61380a:395428dbd3e95aef365720eab2f0ed50"
+        },
+        {
+          "channel_name": "TNT SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "TAMASHA PRO AQ",
+          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "ZEE ZEST IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+        },
+        {
+          "channel_name": "UNITE8 SPORTS IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "drm_key": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251074_english_hls_1710677e6810476_1ta-di_h264/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_60143c17cc46"
     },
     {
       "status": "LIVE",
@@ -632,7 +625,7 @@
       "id": "evt_9965c981c5f3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Mixed Martial Arts",
       "event_name": "Boris Esperanca Vs David Samuel",
       "eventInfo": {
@@ -659,7 +652,7 @@
       "id": "evt_eb88bf5ccc20"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Eyüpspor Vs Galatasaray",
       "eventInfo": {
@@ -676,7 +669,7 @@
       "id": "evt_4a12c53b8c61"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Vs Bangladesh",
       "eventInfo": {
@@ -734,7 +727,7 @@
       "id": "evt_145913b89abb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Paris Saint-Germain Vs Paris FC",
       "eventInfo": {
@@ -749,6 +742,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_b555129f2ecb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "10:20 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fcd750f543fe"
     },
     {
       "status": "UPCOMING",
@@ -2774,6 +2784,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "WWE RAW Vs WWE RAW",
+      "eventInfo": {
+        "teamA": "WWE RAW",
+        "teamB": "WWE RAW",
+        "teamAFlag": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
+        "teamBFlag": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
+        "eventName": "WWE Monday Night RAW",
+        "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
+        "startTime": "15/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b0a01cb99bbc"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Brisbane Heat Vs Sydney Sixers",
       "eventInfo": {
@@ -2808,6 +2835,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "WWE NXT Vs WWE NXT",
+      "eventInfo": {
+        "teamA": "WWE NXT",
+        "teamB": "WWE NXT",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
+        "eventName": "NXT",
+        "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
+        "startTime": "16/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_a5179b3944d0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "DYNAMITE Vs DYNAMITE",
+      "eventInfo": {
+        "teamA": "DYNAMITE",
+        "teamB": "DYNAMITE",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "eventName": "AEW Dynamite",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "startTime": "17/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_8ad6a8072866"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
+      "event_name": "MISFITS Vs MISFITS",
+      "eventInfo": {
+        "teamA": "MISFITS",
+        "teamB": "MISFITS",
+        "teamAFlag": "https://pbs.twimg.com/profile_images/1524910562164998162/aPSdO8zt_400x400.jpg",
+        "teamBFlag": "https://pbs.twimg.com/profile_images/1524910562164998162/aPSdO8zt_400x400.jpg",
+        "eventName": "MISFITS",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_c3986d1838f4"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "Jose Aldo Vs Lazy Boy",
       "eventInfo": {
@@ -2825,6 +2903,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Sailing",
+      "event_name": "SailGP Vs SailGP",
+      "eventInfo": {
+        "teamA": "SailGP",
+        "teamB": "SailGP",
+        "teamAFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "eventName": "Rolex SailGP Championship",
+        "event_logo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
+        "startTime": "22/12/2026 10:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b1b7fbd2d544"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "Jack Paul Vs Cedric Doumbe",
       "eventInfo": {
@@ -2839,6 +2934,243 @@
       "streams": [],
       "isHot": false,
       "id": "evt_cf1a3ad985ad"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Fidelity ADT Lions Vs Stade Toulousain",
+      "eventInfo": {
+        "teamA": "Fidelity ADT Lions",
+        "teamB": "Stade Toulousain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4184/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4217/image",
+        "eventName": "European Rugby Champions Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/401/image/dark",
+        "startTime": "12/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER RUGBY AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd",
+          "drm_key": "941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fecfb761cc99"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Ospreys Vs Harlequin FC",
+      "eventInfo": {
+        "teamA": "Ospreys",
+        "teamB": "Harlequin FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4201/image",
+        "eventName": "European Rugby Challenge Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
+        "startTime": "12/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_10348e8e93d7"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Ulster Rugby Vs Aviron Bayonnais",
+      "eventInfo": {
+        "teamA": "Ulster Rugby",
+        "teamB": "Aviron Bayonnais",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5748/image",
+        "eventName": "European Rugby Challenge Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/752/image/dark",
+        "startTime": "12/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_165d08083803"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Cagliari Vs Venezia",
+      "eventInfo": {
+        "teamA": "Cagliari",
+        "teamB": "Venezia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "12/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Sport CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_339552a87ff4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Inter Kashi FC Vs NorthEast United FC",
+      "eventInfo": {
+        "teamA": "Inter Kashi FC",
+        "teamB": "NorthEast United FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "12/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
+        },
+        {
+          "channel_name": "SONYLIV HIN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2c71019bb024"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026",
+        "teamB": "AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch all the action from AfrAsia Bank Mauritius Open Day 2, LIVE on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 2 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_479efd6ad455"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "India vs Indonesia - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "India vs Indonesia - 11 Dec 2026",
+        "teamB": "India vs Indonesia - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch India take on Indonesia in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3257c701-2e83-4407-89b6-5d602be48903/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 2:20 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ce0b69bbba01"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "2nd T20I - 12 Dec 2026",
+      "eventInfo": {
+        "teamA": "2nd T20I - 12 Dec 2026",
+        "teamB": "2nd T20I - 12 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch New Zealand Women face Bangladesh Women in the 2nd T20I. Catch all the action LIVE, only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.675184c3-ae64-4773-a902-882d7a76d52f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 5:30 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_013621b48e22"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Inter Kashi vs NorthEast United FC - 12 Dec 2026",
+      "eventInfo": {
+        "teamA": "Inter Kashi vs NorthEast United FC - 12 Dec 2026",
+        "teamB": "Inter Kashi vs NorthEast United FC - 12 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Inter Kashi take on NorthEast United FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c8e5c34b-0e2d-4f3a-b641-fc33dbd192cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Tomorrow 7 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_efcaa5469bcd"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "UFC Fight Night - Oliveira vs Lopes - 13 Dec 2026",
+      "eventInfo": {
+        "teamA": "UFC Fight Night - Oliveira vs Lopes - 13 Dec 2026",
+        "teamB": "UFC Fight Night - Oliveira vs Lopes - 13 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Charles Oliveira and Diego Lopes clash in an electrifying UFC Fight Night main event, streaming LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cbdbc98c-490c-4041-b563-75d3110cfb79/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Sun, Dec 13 5:30 AM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_295c0297d00d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Mumbai City FC vs East Bengal FC - 13 Dec 2026",
+      "eventInfo": {
+        "teamA": "Mumbai City FC vs East Bengal FC - 13 Dec 2026",
+        "teamB": "Mumbai City FC vs East Bengal FC - 13 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Mumbai City FC vs East Bengal FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2b6f4029-f74c-45d4-8401-74d18ee1b569/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Sun, Dec 13 4:30 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d758a606d098"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Churchill Brothers FC vs FC Goa - 13 Dec 2026",
+      "eventInfo": {
+        "teamA": "Churchill Brothers FC vs FC Goa - 13 Dec 2026",
+        "teamB": "Churchill Brothers FC vs FC Goa - 13 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Churchill Brothers FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12845a7-9e51-42fb-9bb9-b6f5d60976bf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Sun, Dec 13 7 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34f3c7f104fc"
     }
   ]
 }
