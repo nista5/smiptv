@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:31 AM 13-12-2026",
+  "last_update_time": "11:15:23 AM 13-12-2026",
   "total_matches": 71,
   "live_match": 4,
   "upcoming_match": 67,
@@ -184,7 +184,13 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
         "startTime": "13/12/2026 05:15:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "SportDigital Fussball",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
       "isHot": false,
       "id": "evt_99eb0bfc9258"
     },
