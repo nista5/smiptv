@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:32 AM 13-12-2026",
+  "last_update_time": "08:15:22 AM 13-12-2026",
   "total_matches": 70,
   "live_match": 3,
   "upcoming_match": 67,
@@ -129,7 +129,30 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
         "startTime": "13/12/2026 02:00:52 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
+          "drm_key": "3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
+          "drm_key": "3afca093706d4f60b266a597f558db01:39f371b255686f8bb20500ea8c2e2cd8"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+        },
+        {
+          "channel_name": "A SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+          "channel_name": "HOTSTAR - IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd"
+        }
+      ],
       "isHot": false,
       "id": "evt_d66efe4912b5"
     },
