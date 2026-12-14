@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:26 PM 14-12-2026",
+  "last_update_time": "04:45:29 PM 14-12-2026",
   "total_matches": 54,
   "live_match": 9,
-  "upcoming_match": 41,
-  "ended_match": 4,
+  "upcoming_match": 40,
+  "ended_match": 5,
   "matches": [
     {
       "status": "LIVE",
@@ -52,30 +52,6 @@
       ],
       "isHot": false,
       "id": "evt_69e5302e68e5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Kerala Blasters Vs Punjab FC",
-      "eventInfo": {
-        "teamA": "Kerala Blasters",
-        "teamB": "Punjab FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "14/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_440eff00f950"
     },
     {
       "status": "LIVE",
@@ -151,6 +127,30 @@
     },
     {
       "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Norway Vs Spain",
+      "eventInfo": {
+        "teamA": "Norway",
+        "teamB": "Spain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6889/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6892/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "14/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/NGGGQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c1c23d3bef5c"
+    },
+    {
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "WWE RAW Perth Vs WWE RAW Perth",
       "eventInfo": {
@@ -192,7 +192,7 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         }
       ],
@@ -781,7 +781,7 @@
       "id": "evt_ee13fed20177"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Atalanta Vs Genoa",
       "eventInfo": {
@@ -1520,30 +1520,6 @@
       "id": "evt_f8c59c91f53d"
     },
     {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "Norway Vs Spain",
-      "eventInfo": {
-        "teamA": "Norway",
-        "teamB": "Spain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6889/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6892/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "14/12/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/NGGGQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c1c23d3bef5c"
-    },
-    {
       "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "WWE NXT Vs WWE NXT",
@@ -1657,6 +1633,30 @@
       "streams": [],
       "isHot": false,
       "id": "evt_179d09b0125c"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Kerala Blasters Vs Punjab FC",
+      "eventInfo": {
+        "teamA": "Kerala Blasters",
+        "teamB": "Punjab FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+        "eventName": "Indian Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "14/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_440eff00f950"
     },
     {
       "status": "ENDED",
