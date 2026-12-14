@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:27 PM 14-12-2026",
+  "last_update_time": "07:45:23 PM 14-12-2026",
   "total_matches": 58,
-  "live_match": 14,
-  "upcoming_match": 35,
-  "ended_match": 9,
+  "live_match": 12,
+  "upcoming_match": 34,
+  "ended_match": 12,
   "matches": [
     {
       "status": "LIVE",
@@ -92,66 +92,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Gaziantep FK Vs Beşiktaş JK",
-      "eventInfo": {
-        "teamA": "Gaziantep FK",
-        "teamB": "Beşiktaş JK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "14/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS US FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "channel_name": "beIN ESPNAOL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/JVVVAAQQQQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ee13fed20177"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "AE Kifisia Vs OFI Crete",
-      "eventInfo": {
-        "teamA": "AE Kifisia",
-        "teamB": "OFI Crete",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/120224/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3241/image",
-        "eventName": "Stoiximan Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/185/image/dark",
-        "startTime": "14/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.55/hls/JVVVAAQQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6e5a6333a403"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Atalanta Vs Genoa",
       "eventInfo": {
         "teamA": "Atalanta",
@@ -217,6 +157,29 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "CD Eldense Vs FC Andorra",
+      "eventInfo": {
+        "teamA": "CD Eldense",
+        "teamB": "FC Andorra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "15/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3e4a627795b3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Piast Gliwice Vs Zagłębie Lubin",
       "eventInfo": {
         "teamA": "Piast Gliwice",
@@ -266,30 +229,6 @@
       ],
       "isHot": false,
       "id": "evt_6abe9f44165a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "Norway Vs Spain",
-      "eventInfo": {
-        "teamA": "Norway",
-        "teamB": "Spain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6889/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6892/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "14/12/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/NGGGQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c1c23d3bef5c"
     },
     {
       "status": "LIVE",
@@ -871,29 +810,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "CD Eldense Vs FC Andorra",
-      "eventInfo": {
-        "teamA": "CD Eldense",
-        "teamB": "FC Andorra",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "15/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3e4a627795b3"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Espanyol Vs Celta Vigo",
       "eventInfo": {
         "teamA": "Espanyol",
@@ -968,7 +884,7 @@
       "id": "evt_a3abc7e3a62d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Benfica Vs Sporting Braga",
       "eventInfo": {
@@ -1690,6 +1606,66 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Gaziantep FK Vs Beşiktaş JK",
+      "eventInfo": {
+        "teamA": "Gaziantep FK",
+        "teamB": "Beşiktaş JK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "14/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN SPORTS US FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN ESPNAOL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/JVVVAAQQQQQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ee13fed20177"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "AE Kifisia Vs OFI Crete",
+      "eventInfo": {
+        "teamA": "AE Kifisia",
+        "teamB": "OFI Crete",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/120224/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3241/image",
+        "eventName": "Stoiximan Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/185/image/dark",
+        "startTime": "14/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/JVVVAAQQQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6e5a6333a403"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Smouha Vs Zamalek SC",
       "eventInfo": {
         "teamA": "Smouha",
@@ -1758,6 +1734,30 @@
       ],
       "isHot": false,
       "id": "evt_ff35afa0c235"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Handball",
+      "event_name": "Norway Vs Spain",
+      "eventInfo": {
+        "teamA": "Norway",
+        "teamB": "Spain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6889/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6892/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "14/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/NGGGQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c1c23d3bef5c"
     },
     {
       "status": "ENDED",
