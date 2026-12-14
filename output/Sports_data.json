@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:30 PM 14-12-2026",
+  "last_update_time": "07:15:28 PM 14-12-2026",
   "total_matches": 58,
-  "live_match": 12,
-  "upcoming_match": 38,
-  "ended_match": 8,
+  "live_match": 14,
+  "upcoming_match": 35,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -240,6 +240,35 @@
     },
     {
       "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Ottawa Senators Vs Buffalo Sabres",
+      "eventInfo": {
+        "teamA": "Ottawa Senators",
+        "teamB": "Buffalo Sabres",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3678/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "15/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6abe9f44165a"
+    },
+    {
+      "status": "LIVE",
       "Category": "Handball",
       "event_name": "Norway Vs Spain",
       "eventInfo": {
@@ -261,29 +290,6 @@
       ],
       "isHot": false,
       "id": "evt_c1c23d3bef5c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sacred Heart Pioneers Vs Queens Royals",
-      "eventInfo": {
-        "teamA": "Sacred Heart Pioneers",
-        "teamB": "Queens Royals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/212443/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/303244/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "14/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_45bd4e63bee5"
     },
     {
       "status": "LIVE",
@@ -834,7 +840,7 @@
       "id": "evt_1fa6870c743e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Hull City Vs Tottenham Hotspur",
       "eventInfo": {
@@ -886,7 +892,7 @@
       "id": "evt_3e4a627795b3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Espanyol Vs Celta Vigo",
       "eventInfo": {
@@ -926,7 +932,7 @@
       "id": "evt_209e46d3124d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Juventus Vs Monza",
       "eventInfo": {
@@ -1175,35 +1181,6 @@
       ],
       "isHot": false,
       "id": "evt_98d406d9696f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Ottawa Senators Vs Buffalo Sabres",
-      "eventInfo": {
-        "teamA": "Ottawa Senators",
-        "teamB": "Buffalo Sabres",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "15/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6abe9f44165a"
     },
     {
       "status": "UPCOMING",
@@ -1781,6 +1758,29 @@
       ],
       "isHot": false,
       "id": "evt_ff35afa0c235"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Sacred Heart Pioneers Vs Queens Royals",
+      "eventInfo": {
+        "teamA": "Sacred Heart Pioneers",
+        "teamB": "Queens Royals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/212443/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/303244/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "14/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_45bd4e63bee5"
     },
     {
       "status": "ENDED",
