@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:30 AM 14-12-2026",
-  "total_matches": 38,
+  "last_update_time": "10:15:22 AM 14-12-2026",
+  "total_matches": 39,
   "live_match": 2,
-  "upcoming_match": 36,
+  "upcoming_match": 37,
   "ended_match": 0,
   "matches": [
     {
@@ -271,6 +271,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_0b979d3e355a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Jacksonville Jaguars Vs Pittsburgh Steelers",
+      "eventInfo": {
+        "teamA": "Jacksonville Jaguars",
+        "teamB": "Pittsburgh Steelers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "15/12/2026 07:15:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_64f59c4e173c"
     },
     {
       "status": "UPCOMING",
