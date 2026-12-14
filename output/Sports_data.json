@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:32 PM 14-12-2026",
+  "last_update_time": "11:45:20 PM 14-12-2026",
   "total_matches": 58,
-  "live_match": 6,
-  "upcoming_match": 28,
+  "live_match": 9,
+  "upcoming_match": 25,
   "ended_match": 24,
   "matches": [
     {
@@ -680,7 +680,7 @@
       "id": "evt_0b979d3e355a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Montréal Canadiens Vs Edmonton Oilers",
       "eventInfo": {
@@ -887,7 +887,7 @@
       "id": "evt_4c5fece5b27b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Boston Celtics Vs Washington Wizards",
       "eventInfo": {
@@ -1048,7 +1048,7 @@
       "id": "evt_f8c59c91f53d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "WWE RAW: The John Cena Classic Vs WWE RAW: The John Cena Classic",
       "eventInfo": {
