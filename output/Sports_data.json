@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:28 PM 14-12-2026",
+  "last_update_time": "06:45:28 PM 14-12-2026",
   "total_matches": 58,
-  "live_match": 11,
-  "upcoming_match": 39,
+  "live_match": 12,
+  "upcoming_match": 38,
   "ended_match": 8,
   "matches": [
     {
@@ -863,7 +863,7 @@
       "id": "evt_054d9296a418"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "CD Eldense Vs FC Andorra",
       "eventInfo": {
