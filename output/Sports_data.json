@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:26 PM 15-12-2026",
+  "last_update_time": "02:45:20 PM 15-12-2026",
   "total_matches": 31,
   "live_match": 1,
   "upcoming_match": 30,
@@ -38,7 +38,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
         "startTime": "15/12/2026 08:50:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_9b1cdc36f683"
     },
