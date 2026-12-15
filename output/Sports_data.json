@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:32 PM 15-12-2026",
-  "total_matches": 71,
+  "last_update_time": "09:15:21 PM 15-12-2026",
+  "total_matches": 69,
   "live_match": 15,
   "upcoming_match": 43,
-  "ended_match": 13,
+  "ended_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -2250,66 +2250,6 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "CE Europa Vs Málaga CF",
-      "eventInfo": {
-        "teamA": "CE Europa",
-        "teamB": "Málaga CF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "16/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a5f9262ea2bb"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Zamora CF Vs Real Betis",
-      "eventInfo": {
-        "teamA": "Zamora CF",
-        "teamB": "Real Betis",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "16/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "DAZN DE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pxa7i435wx/out/v1/19fb6a17a83548aa9ab6014096bd1c29/cenc.mpd",
-          "drm_key": "e5fc34cf4871a43ad094eaa9c26b959b:13d47a3571c167350b6803d64203a182"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_37df3df2683b"
     }
   ]
 }
