@@ -2,12 +2,35 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:33 PM 15-12-2026",
-  "total_matches": 31,
-  "live_match": 1,
-  "upcoming_match": 29,
-  "ended_match": 1,
+  "last_update_time": "06:15:23 PM 15-12-2026",
+  "total_matches": 30,
+  "live_match": 2,
+  "upcoming_match": 28,
+  "ended_match": 0,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Ahli Vs Al-Ettifaq",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Al-Ettifaq",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "15/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1n3jgxlyk1/out/v1/7ce83b190c1c48969034e6da54967c04/cenc.mpd",
+          "drm_key": "6bf4ffc0b04bec7fdc5a1ff3ecbdc0f3:226d91d0f5d57be6912494394b7abc01"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_afc6efed4ed4"
+    },
     {
       "status": "LIVE",
       "Category": "Sports",
@@ -28,29 +51,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Al-Ahli Vs Al-Ettifaq",
-      "eventInfo": {
-        "teamA": "Al-Ahli",
-        "teamB": "Al-Ettifaq",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "15/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_afc6efed4ed4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "CE Europa Vs Málaga CF",
       "eventInfo": {
         "teamA": "CE Europa",
@@ -61,7 +61,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "startTime": "16/12/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_a5f9262ea2bb"
     },
@@ -78,7 +83,13 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "startTime": "16/12/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ],
       "isHot": false,
       "id": "evt_37df3df2683b"
     },
@@ -568,29 +579,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_b390e68e7fe2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Hazem Vs Al-Qadsiah",
-      "eventInfo": {
-        "teamA": "Al-Hazem",
-        "teamB": "Al-Qadsiah",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "15/12/2026 08:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9b1cdc36f683"
     },
     {
       "status": "UPCOMING",
