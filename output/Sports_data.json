@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:25 PM 15-12-2026",
+  "last_update_time": "09:45:23 PM 15-12-2026",
   "total_matches": 69,
-  "live_match": 15,
-  "upcoming_match": 43,
+  "live_match": 16,
+  "upcoming_match": 42,
   "ended_match": 11,
   "matches": [
     {
@@ -402,6 +402,34 @@
       ],
       "isHot": false,
       "id": "evt_d4bd89d369a2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Tulsa vs Kennesaw St.",
+      "eventInfo": {
+        "teamA": "Tulsa",
+        "teamB": "Kennesaw St.",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4373/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296494/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "16/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12c0540e600b"
     },
     {
       "status": "LIVE",
@@ -1210,34 +1238,6 @@
       ],
       "isHot": false,
       "id": "evt_c1b6743bd670"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Tulsa vs Kennesaw St.",
-      "eventInfo": {
-        "teamA": "Tulsa",
-        "teamB": "Kennesaw St.",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4373/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296494/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "16/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_12c0540e600b"
     },
     {
       "status": "UPCOMING",
