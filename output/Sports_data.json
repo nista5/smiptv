@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:32 PM 15-12-2026",
+  "last_update_time": "07:15:26 PM 15-12-2026",
   "total_matches": 68,
-  "live_match": 12,
-  "upcoming_match": 48,
+  "live_match": 17,
+  "upcoming_match": 43,
   "ended_match": 8,
   "matches": [
     {
@@ -80,6 +80,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Antequera vs Villarreal",
+      "eventInfo": {
+        "teamA": "Antequera",
+        "teamB": "Villarreal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_73e93e437ad8"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Barnsley vs MK Don",
       "eventInfo": {
         "teamA": "Barnsley",
@@ -98,6 +120,50 @@
       ],
       "isHot": false,
       "id": "evt_49c0414debb0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bologna vs Palermo",
+      "eventInfo": {
+        "teamA": "Bologna",
+        "teamB": "Palermo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+        "eventName": "Coppa Italia",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b7f983ffcc24"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cartagena vs Sevilla",
+      "eventInfo": {
+        "teamA": "Cartagena",
+        "teamB": "Sevilla",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_df9c831aadc8"
     },
     {
       "status": "LIVE",
@@ -173,6 +239,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Man City vs Bradford",
+      "eventInfo": {
+        "teamA": "Man City",
+        "teamB": "Bradford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_22ce655e312d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Peterborough Utd vs Notts County",
       "eventInfo": {
         "teamA": "Peterborough Utd",
@@ -191,6 +279,28 @@
       ],
       "isHot": false,
       "id": "evt_468b2be6879b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Real Zaragoza vs Barcelona",
+      "eventInfo": {
+        "teamA": "Real Zaragoza",
+        "teamB": "Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "16/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_db5a6d59f689"
     },
     {
       "status": "LIVE",
@@ -685,72 +795,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Antequera vs Villarreal",
-      "eventInfo": {
-        "teamA": "Antequera",
-        "teamB": "Villarreal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "16/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_73e93e437ad8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bologna vs Palermo",
-      "eventInfo": {
-        "teamA": "Bologna",
-        "teamB": "Palermo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
-        "eventName": "Coppa Italia",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "startTime": "16/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b7f983ffcc24"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Cartagena vs Sevilla",
-      "eventInfo": {
-        "teamA": "Cartagena",
-        "teamB": "Sevilla",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "16/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_df9c831aadc8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "ISL vs ISL",
       "eventInfo": {
         "teamA": "ISL",
@@ -781,50 +825,6 @@
       ],
       "isHot": false,
       "id": "evt_13d3cb1010ed"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Man City vs Bradford",
-      "eventInfo": {
-        "teamA": "Man City",
-        "teamB": "Bradford",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
-        "eventName": "EFL Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "startTime": "16/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_22ce655e312d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Real Zaragoza vs Barcelona",
-      "eventInfo": {
-        "teamA": "Real Zaragoza",
-        "teamB": "Barcelona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "16/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_db5a6d59f689"
     },
     {
       "status": "UPCOMING",
