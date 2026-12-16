@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:46 PM 16-12-2026",
+  "last_update_time": "09:45:22 PM 16-12-2026",
   "total_matches": 105,
-  "live_match": 36,
+  "live_match": 35,
   "upcoming_match": 50,
-  "ended_match": 19,
+  "ended_match": 20,
   "matches": [
     {
       "status": "LIVE",
@@ -177,28 +177,6 @@
       ],
       "isHot": false,
       "id": "evt_db3c8b1803aa"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Hoek vs AZ",
-      "eventInfo": {
-        "teamA": "Hoek",
-        "teamB": "AZ",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35040/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventName": "Eurojackpot KNVB Beker",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
-        "startTime": "17/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.43/hls/kkkkAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6050bfd3309f"
     },
     {
       "status": "LIVE",
@@ -3051,6 +3029,28 @@
       ],
       "isHot": false,
       "id": "evt_2e34bc4076b5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Hoek vs AZ",
+      "eventInfo": {
+        "teamA": "Hoek",
+        "teamB": "AZ",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35040/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+        "eventName": "Eurojackpot KNVB Beker",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
+        "startTime": "17/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/kkkkAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6050bfd3309f"
     },
     {
       "status": "ENDED",
