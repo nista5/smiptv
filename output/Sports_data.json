@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:34 AM 16-12-2026",
+  "last_update_time": "11:15:22 AM 16-12-2026",
   "total_matches": 96,
-  "live_match": 15,
-  "upcoming_match": 73,
+  "live_match": 16,
+  "upcoming_match": 72,
   "ended_match": 8,
   "matches": [
     {
@@ -159,6 +159,10 @@
           "channel_name": "WILLOW2 FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
           "drm_key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/PPPP.m3u8"
         }
       ],
       "isHot": false,
@@ -312,6 +316,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Borneo vs Ratchaburi",
+      "eventInfo": {
+        "teamA": "Borneo",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "16/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d3a70c6780df"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Công An HCMC vs Kuching",
       "eventInfo": {
         "teamA": "Công An HCMC",
@@ -324,8 +350,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAA.m3u8"
         }
       ],
       "isHot": false,
@@ -347,19 +373,11 @@
       "streams": [
         {
           "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (MAL)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8"
+          "stream_url": "ok"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8"
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8"
         }
       ],
       "isHot": false,
@@ -380,8 +398,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAA.m3u8"
         }
       ],
       "isHot": false,
@@ -927,28 +945,6 @@
       ],
       "isHot": false,
       "id": "evt_b3033fb2bf3a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Borneo vs Ratchaburi",
-      "eventInfo": {
-        "teamA": "Borneo",
-        "teamB": "Ratchaburi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "16/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d3a70c6780df"
     },
     {
       "status": "UPCOMING",
