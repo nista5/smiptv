@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:33 AM 16-12-2026",
+  "last_update_time": "10:15:21 AM 16-12-2026",
   "total_matches": 96,
-  "live_match": 12,
-  "upcoming_match": 76,
+  "live_match": 14,
+  "upcoming_match": 74,
   "ended_match": 8,
   "matches": [
     {
@@ -316,6 +316,50 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Công An HCMC vs Kuching",
+      "eventInfo": {
+        "teamA": "Công An HCMC",
+        "teamB": "Kuching",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "16/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bc2280fb1d5c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Manila Digger vs Buriram",
+      "eventInfo": {
+        "teamA": "Manila Digger",
+        "teamB": "Buriram",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/512469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34218/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "16/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7705ecb8b114"
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -542,7 +586,7 @@
         },
         {
           "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8"
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8"
         }
       ],
       "isHot": false,
@@ -924,28 +968,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Công An HCMC vs Kuching",
-      "eventInfo": {
-        "teamA": "Công An HCMC",
-        "teamB": "Kuching",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/33120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "16/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bc2280fb1d5c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Gil Vicente vs Braga",
       "eventInfo": {
         "teamA": "Gil Vicente",
@@ -1130,28 +1152,6 @@
       ],
       "isHot": false,
       "id": "evt_c867db1d4fa4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Manila Digger vs Buriram",
-      "eventInfo": {
-        "teamA": "Manila Digger",
-        "teamB": "Buriram",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/512469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34218/image",
-        "eventName": "ASEAN Club Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
-        "startTime": "16/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7705ecb8b114"
     },
     {
       "status": "UPCOMING",
