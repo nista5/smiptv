@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:30:33 PM 16-12-2026",
-  "total_matches": 108,
-  "live_match": 28,
-  "upcoming_match": 63,
-  "ended_match": 17,
+  "last_update_time": "08:45:20 PM 16-12-2026",
+  "total_matches": 105,
+  "live_match": 36,
+  "upcoming_match": 50,
+  "ended_match": 19,
   "matches": [
     {
       "status": "LIVE",
@@ -23,13 +23,27 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        },
-        {
           "channel_name": "PREMIER SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "DAZN DE FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd",
+          "drm_key": "548b082b4354418081fe643c93e26900:f74142558bac24093158229aeeea86b4"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62739/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/GRRR.m3u8"
         }
       ],
       "isHot": false,
@@ -66,32 +80,6 @@
       ],
       "isHot": false,
       "id": "evt_b3033fb2bf3a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Castellón vs Albacete",
-      "eventInfo": {
-        "teamA": "Castellón",
-        "teamB": "Albacete",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQ.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://tg1v0gr3uomttgr31hct1gczdgp3pptwzc3jt.100ycdn.com/live1.quickscoreboardz.com/live/channel6/playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c25b07f03a26"
     },
     {
       "status": "LIVE",
@@ -161,33 +149,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Girona vs Alavé",
-      "eventInfo": {
-        "teamA": "Girona",
-        "teamB": "Alavés",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd",
-          "drm_key": "4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2e34bc4076b5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "HB Køge vs Benfica",
       "eventInfo": {
         "teamA": "HB Køge",
@@ -199,6 +160,11 @@
         "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5zlreiia9g/out/v1/f05bf4caca1b4e00965a224a6c8a4061/cenc.mpd",
+          "drm_key": "e52bd909ad75ba51852d7a76a5594353:50293d4c8b339c831202c5b9b01e84e6"
+        },
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/IPPPQQQ.m3u8"
@@ -249,6 +215,11 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a8foawrzue/out/v1/caaeca5423a44b73bf98d454bd96d287/cenc.mpd",
+          "drm_key": "b5cda5c2a4a34d16d094a9050a416c3f:07996e339d5260ec633f43c6ecfb91fd"
+        },
+        {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/IPPPQQ.m3u8"
         },
@@ -276,19 +247,45 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd",
+          "drm_key": "c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80"
+        },
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
+          "drm_key": "78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d"
+        },
+        {
           "channel_name": "beIN ENGLISH FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
         },
         {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "channel_name": "NOVA SPORTS FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SKY FOOTBALL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62738/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SPORTSCAST FHD",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62736/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.56/hls/LDDDD.m3u8"
         }
       ],
       "isHot": false,
@@ -308,6 +305,11 @@
         "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu41sde26i/out/v1/aed4f232ad7749878a30d3d7740508f4/cenc.mpd",
+          "drm_key": "6ceaae08b08da05b2d01f051a043d69d:4298f95630af3f8c287c8c09af24668e"
+        },
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/J666.m3u8"
@@ -358,8 +360,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/GRRRA.m3u8"
         }
       ],
       "isHot": false,
@@ -380,6 +386,21 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wfc0l9dv2j/out/v1/a6ac0ce2018b4ad1a43179e24096dcdc/cenc.mpd",
+          "drm_key": "8d7ac7110b028deba800a088920e9e06:152e8b98bc048288687e60cc084af914"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/psglmrqhrv/out/v1/8d4c0885ce1e4e8c8f85c11378b433f7/cenc.mpd",
+          "drm_key": "6e91d0724480ee297cee96e7fbf25c16:192e126087523d084a339eb513bf57d4"
+        },
+        {
           "channel_name": "PREMIER SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
@@ -398,6 +419,14 @@
           "channel_name": "ITALIA1 SPORTS FHD",
           "stream_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
           "drm_key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62737/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/GRRRAAAAQ.m3u8"
         }
       ],
       "isHot": false,
@@ -417,6 +446,11 @@
         "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szyotqx1eh/out/v1/84ed01b3fce44e8d9b4612df7f6a3c88/cenc.mpd",
+          "drm_key": "7ebc25040be2789dfff325e514fc647f:240653a489b2e657b0bd2bc08b4bb31c"
+        },
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/IPPPQQQQ.m3u8"
@@ -439,6 +473,11 @@
         "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x34fbacgg4/out/v1/146c00deaf9145118dfe7c26a04c9702/cenc.mpd",
+          "drm_key": "90acf8f07702502a204cefd11a4fcbb9:121035c6779feea7cc2bffae67677eee"
+        },
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/J666A.m3u8"
@@ -494,48 +533,16 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.43/hls/GRRRAA.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_0049424baf97"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Reus vs Real Sociedad",
-      "eventInfo": {
-        "teamA": "Reus",
-        "teamB": "Real Sociedad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd",
-          "drm_key": "d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQQQ.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f1ab44d2f505"
     },
     {
       "status": "LIVE",
@@ -551,6 +558,11 @@
         "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ii9zzs2gfz/out/v1/13298ed0df0547aa88fc827cb26fa50f/cenc.mpd",
+          "drm_key": "fb68f359565849ad586412db207ceeb6:d3a4d249bf7a38fdc6a2c81688f14573"
+        },
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/IPPP.m3u8"
@@ -609,6 +621,11 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uprxozywev/out/v1/b740972806324af6ae5a51f06537639c/cenc.mpd",
+          "drm_key": "dff636bfc1f8e61f1351602cd182dd4b:d954fd5aee65d7570e690c682c7fab4e"
+        },
+        {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.43/hls/J666AA.m3u8"
         }
@@ -631,12 +648,64 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "beIN XTRA FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8"
+        },
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN Español FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
         }
       ],
       "isHot": false,
       "id": "evt_30604113e8b5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "The Golazo Show vs The Golazo Show",
+      "eventInfo": {
+        "teamA": "The Golazo Show",
+        "teamB": "The Golazo Show",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+        "eventName": "UCL Golazo Show",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd",
+          "drm_key": "ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886"
+        },
+        {
+          "channel_name": "PARAMOUNT+ ALT",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd",
+          "drm_key": "ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886"
+        },
+        {
+          "channel_name": "DAZN DE FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/unlu8d3ok9/out/v1/3f60b904091e4c5eab103e43b62685b2/cenc.mpd",
+          "drm_key": "0a02f4f4a960009e5cdb062f53e4ab1a:4a31a30770398ef6a1ce171941228f25"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/KFFFAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c36a3aec573f"
     },
     {
       "status": "LIVE",
@@ -740,75 +809,371 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "CD Castellón Vs Albacete Balompié",
+      "event_name": "Arosa SC Vs Atlético Madrid",
       "eventInfo": {
-        "teamA": "CD Castellón",
-        "teamB": "Albacete Balompié",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "teamA": "Arosa SC",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263549/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "Copa del Rey",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
+        "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=da245fb7527e38a68f09bc3a65afcc6e&wsABSTime=1797487948"
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "DAZN DE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd",
+          "drm_key": "548b082b4354418081fe643c93e26900:f74142558bac24093158229aeeea86b4"
         }
       ],
       "isHot": false,
-      "id": "evt_dd9deb18e58c"
+      "id": "evt_0c5236416d1d"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Girona FC Vs Deportivo Alavés",
+      "event_name": "AS Roma Vs Real Madrid",
       "eventInfo": {
-        "teamA": "Girona FC",
-        "teamB": "Deportivo Alavés",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
+        "teamA": "AS Roma",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/301414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/305051/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd",
-          "drm_key": "4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8"
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ii9zzs2gfz/out/v1/13298ed0df0547aa88fc827cb26fa50f/cenc.mpd",
+          "drm_key": "fb68f359565849ad586412db207ceeb6:d3a4d249bf7a38fdc6a2c81688f14573"
         }
       ],
       "isHot": false,
-      "id": "evt_b0d435b430b1"
+      "id": "evt_cc790478ff0c"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Reus FC Reddis Vs Real Sociedad",
+      "event_name": "FC Bayern München Vs Fútbol Club Barcelona",
       "eventInfo": {
-        "teamA": "Reus FC Reddis",
-        "teamB": "Real Sociedad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 12:00:00 AM"
+        "teamA": "FC Bayern München",
+        "teamB": "Fútbol Club Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5543/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77889/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6voklgzpgl/out/v1/2942e8ebeeb547e594a23cc2e2104469/cenc.mpd",
+          "drm_key": "2d6d604c9981d1e6c711bdbe45e1d1cf:1e19ece91678d4afde49d7d9a1f501a2"
+        },
+        {
+          "channel_name": "ESPN DEPORTES - AQ",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_25e9f34e485a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Liverpool FC Vs Bournemouth",
+      "eventInfo": {
+        "teamA": "Liverpool FC",
+        "teamB": "Bournemouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd",
-          "drm_key": "d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd",
+          "drm_key": "c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
+          "drm_key": "78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d"
+        },
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
         },
         {
           "channel_name": "FANCODE - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "NOVA SPORTS - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SPORTSCAST - AQ",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_298d9608cff6"
+      "id": "evt_05583a1a4328"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Manchester City Vs FK Austria Wien",
+      "eventInfo": {
+        "teamA": "Manchester City",
+        "teamB": "FK Austria Wien",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/229911/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ux2rlyxehh/out/v1/c4863ad874af46e7be196d43be16024b/cenc.mpd",
+          "drm_key": "1cc93b4446ba164cfe4626990e6e116d:64c82aee5b138b6332ecb5431d28c793"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8c987cae1ef6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Mirandés Vs Deportivo de A Coruña",
+      "eventInfo": {
+        "teamA": "Mirandés",
+        "teamB": "Deportivo de A Coruña",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35092/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bd966934ed01"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "OL Lyonnes Vs BK Häcken FF",
+      "eventInfo": {
+        "teamA": "OL Lyonnes",
+        "teamB": "BK Häcken FF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26245/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1889/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu41sde26i/out/v1/aed4f232ad7749878a30d3d7740508f4/cenc.mpd",
+          "drm_key": "6ceaae08b08da05b2d01f051a043d69d:4298f95630af3f8c287c8c09af24668e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_33656e4054d9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Oud-Heverlee Leuven Vs Chelsea FC",
+      "eventInfo": {
+        "teamA": "Oud-Heverlee Leuven",
+        "teamB": "Chelsea FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/178246/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szyotqx1eh/out/v1/84ed01b3fce44e8d9b4612df7f6a3c88/cenc.mpd",
+          "drm_key": "7ebc25040be2789dfff325e514fc647f:240653a489b2e657b0bd2bc08b4bb31c"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3dbcb5c0604a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Paris Saint-Germain Vs Juventus",
+      "eventInfo": {
+        "teamA": "Paris Saint-Germain",
+        "teamB": "Juventus",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55505/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/269824/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x34fbacgg4/out/v1/146c00deaf9145118dfe7c26a04c9702/cenc.mpd",
+          "drm_key": "90acf8f07702502a204cefd11a4fcbb9:121035c6779feea7cc2bffae67677eee"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_076fc2a93f8c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Rayo Majadahonda Vs Osasuna",
+      "eventInfo": {
+        "teamA": "Rayo Majadahonda",
+        "teamB": "Osasuna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/202074/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6f8aaad85362"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Servette FC Chênois Féminin Vs Paris FC",
+      "eventInfo": {
+        "teamA": "Servette FC Chênois Féminin",
+        "teamB": "Paris FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/305811/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264964/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b795a3c7692a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "SSC Napoli Vs Fiorentina",
+      "eventInfo": {
+        "teamA": "SSC Napoli",
+        "teamB": "Fiorentina",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "eventName": "Coppa Italia",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wfc0l9dv2j/out/v1/a6ac0ce2018b4ad1a43179e24096dcdc/cenc.mpd",
+          "drm_key": "8d7ac7110b028deba800a088920e9e06:152e8b98bc048288687e60cc084af914"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/psglmrqhrv/out/v1/8d4c0885ce1e4e8c8f85c11378b433f7/cenc.mpd",
+          "drm_key": "6e91d0724480ee297cee96e7fbf25c16:192e126087523d084a339eb513bf57d4"
+        },
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "D SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        },
+        {
+          "channel_name": "SPORT1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "ITALIA1 SPORTS - AQ",
+          "stream_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+          "drm_key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_382433d29f00"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "UE Sant Andreu Vs Valencia",
+      "eventInfo": {
+        "teamA": "UE Sant Andreu",
+        "teamB": "Valencia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24363/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3sybiev5rk/out/v1/2bb042bcfa6e453497c5c006b064c600/cenc.mpd",
+          "drm_key": "350d3a07d75dd9ed592dbeb2a7129d5b:e6eef009991077d984cf6556080c4fe5"
+        },
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6173f70fc4d0"
     },
     {
       "status": "LIVE",
@@ -1832,363 +2197,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Arosa SC Vs Atlético Madrid",
-      "eventInfo": {
-        "teamA": "Arosa SC",
-        "teamB": "Atlético Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263549/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "channel_name": "DAZN DE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd",
-          "drm_key": "548b082b4354418081fe643c93e26900:f74142558bac24093158229aeeea86b4"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0c5236416d1d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AS Roma Vs Real Madrid",
-      "eventInfo": {
-        "teamA": "AS Roma",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/301414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/305051/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ii9zzs2gfz/out/v1/13298ed0df0547aa88fc827cb26fa50f/cenc.mpd",
-          "drm_key": "fb68f359565849ad586412db207ceeb6:d3a4d249bf7a38fdc6a2c81688f14573"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_cc790478ff0c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Bayern München Vs Fútbol Club Barcelona",
-      "eventInfo": {
-        "teamA": "FC Bayern München",
-        "teamB": "Fútbol Club Barcelona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5543/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/77889/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6voklgzpgl/out/v1/2942e8ebeeb547e594a23cc2e2104469/cenc.mpd",
-          "drm_key": "2d6d604c9981d1e6c711bdbe45e1d1cf:1e19ece91678d4afde49d7d9a1f501a2"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_25e9f34e485a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Liverpool FC Vs Bournemouth",
-      "eventInfo": {
-        "teamA": "Liverpool FC",
-        "teamB": "Bournemouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "eventName": "EFL Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd",
-          "drm_key": "c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80"
-        },
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
-          "drm_key": "78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "NOVA SPORTS - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SPORTSCAST - AQ",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_05583a1a4328"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Manchester City Vs FK Austria Wien",
-      "eventInfo": {
-        "teamA": "Manchester City",
-        "teamB": "FK Austria Wien",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/229911/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ux2rlyxehh/out/v1/c4863ad874af46e7be196d43be16024b/cenc.mpd",
-          "drm_key": "1cc93b4446ba164cfe4626990e6e116d:64c82aee5b138b6332ecb5431d28c793"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8c987cae1ef6"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Mirandés Vs Deportivo de A Coruña",
-      "eventInfo": {
-        "teamA": "Mirandés",
-        "teamB": "Deportivo de A Coruña",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35092/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bd966934ed01"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "OL Lyonnes Vs BK Häcken FF",
-      "eventInfo": {
-        "teamA": "OL Lyonnes",
-        "teamB": "BK Häcken FF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/26245/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1889/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu41sde26i/out/v1/aed4f232ad7749878a30d3d7740508f4/cenc.mpd",
-          "drm_key": "6ceaae08b08da05b2d01f051a043d69d:4298f95630af3f8c287c8c09af24668e"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_33656e4054d9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Oud-Heverlee Leuven Vs Chelsea FC",
-      "eventInfo": {
-        "teamA": "Oud-Heverlee Leuven",
-        "teamB": "Chelsea FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/178246/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3dbcb5c0604a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Paris Saint-Germain Vs Juventus",
-      "eventInfo": {
-        "teamA": "Paris Saint-Germain",
-        "teamB": "Juventus",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55505/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/269824/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_076fc2a93f8c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Rayo Majadahonda Vs Osasuna",
-      "eventInfo": {
-        "teamA": "Rayo Majadahonda",
-        "teamB": "Osasuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/202074/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6f8aaad85362"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Servette FC Chênois Féminin Vs Paris FC",
-      "eventInfo": {
-        "teamA": "Servette FC Chênois Féminin",
-        "teamB": "Paris FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/305811/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264964/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b795a3c7692a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "SSC Napoli Vs Fiorentina",
-      "eventInfo": {
-        "teamA": "SSC Napoli",
-        "teamB": "Fiorentina",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2693/image",
-        "eventName": "Coppa Italia",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wfc0l9dv2j/out/v1/a6ac0ce2018b4ad1a43179e24096dcdc/cenc.mpd",
-          "drm_key": "8d7ac7110b028deba800a088920e9e06:152e8b98bc048288687e60cc084af914"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-        },
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/psglmrqhrv/out/v1/8d4c0885ce1e4e8c8f85c11378b433f7/cenc.mpd",
-          "drm_key": "6e91d0724480ee297cee96e7fbf25c16:192e126087523d084a339eb513bf57d4"
-        },
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "D SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "SPORT1 CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "ITALIA1 SPORTS - AQ",
-          "stream_url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
-          "drm_key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_382433d29f00"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "UE Sant Andreu Vs Valencia",
-      "eventInfo": {
-        "teamA": "UE Sant Andreu",
-        "teamB": "Valencia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24363/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "17/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3sybiev5rk/out/v1/2bb042bcfa6e453497c5c006b064c600/cenc.mpd",
-          "drm_key": "350d3a07d75dd9ed592dbeb2a7129d5b:e6eef009991077d984cf6556080c4fe5"
-        },
-        {
-          "channel_name": "HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6173f70fc4d0"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Australia Vs New Zealand",
       "eventInfo": {
@@ -2917,6 +2925,32 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Castellón vs Albacete",
+      "eventInfo": {
+        "teamA": "Castellón",
+        "teamB": "Albacete",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQ.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://tg1v0gr3uomttgr31hct1gczdgp3pptwzc3jt.100ycdn.com/live1.quickscoreboardz.com/live/channel6/playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c25b07f03a26"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Công An HCMC vs Kuching",
       "eventInfo": {
         "teamA": "Công An HCMC",
@@ -2994,6 +3028,33 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Girona vs Alavé",
+      "eventInfo": {
+        "teamA": "Girona",
+        "teamB": "Alavés",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd",
+          "drm_key": "4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2e34bc4076b5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Manila Digger vs Buriram",
       "eventInfo": {
         "teamA": "Manila Digger",
@@ -3058,39 +3119,38 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "The Golazo Show vs The Golazo Show",
+      "event_name": "Reus vs Real Sociedad",
       "eventInfo": {
-        "teamA": "The Golazo Show",
-        "teamB": "The Golazo Show",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-        "eventName": "UEFA Europa League Simulcast",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-        "startTime": "11/12/2026 12:00:00 AM"
+        "teamA": "Reus",
+        "teamB": "Real Sociedad",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "17/12/2026 12:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wd4ymk3xxm/out/v1/9a5fe2d2c61a481e86ace627aa315a1a/cenc.mpd",
-          "drm_key": "b052d86f0b709dc4dc1a02e21601f96a:8a378bf82646c815a8dd95543975b613"
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd",
+          "drm_key": "d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066"
         },
         {
-          "channel_name": "PARAMOUNT+ ALT",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wd4ymk3xxm/out/v1/9a5fe2d2c61a481e86ace627aa315a1a/cenc.mpd",
-          "drm_key": "b052d86f0b709dc4dc1a02e21601f96a:8a378bf82646c815a8dd95543975b613"
-        },
-        {
-          "channel_name": "DAZN DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/unlu8d3ok9/out/v1/3f60b904091e4c5eab103e43b62685b2/cenc.mpd",
-          "drm_key": "0a02f4f4a960009e5cdb062f53e4ab1a:4a31a30770398ef6a1ce171941228f25"
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/KFFFAAAA.m3u8"
+          "stream_url": "http://193.47.62.43/hls/HYHYHYAAQQQ.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_0d51a96701cf"
+      "id": "evt_f1ab44d2f505"
     },
     {
       "status": "ENDED",
