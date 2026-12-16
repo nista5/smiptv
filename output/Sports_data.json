@@ -2,12 +2,34 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:25 AM 16-12-2026",
+  "last_update_time": "04:45:28 AM 16-12-2026",
   "total_matches": 73,
-  "live_match": 5,
-  "upcoming_match": 59,
+  "live_match": 6,
+  "upcoming_match": 58,
   "ended_match": 9,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
+      "eventInfo": {
+        "teamA": "IPL Auction 2027",
+        "teamB": "IPL Auction 2027",
+        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "eventName": "IPL Auction 2027",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
+        "startTime": "16/12/2026 11:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7161a67fa1ed"
+    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -123,6 +145,11 @@
       },
       "streams": [
         {
+          "channel_name": "SKY MIX DE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
           "channel_name": "SERVER 4",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8"
         },
@@ -133,6 +160,10 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.55/hls/F666.m3u8"
+        },
+        {
+          "channel_name": "SKY MIX DE HD",
+          "stream_url": "https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8"
         }
       ],
       "isHot": false,
@@ -324,28 +355,6 @@
       ],
       "isHot": false,
       "id": "evt_69bdf4478446"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
-      "eventInfo": {
-        "teamA": "IPL Auction 2027",
-        "teamB": "IPL Auction 2027",
-        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "eventName": "IPL Auction 2027",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
-        "startTime": "16/12/2026 01:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7161a67fa1ed"
     },
     {
       "status": "UPCOMING",
