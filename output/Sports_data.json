@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:32 AM 16-12-2026",
+  "last_update_time": "10:45:22 AM 16-12-2026",
   "total_matches": 96,
-  "live_match": 14,
-  "upcoming_match": 74,
+  "live_match": 15,
+  "upcoming_match": 73,
   "ended_match": 8,
   "matches": [
     {
@@ -52,8 +52,7 @@
         },
         {
           "channel_name": "HOTSTAR HIN (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd",
-          "drm_key": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8"
         },
         {
           "channel_name": "HOTSTAR ENG (IND)",
@@ -78,10 +77,6 @@
         {
           "channel_name": "FANCODE (IND)",
           "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8"
-        },
-        {
-          "channel_name": "STAR SPORTS (IND)",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8"
         },
         {
           "channel_name": "SS HINDI FHD (IND)",
@@ -300,7 +295,7 @@
         },
         {
           "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8"
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8"
         },
         {
           "channel_name": "T SPORTS HD",
@@ -335,6 +330,40 @@
       ],
       "isHot": false,
       "id": "evt_bc2280fb1d5c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "ISL vs ISL",
+      "eventInfo": {
+        "teamA": "ISL",
+        "teamB": "ISL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "16/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (MAL)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13d3cb1010ed"
     },
     {
       "status": "LIVE",
@@ -1052,40 +1081,6 @@
       ],
       "isHot": false,
       "id": "evt_03d761af21a2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "ISL vs ISL",
-      "eventInfo": {
-        "teamA": "ISL",
-        "teamB": "ISL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "16/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (MAL)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_13d3cb1010ed"
     },
     {
       "status": "UPCOMING",
