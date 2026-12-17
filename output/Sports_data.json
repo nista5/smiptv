@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:30 PM 17-12-2026",
+  "last_update_time": "06:45:44 PM 17-12-2026",
   "total_matches": 106,
-  "live_match": 9,
-  "upcoming_match": 83,
-  "ended_match": 14,
+  "live_match": 10,
+  "upcoming_match": 81,
+  "ended_match": 15,
   "matches": [
     {
       "status": "LIVE",
@@ -104,42 +104,6 @@
       ],
       "isHot": false,
       "id": "evt_392e8224167d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Hilal vs Abha",
-      "eventInfo": {
-        "teamA": "Al-Hilal",
-        "teamB": "Abha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "17/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        },
-        {
-          "channel_name": "FOX SOCCER+ HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
-        },
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_425050023f46"
     },
     {
       "status": "LIVE",
@@ -290,6 +254,50 @@
       ],
       "isHot": false,
       "id": "evt_60143c17cc46"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cádiz Vs Sporting Gijón",
+      "eventInfo": {
+        "teamA": "Cádiz",
+        "teamB": "Sporting Gijón",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "18/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13e332d42618"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Andorra Vs CD Tenerife",
+      "eventInfo": {
+        "teamA": "FC Andorra",
+        "teamB": "CD Tenerife",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "18/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8550378214a9"
     },
     {
       "status": "LIVE",
@@ -1568,78 +1576,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Cádiz Vs Sporting Gijón",
-      "eventInfo": {
-        "teamA": "Cádiz",
-        "teamB": "Sporting Gijón",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_13e332d42618"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Andorra Vs CD Tenerife",
-      "eventInfo": {
-        "teamA": "FC Andorra",
-        "teamB": "CD Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8550378214a9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "West Indies Women Vs Pakistan Women",
-      "eventInfo": {
-        "teamA": "West Indies Women",
-        "teamB": "Pakistan Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-        "eventName": "Twenty20 International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "startTime": "18/12/2026 12:00:23 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE 1 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "FANCODE 2 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6d16d78545ed"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "AFC Ajax Vs Getafe",
       "eventInfo": {
         "teamA": "AFC Ajax",
@@ -2139,6 +2075,23 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "South Africa Vs England",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "startTime": "18/12/2026 02:00:33 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6426d24dcffd"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "Melbourne Stars Vs Adelaide Strikers",
       "eventInfo": {
         "teamA": "Melbourne Stars",
@@ -2563,6 +2516,38 @@
       ],
       "isHot": false,
       "id": "evt_aba3c098b322"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Hilal vs Abha",
+      "eventInfo": {
+        "teamA": "Al-Hilal",
+        "teamB": "Abha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "17/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "FOX SOCCER+ HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_425050023f46"
     },
     {
       "status": "ENDED",
