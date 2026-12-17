@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:46 PM 17-12-2026",
+  "last_update_time": "06:15:24 PM 17-12-2026",
   "total_matches": 106,
-  "live_match": 8,
-  "upcoming_match": 84,
+  "live_match": 9,
+  "upcoming_match": 83,
   "ended_match": 14,
   "matches": [
     {
@@ -184,6 +184,28 @@
       ],
       "isHot": false,
       "id": "evt_efcaf03bfa90"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Leiria vs Porto",
+      "eventInfo": {
+        "teamA": "Leiria",
+        "teamB": "Porto",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3000/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "18/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_04d2ce3c557c"
     },
     {
       "status": "LIVE",
@@ -898,28 +920,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Leiria vs Porto",
-      "eventInfo": {
-        "teamA": "Leiria",
-        "teamB": "Porto",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3000/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
-        "eventName": "Taça de Portugal",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
-        "startTime": "18/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_04d2ce3c557c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Lugano vs Sint-Truiden",
       "eventInfo": {
         "teamA": "Lugano",
@@ -1578,7 +1578,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "startTime": "18/12/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_13e332d42618"
     },
@@ -1595,7 +1600,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "startTime": "18/12/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?"
+        }
+      ],
       "isHot": false,
       "id": "evt_8550378214a9"
     },
@@ -2575,10 +2585,6 @@
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.59/hls/VEEEQQQQAA.m3u8"
-        },
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?"
         }
       ],
       "isHot": false,
