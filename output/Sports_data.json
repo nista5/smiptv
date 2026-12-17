@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:28 AM 17-12-2026",
+  "last_update_time": "07:45:22 AM 17-12-2026",
   "total_matches": 106,
-  "live_match": 5,
-  "upcoming_match": 92,
+  "live_match": 6,
+  "upcoming_match": 91,
   "ended_match": 9,
   "matches": [
     {
@@ -61,6 +61,28 @@
       ],
       "isHot": false,
       "id": "evt_251fbc7892be"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "HUR vs HEA",
+      "eventInfo": {
+        "teamA": "HUR",
+        "teamB": "HEA",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "17/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e392bd91a4b0"
     },
     {
       "status": "LIVE",
@@ -182,28 +204,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_fcd750f543fe"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "HUR vs HEA",
-      "eventInfo": {
-        "teamA": "HUR",
-        "teamB": "HEA",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "17/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e392bd91a4b0"
     },
     {
       "status": "UPCOMING",
