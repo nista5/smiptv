@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:34 AM 17-12-2026",
+  "last_update_time": "02:45:24 AM 17-12-2026",
   "total_matches": 92,
-  "live_match": 19,
+  "live_match": 14,
   "upcoming_match": 34,
-  "ended_match": 39,
+  "ended_match": 44,
   "matches": [
     {
       "status": "LIVE",
@@ -113,32 +113,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Celtics vs Wizard",
-      "eventInfo": {
-        "teamA": "Celtics",
-        "teamB": "Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA LIVE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d4a06093bf62"
-    },
-    {
-      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -189,50 +163,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Hornets vs Clipper",
-      "eventInfo": {
-        "teamA": "Hornets",
-        "teamB": "Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0ea9564d5807"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Magic vs Cavalier",
-      "eventInfo": {
-        "teamA": "Magic",
-        "teamB": "Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f1897f323021"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Nets vs Maverick",
       "eventInfo": {
         "teamA": "Nets",
@@ -255,28 +185,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Pacers vs Warrior",
-      "eventInfo": {
-        "teamA": "Pacers",
-        "teamB": "Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9ffee5d68e70"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Pelicans vs Knick",
       "eventInfo": {
         "teamA": "Pelicans",
@@ -290,28 +198,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_518b27e7c2fc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pistons vs Sun",
-      "eventInfo": {
-        "teamA": "Pistons",
-        "teamB": "Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_61fd3fc3b80e"
     },
     {
       "status": "LIVE",
@@ -2796,6 +2682,32 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Celtics vs Wizard",
+      "eventInfo": {
+        "teamA": "Celtics",
+        "teamB": "Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d4a06093bf62"
+    },
+    {
+      "status": "ENDED",
       "Category": "Other",
       "event_name": "DARTS PDC vs DARTS PDC",
       "eventInfo": {
@@ -2825,6 +2737,50 @@
       ],
       "isHot": false,
       "id": "evt_bc2beb8eb4e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Hornets vs Clipper",
+      "eventInfo": {
+        "teamA": "Hornets",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0ea9564d5807"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Magic vs Cavalier",
+      "eventInfo": {
+        "teamA": "Magic",
+        "teamB": "Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f1897f323021"
     },
     {
       "status": "ENDED",
@@ -2887,6 +2843,50 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pacers vs Warrior",
+      "eventInfo": {
+        "teamA": "Pacers",
+        "teamB": "Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9ffee5d68e70"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pistons vs Sun",
+      "eventInfo": {
+        "teamA": "Pistons",
+        "teamB": "Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_61fd3fc3b80e"
     },
     {
       "status": "ENDED",
