@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:42 AM 17-12-2026",
+  "last_update_time": "05:15:28 AM 17-12-2026",
   "total_matches": 106,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 93,
-  "ended_match": 8,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -93,23 +93,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Timberwolves vs Laker",
-      "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 08:30:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_34ab7f06cda2"
     },
     {
       "status": "LIVE",
@@ -2796,6 +2779,23 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Laker",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "17/12/2026 08:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34ab7f06cda2"
     },
     {
       "status": "ENDED",
