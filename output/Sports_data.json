@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:30:35 PM 17-12-2026",
-  "total_matches": 106,
-  "live_match": 31,
-  "upcoming_match": 59,
-  "ended_match": 16,
+  "last_update_time": "08:45:23 PM 17-12-2026",
+  "total_matches": 99,
+  "live_match": 47,
+  "upcoming_match": 42,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -84,32 +84,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Andorra vs Tenerife",
-      "eventInfo": {
-        "teamA": "Andorra",
-        "teamB": "Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/EEEE.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1c48d0e68458"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Atalanta vs Mjällby",
       "eventInfo": {
         "teamA": "Atalanta",
@@ -154,8 +128,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/VDDDDQQ.m3u8"
         }
       ],
       "isHot": false,
@@ -230,8 +209,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/S444QQQQAAAQ.m3u8"
         }
       ],
       "isHot": false,
@@ -294,32 +273,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Cádiz vs Sporting",
-      "eventInfo": {
-        "teamA": "Cádiz",
-        "teamB": "Sporting",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/EEEEA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_efcaf03bfa90"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Fleetwood vs Everton",
       "eventInfo": {
         "teamA": "Fleetwood",
@@ -331,6 +284,11 @@
         "startTime": "18/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xcv2mogx5u/out/v1/e087e6b048594d9e956d5bc484356701/cenc.mpd",
+          "drm_key": "d64da8506820e42255fc040f4fed8600:7208fdf4a9f190f2f2d3932fd2969733"
+        },
         {
           "channel_name": "PARAMOUNT+ FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd",
@@ -353,8 +311,8 @@
         },
         {
           "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
         },
         {
           "channel_name": "NOVA SPORTS FHD",
@@ -862,46 +820,550 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Cádiz Vs Sporting Gijón",
+      "event_name": "AFC Ajax Vs Getafe",
       "eventInfo": {
-        "teamA": "Cádiz",
-        "teamB": "Sporting Gijón",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
+        "teamA": "AFC Ajax",
+        "teamB": "Getafe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "HD",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?"
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qnz2o4albl/out/v1/eb45dee6d41f4c2ab52158869cf5ff31/cenc.mpd",
+          "drm_key": "8c8fccdf67c262069fad7e145c74a246:1a1a3334b741c0ff3dfc851accadabe8"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd",
+          "drm_key": "1dae2ae1befc2a00f366700246f3f0af:503c2a613834db9cf50376d7fe256fc3"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1712/ENG/master.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_13e332d42618"
+      "id": "evt_668d6f70c2fa"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "FC Andorra Vs CD Tenerife",
+      "event_name": "AS Monaco Vs Lincoln Red Imps",
       "eventInfo": {
-        "teamA": "FC Andorra",
-        "teamB": "CD Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 12:00:00 AM"
+        "teamA": "AS Monaco",
+        "teamB": "Lincoln Red Imps",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/126304/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?"
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_8550378214a9"
+      "id": "evt_11e5468a4101"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Atalanta Vs Mjällby AIF",
+      "eventInfo": {
+        "teamA": "Atalanta",
+        "teamB": "Mjällby AIF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1783/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5kotqgcl5b/out/v1/a2cc03b0bc9a4fb0ab5c0bd80be94c55/cenc.mpd",
+          "drm_key": "c94bb8eab5bcbeb1d4e5f65cb9685b30:0ab0a0f21928a4033a2f6c686f4f7982"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
+          "drm_key": "a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678"
+        },
+        {
+          "channel_name": "SPORT 1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037140/footlive1712/ENG/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_07bff32ba69d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "CSKA Sofia Vs FC Thun",
+      "eventInfo": {
+        "teamA": "CSKA Sofia",
+        "teamB": "FC Thun",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3275/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2454/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd",
+          "drm_key": "6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7042e4c3dc57"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Lugano Vs Sint-Truidense VV",
+      "eventInfo": {
+        "teamA": "FC Lugano",
+        "teamB": "Sint-Truidense VV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2443/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4ad74a25c908"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Midtjylland Vs HNK Hajduk Split",
+      "eventInfo": {
+        "teamA": "FC Midtjylland",
+        "teamB": "HNK Hajduk Split",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1289/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2036/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uuqgvhns5n/out/v1/2cb2f697388c426aaee50ab275d55f8f/cenc.mpd",
+          "drm_key": "8d6c5bfc2c3a42d780c770d6ee4b49c0:2f4f5d4c4c42f4919e0e786d8cd32880"
+        },
+        {
+          "channel_name": "SPORT 2 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_752b5863beab"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Nordsjælland Vs Kuopion Palloseura",
+      "eventInfo": {
+        "teamA": "FC Nordsjælland",
+        "teamB": "Kuopion Palloseura",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1292/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2244/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd",
+          "drm_key": "82d4998faafa30695baad3ce00a8c019:e065966a658488025c00ab5e76afa755"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6487cb2f489f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FC Twente Vs FC Kairat Almaty",
+      "eventInfo": {
+        "teamA": "FC Twente",
+        "teamB": "FC Kairat Almaty",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2955/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5172/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd",
+          "drm_key": "4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6895365eaa65"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FK Borac Banja Luka Vs Riga FC",
+      "eventInfo": {
+        "teamA": "FK Borac Banja Luka",
+        "teamB": "Riga FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5235/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/162368/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd",
+          "drm_key": "b9ace79c97ff7f242a620941644720be:42e9b65379ad14a56208007cdaa2b71d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_53314d493c30"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FK Crvena zvezda Vs Trabzonspor",
+      "eventInfo": {
+        "teamA": "FK Crvena zvezda",
+        "teamB": "Trabzonspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5149/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a2wqyo1p5x/out/v1/aea81ea32bbd41f4b012be6ef18d514f/cenc.mpd",
+          "drm_key": "9dd542d314ced0759bff3620fefa94b7:fef6a526228cde460bc1a0855254ba3e"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd",
+          "drm_key": "e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037139/footlive1712/ENG/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b38327138f1c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FK Jablonec Vs FC Iberia 1999",
+      "eventInfo": {
+        "teamA": "FK Jablonec",
+        "teamB": "FC Iberia 1999",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2205/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/116312/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zdzgjneupn/out/v1/aa0525201a644b278a9bf77f0420a281/cenc.mpd",
+          "drm_key": "09e679437559d79ad8f0d9cba4c3f4d7:ed1ff295bdcac2af7649fc2aa71380dc"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_81728e7bad9b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FK Kauno Žalgiris Vs SC Freiburg",
+      "eventInfo": {
+        "teamA": "FK Kauno Žalgiris",
+        "teamB": "SC Freiburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/80741/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nzjnhmy5bt/out/v1/ce228924eb1b40d7a021e0f6bcf34511/cenc.mpd",
+          "drm_key": "2f301b0d57675015616bead67eece179:10af406468c8cae871c113cc09ede1d4"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd",
+          "drm_key": "99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/footlive1712/ENG/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d14cb85f8be1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Fleetwood Town Vs Everton",
+      "eventInfo": {
+        "teamA": "Fleetwood Town",
+        "teamB": "Everton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/23959/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd",
+          "drm_key": "8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76"
+        },
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "SKY SPORT PL - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+        },
+        {
+          "channel_name": "CBS SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "NOVA SPORTS - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2e8c5b9c961c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Inter Club d'Escaldes Vs AGF",
+      "eventInfo": {
+        "teamA": "Inter Club d'Escaldes",
+        "teamB": "AGF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/37946/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1291/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jhkvhzfw7q/out/v1/0635e661d27e418aa7ef056d046aaacb/cenc.mpd",
+          "drm_key": "4ef483b7fd8aa03caf20860119568821:001f35256d25b3502bba9af164066659"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_62cdf5774dcb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "KAA Gent Vs SK Brann",
+      "eventInfo": {
+        "teamA": "KAA Gent",
+        "teamB": "SK Brann",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2903/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1159/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd",
+          "drm_key": "a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_66f77f2207c9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Pafos FC Vs Heart of Midlothian",
+      "eventInfo": {
+        "teamA": "Pafos FC",
+        "teamB": "Heart of Midlothian",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/171626/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3bd783b1be6a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Panathinaikos FC Vs Brighton & Hove Albion",
+      "eventInfo": {
+        "teamA": "Panathinaikos FC",
+        "teamB": "Brighton & Hove Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3248/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6d5a1bb1c0ee"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Real Ávila CF Vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Real Ávila CF",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "DAZN DE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
+          "drm_key": "0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_07797739e436"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Sporting Braga Vs KF Egnatia",
+      "eventInfo": {
+        "teamA": "Sporting Braga",
+        "teamB": "KF Egnatia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264619/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd",
+          "drm_key": "4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e57322688d6a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Universitatea Craiova Vs FC København",
+      "eventInfo": {
+        "teamA": "Universitatea Craiova",
+        "teamB": "FC København",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/116223/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1284/image",
+        "eventName": "UEFA Conference League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+        "startTime": "18/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_289a431e0753"
     },
     {
       "status": "LIVE",
@@ -919,6 +1381,120 @@
       "streams": [],
       "isHot": false,
       "id": "evt_fcd750f543fe"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "AUS vs NZ",
+      "eventInfo": {
+        "teamA": "AUS",
+        "teamB": "NZ",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "startTime": "18/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_251fbc7892be"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "ILT20 vs ILT20",
+      "eventInfo": {
+        "teamA": "ILT20",
+        "teamB": "ILT20",
+        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "eventName": "International League T20 2026",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "startTime": "18/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "drm_key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "drm_key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
+        },
+        {
+          "channel_name": "TAMASHA FHD",
+          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+        },
+        {
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        },
+        {
+          "channel_name": "ZEE ZEST (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
+        },
+        {
+          "channel_name": "UNITE SPORTS (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "drm_key": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0be61e057d00"
     },
     {
       "status": "UPCOMING",
@@ -1022,12 +1598,8 @@
       "streams": [
         {
           "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8"
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
         }
       ],
       "isHot": false,
@@ -1220,6 +1792,36 @@
       ],
       "isHot": false,
       "id": "evt_77054b13b7de"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "ISL vs ISL",
+      "eventInfo": {
+        "teamA": "ISL",
+        "teamB": "ISL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "20/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13d3cb1010ed"
     },
     {
       "status": "UPCOMING",
@@ -1673,521 +2275,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AFC Ajax Vs Getafe",
-      "eventInfo": {
-        "teamA": "AFC Ajax",
-        "teamB": "Getafe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd",
-          "drm_key": "1dae2ae1befc2a00f366700246f3f0af:503c2a613834db9cf50376d7fe256fc3"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_668d6f70c2fa"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AS Monaco Vs Lincoln Red Imps",
-      "eventInfo": {
-        "teamA": "AS Monaco",
-        "teamB": "Lincoln Red Imps",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/126304/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_11e5468a4101"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Atalanta Vs Mjällby AIF",
-      "eventInfo": {
-        "teamA": "Atalanta",
-        "teamB": "Mjällby AIF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1783/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
-          "drm_key": "a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678"
-        },
-        {
-          "channel_name": "SPORT 1 CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_07bff32ba69d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "CSKA Sofia Vs FC Thun",
-      "eventInfo": {
-        "teamA": "CSKA Sofia",
-        "teamB": "FC Thun",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3275/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2454/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd",
-          "drm_key": "6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7042e4c3dc57"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Lugano Vs Sint-Truidense VV",
-      "eventInfo": {
-        "teamA": "FC Lugano",
-        "teamB": "Sint-Truidense VV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2443/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4ad74a25c908"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Midtjylland Vs HNK Hajduk Split",
-      "eventInfo": {
-        "teamA": "FC Midtjylland",
-        "teamB": "HNK Hajduk Split",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1289/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2036/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uuqgvhns5n/out/v1/2cb2f697388c426aaee50ab275d55f8f/cenc.mpd",
-          "drm_key": "8d6c5bfc2c3a42d780c770d6ee4b49c0:2f4f5d4c4c42f4919e0e786d8cd32880"
-        },
-        {
-          "channel_name": "SPORT 2 CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_752b5863beab"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Nordsjælland Vs Kuopion Palloseura",
-      "eventInfo": {
-        "teamA": "FC Nordsjælland",
-        "teamB": "Kuopion Palloseura",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1292/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2244/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd",
-          "drm_key": "82d4998faafa30695baad3ce00a8c019:e065966a658488025c00ab5e76afa755"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6487cb2f489f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Twente Vs FC Kairat Almaty",
-      "eventInfo": {
-        "teamA": "FC Twente",
-        "teamB": "FC Kairat Almaty",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5172/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd",
-          "drm_key": "4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6895365eaa65"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FK Borac Banja Luka Vs Riga FC",
-      "eventInfo": {
-        "teamA": "FK Borac Banja Luka",
-        "teamB": "Riga FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5235/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/162368/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd",
-          "drm_key": "b9ace79c97ff7f242a620941644720be:42e9b65379ad14a56208007cdaa2b71d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_53314d493c30"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FK Crvena zvezda Vs Trabzonspor",
-      "eventInfo": {
-        "teamA": "FK Crvena zvezda",
-        "teamB": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5149/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd",
-          "drm_key": "e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b38327138f1c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FK Jablonec Vs FC Iberia 1999",
-      "eventInfo": {
-        "teamA": "FK Jablonec",
-        "teamB": "FC Iberia 1999",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2205/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/116312/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_81728e7bad9b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FK Kauno Žalgiris Vs SC Freiburg",
-      "eventInfo": {
-        "teamA": "FK Kauno Žalgiris",
-        "teamB": "SC Freiburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/80741/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd",
-          "drm_key": "99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d14cb85f8be1"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Fleetwood Town Vs Everton",
-      "eventInfo": {
-        "teamA": "Fleetwood Town",
-        "teamB": "Everton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23959/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "eventName": "EFL Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd",
-          "drm_key": "8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "SKY SPORT PL - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "channel_name": "CBS SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "NOVA SPORTS - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2e8c5b9c961c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Inter Club d'Escaldes Vs AGF",
-      "eventInfo": {
-        "teamA": "Inter Club d'Escaldes",
-        "teamB": "AGF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/37946/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1291/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_62cdf5774dcb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "KAA Gent Vs SK Brann",
-      "eventInfo": {
-        "teamA": "KAA Gent",
-        "teamB": "SK Brann",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2903/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1159/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd",
-          "drm_key": "a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_66f77f2207c9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Pafos FC Vs Heart of Midlothian",
-      "eventInfo": {
-        "teamA": "Pafos FC",
-        "teamB": "Heart of Midlothian",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/171626/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3bd783b1be6a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Panathinaikos FC Vs Brighton & Hove Albion",
-      "eventInfo": {
-        "teamA": "Panathinaikos FC",
-        "teamB": "Brighton & Hove Albion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3248/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6d5a1bb1c0ee"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Real Ávila CF Vs Real Madrid",
-      "eventInfo": {
-        "teamA": "Real Ávila CF",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "DAZN DE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
-          "drm_key": "0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_07797739e436"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Sporting Braga Vs KF Egnatia",
-      "eventInfo": {
-        "teamA": "Sporting Braga",
-        "teamB": "KF Egnatia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264619/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd",
-          "drm_key": "4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e57322688d6a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Universitatea Craiova Vs FC København",
-      "eventInfo": {
-        "teamA": "Universitatea Craiova",
-        "teamB": "FC København",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/116223/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1284/image",
-        "eventName": "UEFA Conference League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "startTime": "18/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_289a431e0753"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "New Zealand Women Vs Bangladesh Women",
       "eventInfo": {
@@ -2627,239 +2714,6 @@
     {
       "status": "ENDED",
       "Category": "Cricket",
-      "event_name": "AUS vs NZ",
-      "eventInfo": {
-        "teamA": "AUS",
-        "teamB": "NZ",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "Trans-Tasman Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "startTime": "17/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-          "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_251fbc7892be"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "HUR vs HEA",
-      "eventInfo": {
-        "teamA": "HUR",
-        "teamB": "HEA",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "17/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "drm_key": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "channel_name": "FANCODE AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "drm_key": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/KKKK.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e392bd91a4b0"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "ILT20 vs ILT20",
-      "eventInfo": {
-        "teamA": "ILT20",
-        "teamB": "ILT20",
-        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "eventName": "International League T20 2026",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "startTime": "17/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
-          "drm_key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
-          "drm_key": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
-        },
-        {
-          "channel_name": "TAMASHA FHD",
-          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        },
-        {
-          "channel_name": "ZEE ZEST (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "drm_key": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
-        },
-        {
-          "channel_name": "UNITE SPORTS (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "drm_key": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0be61e057d00"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
-      "eventInfo": {
-        "teamA": "IPL Auction 2027",
-        "teamB": "IPL Auction 2027",
-        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "eventName": "IPL Auction 2027",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
-        "startTime": "16/12/2026 11:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
-          "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
-          "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8"
-        },
-        {
-          "channel_name": "HOTSTAR HIN (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
-          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
-        },
-        {
-          "channel_name": "HOTSTAR ENG (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd",
-          "drm_key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        },
-        {
-          "channel_name": "HOTSTAR TAM (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd",
-          "drm_key": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
-        },
-        {
-          "channel_name": "HOTSTAR TEL (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd",
-          "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
-        },
-        {
-          "channel_name": "HOTSTAR KAN (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd",
-          "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
-        },
-        {
-          "channel_name": "STAR ENGLISH HD",
-          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp"
-        },
-        {
-          "channel_name": "STAR HINDI HD",
-          "stream_url": "https://spchown.bondsplive.site/852143/logosp.webp"
-        },
-        {
-          "channel_name": "WILLOW2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
-          "drm_key": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/PPPP.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7161a67fa1ed"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
       "event_name": "SA vs ENG",
       "eventInfo": {
         "teamA": "SA",
@@ -2901,64 +2755,6 @@
       ],
       "isHot": false,
       "id": "evt_aba3c098b322"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Hilal vs Abha",
-      "eventInfo": {
-        "teamA": "Al-Hilal",
-        "teamB": "Abha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "17/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        },
-        {
-          "channel_name": "FOX SOCCER+ HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_425050023f46"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Riyadh vs Al-Ittihad",
-      "eventInfo": {
-        "teamA": "Al-Riyadh",
-        "teamB": "Al-Ittihad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "17/12/2026 08:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/VEEEQQQQAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_da45eaf1fae9"
     },
     {
       "status": "ENDED",
@@ -3020,36 +2816,6 @@
       ],
       "isHot": false,
       "id": "evt_d1ca08249045"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "ISL vs ISL",
-      "eventInfo": {
-        "teamA": "ISL",
-        "teamB": "ISL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "17/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_13d3cb1010ed"
     },
     {
       "status": "ENDED",
@@ -3226,23 +2992,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Timberwolves vs Laker",
-      "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "17/12/2026 08:30:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_34ab7f06cda2"
-    },
-    {
-      "status": "ENDED",
       "Category": "Boxing",
       "event_name": "TNA iMPACT vs TNA iMPACT",
       "eventInfo": {
@@ -3262,6 +3011,50 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Cádiz Vs Sporting Gijón",
+      "eventInfo": {
+        "teamA": "Cádiz",
+        "teamB": "Sporting Gijón",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "18/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13e332d42618"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "FC Andorra Vs CD Tenerife",
+      "eventInfo": {
+        "teamA": "FC Andorra",
+        "teamB": "CD Tenerife",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "18/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8550378214a9"
     }
   ]
 }
