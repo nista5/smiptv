@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:51 PM 17-12-2026",
-  "total_matches": 108,
-  "live_match": 7,
+  "last_update_time": "12:15:23 PM 17-12-2026",
+  "total_matches": 107,
+  "live_match": 6,
   "upcoming_match": 91,
   "ended_match": 10,
   "matches": [
@@ -195,46 +195,6 @@
       ],
       "isHot": false,
       "id": "evt_6426d24dcffd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Hobart Hurricanes Vs Brisbane Heat",
-      "eventInfo": {
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "17/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "drm_key": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "drm_key": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_791472f736d2"
     },
     {
       "status": "LIVE",
