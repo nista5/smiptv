@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:36 PM 18-12-2026",
+  "last_update_time": "04:15:41 PM 18-12-2026",
   "total_matches": 145,
-  "live_match": 9,
-  "upcoming_match": 127,
+  "live_match": 14,
+  "upcoming_match": 122,
   "ended_match": 9,
   "matches": [
     {
@@ -144,6 +144,116 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Amedspor vs Göztepe",
+      "eventInfo": {
+        "teamA": "Amedspor",
+        "teamB": "Göztepe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_15bb276d925c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Kasımpaşa vs Fenerbahçe",
+      "eventInfo": {
+        "teamA": "Kasımpaşa",
+        "teamB": "Fenerbahçe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_49b3353357d4"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Nice vs Toulouse",
+      "eventInfo": {
+        "teamA": "Nice",
+        "teamB": "Toulouse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e05b62ba6eb7"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Nîmes vs Canne",
+      "eventInfo": {
+        "teamA": "Nîmes",
+        "teamB": "Cannes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1663/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1755/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c64d36e5b268"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Reims vs Rouen",
+      "eventInfo": {
+        "teamA": "Reims",
+        "teamB": "Rouen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1682/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4493/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_87e5db38e45e"
+    },
+    {
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Florida Atlantic vs Connecticut",
       "eventInfo": {
@@ -157,8 +267,9 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "TSN SPORTS 3",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         }
       ],
       "isHot": false,
@@ -638,28 +749,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Amedspor vs Göztepe",
-      "eventInfo": {
-        "teamA": "Amedspor",
-        "teamB": "Göztepe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_15bb276d925c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Aviron Bayonnais vs Anger",
       "eventInfo": {
         "teamA": "Aviron Bayonnais",
@@ -844,28 +933,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Kasımpaşa vs Fenerbahçe",
-      "eventInfo": {
-        "teamA": "Kasımpaşa",
-        "teamB": "Fenerbahçe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_49b3353357d4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Lecce vs Inter",
       "eventInfo": {
         "teamA": "Lecce",
@@ -906,50 +973,6 @@
       ],
       "isHot": false,
       "id": "evt_3d47a28f8510"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Nice vs Toulouse",
-      "eventInfo": {
-        "teamA": "Nice",
-        "teamB": "Toulouse",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e05b62ba6eb7"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Nîmes vs Canne",
-      "eventInfo": {
-        "teamA": "Nîmes",
-        "teamB": "Cannes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1663/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1755/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c64d36e5b268"
     },
     {
       "status": "UPCOMING",
@@ -1016,28 +1039,6 @@
       ],
       "isHot": false,
       "id": "evt_852add6a31e9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Reims vs Rouen",
-      "eventInfo": {
-        "teamA": "Reims",
-        "teamB": "Rouen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1682/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4493/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_87e5db38e45e"
     },
     {
       "status": "UPCOMING",
