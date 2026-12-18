@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:27 AM 18-12-2026",
+  "last_update_time": "02:45:23 AM 18-12-2026",
   "total_matches": 77,
-  "live_match": 11,
+  "live_match": 9,
   "upcoming_match": 33,
-  "ended_match": 33,
+  "ended_match": 35,
   "matches": [
     {
       "status": "LIVE",
@@ -84,32 +84,6 @@
       ],
       "isHot": false,
       "id": "evt_2638a125f110"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "76ers vs Maverick",
-      "eventInfo": {
-        "teamA": "76ers",
-        "teamB": "Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "18/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA LIVE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7e13ff1f7387"
     },
     {
       "status": "LIVE",
@@ -203,32 +177,6 @@
       ],
       "isHot": false,
       "id": "evt_0f7039624a4d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pacers vs Trail Blazer",
-      "eventInfo": {
-        "teamA": "Pacers",
-        "teamB": "Trail Blazers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "18/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "5 STARS HD",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b04c7db051a0"
     },
     {
       "status": "LIVE",
@@ -2348,6 +2296,32 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "76ers vs Maverick",
+      "eventInfo": {
+        "teamA": "76ers",
+        "teamB": "Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "18/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7e13ff1f7387"
+    },
+    {
+      "status": "ENDED",
       "Category": "Tennis",
       "event_name": "ATP 250 vs Stockholm Open",
       "eventInfo": {
@@ -2481,6 +2455,32 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pacers vs Trail Blazer",
+      "eventInfo": {
+        "teamA": "Pacers",
+        "teamB": "Trail Blazers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "18/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "5 STARS HD",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b04c7db051a0"
     },
     {
       "status": "ENDED",
