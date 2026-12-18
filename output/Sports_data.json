@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:37 PM 18-12-2026",
-  "total_matches": 144,
-  "live_match": 17,
-  "upcoming_match": 115,
-  "ended_match": 12,
+  "last_update_time": "07:15:45 PM 18-12-2026",
+  "total_matches": 143,
+  "live_match": 25,
+  "upcoming_match": 105,
+  "ended_match": 13,
   "matches": [
     {
       "status": "LIVE",
@@ -92,6 +92,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Aviron Bayonnais vs Anger",
+      "eventInfo": {
+        "teamA": "Aviron Bayonnais",
+        "teamB": "Angers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6914/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e280b769b2f2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Bayern vs Bremen",
       "eventInfo": {
         "teamA": "Bayern",
@@ -121,6 +143,50 @@
       ],
       "isHot": false,
       "id": "evt_e40f09c19a9f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Cambridge vs Stevenage",
+      "eventInfo": {
+        "teamA": "Cambridge",
+        "teamB": "Stevenage",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/63/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1d52323e9a18"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Clermont vs Red Star",
+      "eventInfo": {
+        "teamA": "Clermont",
+        "teamB": "Red Star",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/52874/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_53d3413d8f27"
     },
     {
       "status": "LIVE",
@@ -251,6 +317,44 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Lecce vs Inter",
+      "eventInfo": {
+        "teamA": "Lecce",
+        "teamB": "Inter",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "SPORT 1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_652b3a3bc112"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Nice vs Toulouse",
       "eventInfo": {
         "teamA": "Nice",
@@ -314,6 +418,51 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Oberlauterbach Eberbach vs Strasbourg",
+      "eventInfo": {
+        "teamA": "Oberlauterbach Eberbach",
+        "teamB": "Strasbourg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SportDigital Fussball FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f31f4848b003"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Pontarlier vs Saint-Étienne",
+      "eventInfo": {
+        "teamA": "Pontarlier",
+        "teamB": "Saint-Étienne",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/59241/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1678/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_852add6a31e9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Reims vs Rouen",
       "eventInfo": {
         "teamA": "Reims",
@@ -336,6 +485,34 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "S. Bordelais vs Lorient",
+      "eventInfo": {
+        "teamA": "S. Bordelais",
+        "teamB": "Lorient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_88c94767ab94"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Telstar vs Willem II",
       "eventInfo": {
         "teamA": "Telstar",
@@ -348,12 +525,56 @@
       },
       "streams": [
         {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/K8888QQQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0a77b8a9c1d1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Versailles vs Nante",
+      "eventInfo": {
+        "teamA": "Versailles",
+        "teamB": "Nantes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_0a77b8a9c1d1"
+      "id": "evt_d2c6a33194f3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "West Brom vs Sheffield Utd",
+      "eventInfo": {
+        "teamA": "West Brom",
+        "teamB": "Sheffield Utd",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_abce5f4fea59"
     },
     {
       "status": "LIVE",
@@ -377,29 +598,6 @@
       ],
       "isHot": false,
       "id": "evt_8ac23b67cf89"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Florida Atlantic vs Connecticut",
-      "eventInfo": {
-        "teamA": "Florida Atlantic",
-        "teamB": "Connecticut",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/188055/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4382/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "18/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 3",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_291cd3edae54"
     },
     {
       "status": "LIVE",
@@ -839,28 +1037,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Aviron Bayonnais vs Anger",
-      "eventInfo": {
-        "teamA": "Aviron Bayonnais",
-        "teamB": "Angers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6914/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e280b769b2f2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Brisbane Roar vs Western Sydney",
       "eventInfo": {
         "teamA": "Brisbane Roar",
@@ -879,50 +1055,6 @@
       ],
       "isHot": false,
       "id": "evt_b6bca6947f5c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Cambridge vs Stevenage",
-      "eventInfo": {
-        "teamA": "Cambridge",
-        "teamB": "Stevenage",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/63/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1d52323e9a18"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Clermont vs Red Star",
-      "eventInfo": {
-        "teamA": "Clermont",
-        "teamB": "Red Star",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1680/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/52874/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_53d3413d8f27"
     },
     {
       "status": "UPCOMING",
@@ -957,44 +1089,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Lecce vs Inter",
-      "eventInfo": {
-        "teamA": "Lecce",
-        "teamB": "Inter",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "SPORT 1 CZ FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_652b3a3bc112"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Melbourne City vs Melbourne Victory",
       "eventInfo": {
         "teamA": "Melbourne City",
@@ -1013,79 +1107,6 @@
       ],
       "isHot": false,
       "id": "evt_3d47a28f8510"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Oberlauterbach Eberbach vs Strasbourg",
-      "eventInfo": {
-        "teamA": "Oberlauterbach Eberbach",
-        "teamB": "Strasbourg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SportDigital Fussball FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f31f4848b003"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Pontarlier vs Saint-Étienne",
-      "eventInfo": {
-        "teamA": "Pontarlier",
-        "teamB": "Saint-Étienne",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59241/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1678/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_852add6a31e9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "S. Bordelais vs Lorient",
-      "eventInfo": {
-        "teamA": "S. Bordelais",
-        "teamB": "Lorient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "beIN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_88c94767ab94"
     },
     {
       "status": "UPCOMING",
@@ -1112,28 +1133,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Versailles vs Nante",
-      "eventInfo": {
-        "teamA": "Versailles",
-        "teamB": "Nantes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d2c6a33194f3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Wellington vs Auckland",
       "eventInfo": {
         "teamA": "Wellington",
@@ -1152,28 +1151,6 @@
       ],
       "isHot": false,
       "id": "evt_9a44274fc936"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "West Brom vs Sheffield Utd",
-      "eventInfo": {
-        "teamA": "West Brom",
-        "teamB": "Sheffield Utd",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_abce5f4fea59"
     },
     {
       "status": "UPCOMING",
@@ -1792,12 +1769,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
         "startTime": "19/12/2026 01:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_fa949482c7bf"
     },
@@ -1817,23 +1789,6 @@
       "streams": [],
       "isHot": false,
       "id": "evt_22a71018cf6f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Versailles 78 Vs Nantes",
-      "eventInfo": {
-        "teamA": "FC Versailles 78",
-        "teamB": "Nantes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_a1eded9a68c6"
     },
     {
       "status": "UPCOMING",
@@ -3482,6 +3437,29 @@
       ],
       "isHot": false,
       "id": "evt_bc2beb8eb4e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Florida Atlantic vs Connecticut",
+      "eventInfo": {
+        "teamA": "Florida Atlantic",
+        "teamB": "Connecticut",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/188055/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4382/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "18/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 3",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_291cd3edae54"
     },
     {
       "status": "ENDED",
