@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:36 AM 18-12-2026",
-  "total_matches": 77,
+  "last_update_time": "03:15:25 AM 18-12-2026",
+  "total_matches": 91,
   "live_match": 9,
-  "upcoming_match": 33,
+  "upcoming_match": 47,
   "ended_match": 35,
   "matches": [
     {
@@ -1185,6 +1185,244 @@
       ],
       "isHot": false,
       "id": "evt_60143c17cc46"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Taawoun Vs Al Faisaly",
+      "eventInfo": {
+        "teamA": "Al-Taawoun",
+        "teamB": "Al Faisaly",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "18/12/2026 08:45:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_94fbab41c12a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Amedspor Vs Göztepe",
+      "eventInfo": {
+        "teamA": "Amedspor",
+        "teamB": "Göztepe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_15bb276d925c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Kasımpaşa Vs Fenerbahçe",
+      "eventInfo": {
+        "teamA": "Kasımpaşa",
+        "teamB": "Fenerbahçe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_49b3353357d4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "OGC Nice Vs Toulouse",
+      "eventInfo": {
+        "teamA": "OGC Nice",
+        "teamB": "Toulouse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "18/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ab427c05ec70"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "1. FC Nürnberg Vs VfL Osnabrück",
+      "eventInfo": {
+        "teamA": "1. FC Nürnberg",
+        "teamB": "VfL Osnabrück",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "18/12/2026 11:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_7ebd2db09812"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Energie Cottbus Vs Holstein Kiel",
+      "eventInfo": {
+        "teamA": "Energie Cottbus",
+        "teamB": "Holstein Kiel",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "18/12/2026 11:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_53c468f911bc"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Frosinone Vs Lazio",
+      "eventInfo": {
+        "teamA": "Frosinone",
+        "teamB": "Lazio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "18/12/2026 11:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fd5539e84d0d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "SC Telstar Vs Willem II Tilburg",
+      "eventInfo": {
+        "teamA": "SC Telstar",
+        "teamB": "Willem II Tilburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "19/12/2026 01:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fa949482c7bf"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Bayern München Vs SV Werder Bremen",
+      "eventInfo": {
+        "teamA": "FC Bayern München",
+        "teamB": "SV Werder Bremen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "19/12/2026 01:30:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_22a71018cf6f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Versailles 78 Vs Nantes",
+      "eventInfo": {
+        "teamA": "FC Versailles 78",
+        "teamB": "Nantes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_a1eded9a68c6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Lecce Vs Inter",
+      "eventInfo": {
+        "teamA": "Lecce",
+        "teamB": "Inter",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_652b3a3bc112"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Stade Bordelais Vs Lorient",
+      "eventInfo": {
+        "teamA": "Stade Bordelais",
+        "teamB": "Lorient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_dc4b64c103e6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "US Oberlauterbach Eberbach Vs RC Strasbourg",
+      "eventInfo": {
+        "teamA": "US Oberlauterbach Eberbach",
+        "teamB": "RC Strasbourg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+        "eventName": "Coupe de France",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "startTime": "19/12/2026 01:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9bed4aca7d6a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "West Bromwich Albion Vs Sheffield United",
+      "eventInfo": {
+        "teamA": "West Bromwich Albion",
+        "teamB": "Sheffield United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 02:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_7b25115b0973"
     },
     {
       "status": "UPCOMING",
