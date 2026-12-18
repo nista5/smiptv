@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:51 AM 18-12-2026",
+  "last_update_time": "07:45:24 AM 18-12-2026",
   "total_matches": 62,
-  "live_match": 8,
-  "upcoming_match": 44,
+  "live_match": 9,
+  "upcoming_match": 43,
   "ended_match": 10,
   "matches": [
     {
@@ -83,6 +83,28 @@
       ],
       "isHot": false,
       "id": "evt_264f386fe31a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "STA vs STR",
+      "eventInfo": {
+        "teamA": "STA",
+        "teamB": "STR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "18/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_25fe7811a5af"
     },
     {
       "status": "LIVE",
@@ -492,28 +514,6 @@
       ],
       "isHot": false,
       "id": "evt_7c817289befc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "STA vs STR",
-      "eventInfo": {
-        "teamA": "STA",
-        "teamB": "STR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "18/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_25fe7811a5af"
     },
     {
       "status": "UPCOMING",
