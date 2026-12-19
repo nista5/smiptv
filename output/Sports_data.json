@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:35 AM 19-12-2026",
+  "last_update_time": "02:45:24 AM 19-12-2026",
   "total_matches": 135,
-  "live_match": 19,
+  "live_match": 16,
   "upcoming_match": 83,
-  "ended_match": 33,
+  "ended_match": 36,
   "matches": [
     {
       "status": "LIVE",
@@ -221,28 +221,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Hornets vs Thunder",
-      "eventInfo": {
-        "teamA": "Hornets",
-        "teamB": "Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62875/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_492695db9ba7"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Nets vs Magic",
       "eventInfo": {
         "teamA": "Nets",
@@ -304,28 +282,6 @@
       ],
       "isHot": false,
       "id": "evt_139ef1723085"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Raptors vs Warrior",
-      "eventInfo": {
-        "teamA": "Raptors",
-        "teamB": "Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62881/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ee44e28cc4ba"
     },
     {
       "status": "LIVE",
@@ -410,32 +366,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Wizards vs Knick",
-      "eventInfo": {
-        "teamA": "Wizards",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62882/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 5",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62884/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_32bdfead8465"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Australia Vs New Zealand",
       "eventInfo": {
@@ -450,8 +380,8 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "drm_key": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "TNT SPORTS - AQ",
@@ -465,8 +395,8 @@
         },
         {
           "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "drm_key": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "TAPMAD - AQ",
@@ -3338,6 +3268,28 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Hornets vs Thunder",
+      "eventInfo": {
+        "teamA": "Hornets",
+        "teamB": "Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62875/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_492695db9ba7"
+    },
+    {
+      "status": "ENDED",
       "Category": "American football",
       "event_name": "NFL vs NFL",
       "eventInfo": {
@@ -3423,6 +3375,28 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Raptors vs Warrior",
+      "eventInfo": {
+        "teamA": "Raptors",
+        "teamB": "Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62881/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ee44e28cc4ba"
+    },
+    {
+      "status": "ENDED",
       "Category": "Boxing",
       "event_name": "TNA iMPACT vs TNA iMPACT",
       "eventInfo": {
@@ -3442,6 +3416,32 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Wizards vs Knick",
+      "eventInfo": {
+        "teamA": "Wizards",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62882/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62884/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_32bdfead8465"
     }
   ]
 }
