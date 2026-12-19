@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:43 PM 19-12-2026",
+  "last_update_time": "02:15:26 PM 19-12-2026",
   "total_matches": 170,
-  "live_match": 35,
-  "upcoming_match": 123,
+  "live_match": 44,
+  "upcoming_match": 114,
   "ended_match": 12,
   "matches": [
     {
@@ -248,8 +248,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+          "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "h"
         }
       ],
       "isHot": false,
@@ -313,6 +318,28 @@
       ],
       "isHot": false,
       "id": "evt_b0e277c3d540"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bournemouth vs Coventry",
+      "eventInfo": {
+        "teamA": "Bournemouth",
+        "teamB": "Coventry",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_16e32c333c98"
     },
     {
       "status": "LIVE",
@@ -407,6 +434,50 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Burnley vs Stoke",
+      "eventInfo": {
+        "teamA": "Burnley",
+        "teamB": "Stoke",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ae969898cd8"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Derby vs Lincoln",
+      "eventInfo": {
+        "teamA": "Derby",
+        "teamB": "Lincoln",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b3871c9378a2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Elversberg vs HSV",
       "eventInfo": {
         "teamA": "Elversberg",
@@ -419,8 +490,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+          "drm_key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "h"
         }
       ],
       "isHot": false,
@@ -456,6 +532,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Leeds vs Fulham",
+      "eventInfo": {
+        "teamA": "Leeds",
+        "teamB": "Fulham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e68d5bc1f2cd"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Leverkusen vs Frankfurt",
       "eventInfo": {
         "teamA": "Leverkusen",
@@ -468,8 +566,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+          "drm_key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "u"
         }
       ],
       "isHot": false,
@@ -500,6 +603,50 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Man City vs Hull",
+      "eventInfo": {
+        "teamA": "Man City",
+        "teamB": "Hull",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_66ada7ee85af"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Middlesbrough vs Portsmouth",
+      "eventInfo": {
+        "teamA": "Middlesbrough",
+        "teamB": "Portsmouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_83675f469bcd"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Millwall vs Charlton",
       "eventInfo": {
         "teamA": "Millwall",
@@ -518,6 +665,28 @@
       ],
       "isHot": false,
       "id": "evt_9462f1c6c072"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Norwich vs Wolve",
+      "eventInfo": {
+        "teamA": "Norwich",
+        "teamB": "Wolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b59407d5a2d8"
     },
     {
       "status": "LIVE",
@@ -561,9 +730,47 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbokglmsq8/out/v1/dea13204cadb45d1ac9712f00f997e3e/cenc.mpd",
+          "drm_key": "aa223617692d34cd1edc1b470a3eac4f:b9ee36307f21e8dd5a119ce4967aa32a"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0b2eu1zgiw/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "drm_key": "6696a128b4b3042500b44ef06878149f:14440d2d1b47de0759d77dd0f3ea0823"
+        },
+        {
+          "channel_name": "DAZN ITALIA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gz0ljcbmw/out/v1/558a35dba0274d5ea1dae987c06c4d11/cenc.mpd",
+          "drm_key": "6ce3e901f93d90927ef35b5362194291:e10b8ba5c756162decb3cf64e4ad61f5"
+        },
+        {
+          "channel_name": "Serie A HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62913/load-playlist-multi"
+        },
+        {
           "channel_name": "SPORT1 CZ FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/GPPPAAAAQQQQ.m3u8"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbokglmsq8/out/v1/dea13204cadb45d1ac9712f00f997e3e/cenc.mpd",
+          "drm_key": "aa223617692d34cd1edc1b470a3eac4f:b9ee36307f21e8dd5a119ce4967aa32a"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0b2eu1zgiw/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "drm_key": "6696a128b4b3042500b44ef06878149f:14440d2d1b47de0759d77dd0f3ea0823"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gz0ljcbmw/out/v1/558a35dba0274d5ea1dae987c06c4d11/cenc.mpd",
+          "drm_key": "6ce3e901f93d90927ef35b5362194291:e10b8ba5c756162decb3cf64e4ad61f5"
         }
       ],
       "isHot": false,
@@ -614,6 +821,28 @@
       ],
       "isHot": false,
       "id": "evt_c2bdd891cd49"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Southampton vs Blackburn",
+      "eventInfo": {
+        "teamA": "Southampton",
+        "teamB": "Blackburn",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_67da66faf50e"
     },
     {
       "status": "LIVE",
@@ -717,6 +946,28 @@
       ],
       "isHot": false,
       "id": "evt_29fdb982eab2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Wrexham vs QPR",
+      "eventInfo": {
+        "teamA": "Wrexham",
+        "teamB": "QPR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e5d6dbdcaa6c"
     },
     {
       "status": "LIVE",
@@ -1514,28 +1765,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Bournemouth vs Coventry",
-      "eventInfo": {
-        "teamA": "Bournemouth",
-        "teamB": "Coventry",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_16e32c333c98"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Burgos vs Girona",
       "eventInfo": {
         "teamA": "Burgos",
@@ -1554,28 +1783,6 @@
       ],
       "isHot": false,
       "id": "evt_89f81a9cfa5e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Burnley vs Stoke",
-      "eventInfo": {
-        "teamA": "Burnley",
-        "teamB": "Stoke",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1ae969898cd8"
     },
     {
       "status": "UPCOMING",
@@ -1686,28 +1893,6 @@
       ],
       "isHot": false,
       "id": "evt_63d7be25d644"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Derby vs Lincoln",
-      "eventInfo": {
-        "teamA": "Derby",
-        "teamB": "Lincoln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b3871c9378a2"
     },
     {
       "status": "UPCOMING",
@@ -1918,28 +2103,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Leeds vs Fulham",
-      "eventInfo": {
-        "teamA": "Leeds",
-        "teamB": "Fulham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e68d5bc1f2cd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Leipzig vs Dortmund",
       "eventInfo": {
         "teamA": "Leipzig",
@@ -2028,50 +2191,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Man City vs Hull",
-      "eventInfo": {
-        "teamA": "Man City",
-        "teamB": "Hull",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_66ada7ee85af"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Middlesbrough vs Portsmouth",
-      "eventInfo": {
-        "teamA": "Middlesbrough",
-        "teamB": "Portsmouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_83675f469bcd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Milan vs Como",
       "eventInfo": {
         "teamA": "Milan",
@@ -2112,28 +2231,6 @@
       ],
       "isHot": false,
       "id": "evt_b8615cc497b9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Norwich vs Wolve",
-      "eventInfo": {
-        "teamA": "Norwich",
-        "teamB": "Wolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b59407d5a2d8"
     },
     {
       "status": "UPCOMING",
@@ -2314,28 +2411,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Southampton vs Blackburn",
-      "eventInfo": {
-        "teamA": "Southampton",
-        "teamB": "Blackburn",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_67da66faf50e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Utrecht vs Heerenveen",
       "eventInfo": {
         "teamA": "Utrecht",
@@ -2398,28 +2473,6 @@
       ],
       "isHot": false,
       "id": "evt_39f3b268782c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wrexham vs QPR",
-      "eventInfo": {
-        "teamA": "Wrexham",
-        "teamB": "QPR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e5d6dbdcaa6c"
     },
     {
       "status": "UPCOMING",
@@ -3115,7 +3168,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "startTime": "19/12/2026 08:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_0a70103536e7"
     },
@@ -3132,7 +3190,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "startTime": "19/12/2026 08:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_7cd604952de2"
     },
@@ -3149,7 +3212,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "startTime": "19/12/2026 08:30:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_b2a4f4b0a210"
     },
