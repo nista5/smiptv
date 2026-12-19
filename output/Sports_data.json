@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:31 AM 19-12-2026",
+  "last_update_time": "11:45:27 AM 19-12-2026",
   "total_matches": 175,
-  "live_match": 13,
-  "upcoming_match": 151,
+  "live_match": 19,
+  "upcoming_match": 145,
   "ended_match": 11,
   "matches": [
     {
@@ -263,6 +263,72 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Birmingham vs West Ham",
+      "eventInfo": {
+        "teamA": "Birmingham",
+        "teamB": "West Ham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b0e277c3d540"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Brentford vs Newcastle",
+      "eventInfo": {
+        "teamA": "Brentford",
+        "teamB": "Newcastle",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ff6fe9390f61"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bristol City vs Cardiff",
+      "eventInfo": {
+        "teamA": "Bristol City",
+        "teamB": "Cardiff",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e02535d74087"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Karlsruhe vs Dresden",
       "eventInfo": {
         "teamA": "Karlsruhe",
@@ -311,6 +377,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Millwall vs Charlton",
+      "eventInfo": {
+        "teamA": "Millwall",
+        "teamB": "Charlton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9462f1c6c072"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "St. Pauli vs Hertha",
       "eventInfo": {
         "teamA": "St. Pauli",
@@ -329,6 +417,50 @@
       ],
       "isHot": false,
       "id": "evt_129e9124fe1f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Swansea vs Preston",
+      "eventInfo": {
+        "teamA": "Swansea",
+        "teamB": "Preston",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_880f10efa2d2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Watford vs Bolton",
+      "eventInfo": {
+        "teamA": "Watford",
+        "teamB": "Bolton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "19/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b0ee196ef577"
     },
     {
       "status": "LIVE",
@@ -977,28 +1109,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Birmingham vs West Ham",
-      "eventInfo": {
-        "teamA": "Birmingham",
-        "teamB": "West Ham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b0e277c3d540"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Bochum vs Magdeburg",
       "eventInfo": {
         "teamA": "Bochum",
@@ -1043,28 +1153,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Brentford vs Newcastle",
-      "eventInfo": {
-        "teamA": "Brentford",
-        "teamB": "Newcastle",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ff6fe9390f61"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Brighton vs Chelsea",
       "eventInfo": {
         "teamA": "Brighton",
@@ -1083,28 +1171,6 @@
       ],
       "isHot": false,
       "id": "evt_7dc4c5a2b5e0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bristol City vs Cardiff",
-      "eventInfo": {
-        "teamA": "Bristol City",
-        "teamB": "Cardiff",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e02535d74087"
     },
     {
       "status": "UPCOMING",
@@ -1733,28 +1799,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Millwall vs Charlton",
-      "eventInfo": {
-        "teamA": "Millwall",
-        "teamB": "Charlton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9462f1c6c072"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "NEC vs ADO",
       "eventInfo": {
         "teamA": "NEC",
@@ -2063,28 +2107,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Swansea vs Preston",
-      "eventInfo": {
-        "teamA": "Swansea",
-        "teamB": "Preston",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_880f10efa2d2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Utrecht vs Heerenveen",
       "eventInfo": {
         "teamA": "Utrecht",
@@ -2147,28 +2169,6 @@
       ],
       "isHot": false,
       "id": "evt_39f3b268782c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Watford vs Bolton",
-      "eventInfo": {
-        "teamA": "Watford",
-        "teamB": "Bolton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b0ee196ef577"
     },
     {
       "status": "UPCOMING",
