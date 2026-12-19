@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:33 AM 19-12-2026",
-  "total_matches": 135,
-  "live_match": 14,
+  "last_update_time": "03:45:25 AM 19-12-2026",
+  "total_matches": 107,
+  "live_match": 8,
   "upcoming_match": 82,
-  "ended_match": 39,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -24,8 +24,8 @@
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-          "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "TNT SPORTS FHD",
@@ -39,12 +39,12 @@
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-          "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "drm_key": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
           "channel_name": "PTV SPORTS HD",
@@ -115,23 +115,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Bucks vs Sun",
-      "eventInfo": {
-        "teamA": "Bucks",
-        "teamB": "Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_d8c26d0d04e8"
-    },
-    {
-      "status": "LIVE",
       "Category": "American football",
       "event_name": "BYU vs Indiana",
       "eventInfo": {
@@ -187,57 +170,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Grizzlies vs Rocket",
-      "eventInfo": {
-        "teamA": "Grizzlies",
-        "teamB": "Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_8d1e193aff96"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Heat vs Clipper",
-      "eventInfo": {
-        "teamA": "Heat",
-        "teamB": "Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9edf9b48f5b2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs King",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_939901d2f53c"
-    },
-    {
-      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "SmackDown vs SmackDown",
       "eventInfo": {
@@ -282,40 +214,6 @@
       ],
       "isHot": false,
       "id": "evt_a21b10ab40cc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Spurs vs Bull",
-      "eventInfo": {
-        "teamA": "Spurs",
-        "teamB": "Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_04f3137d1609"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Timberwolves vs Laker",
-      "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_34ab7f06cda2"
     },
     {
       "status": "LIVE",
@@ -473,6 +371,51 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "IND-U19 vs SL-U19",
+      "eventInfo": {
+        "teamA": "IND-U19",
+        "teamB": "SL-U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "eventName": "Women's U19 Asia Cup",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "startTime": "20/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+        },
+        {
+          "channel_name": "STARZPLAY FHD",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
+        },
+        {
+          "channel_name": "SonyLiv (Asia)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72d77d0aee7e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "NZ-W vs BAN-W",
       "eventInfo": {
         "teamA": "NZ-W",
@@ -591,51 +534,6 @@
       ],
       "isHot": false,
       "id": "evt_bdb056eee0f9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "U19 Asia Cup vs U19 Asia Cup",
-      "eventInfo": {
-        "teamA": "U19 Asia Cup",
-        "teamB": "U19 Asia Cup",
-        "teamAFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "teamBFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "eventName": "Women's U19 Asia Cup",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-        "startTime": "20/12/2026 03:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "channel_name": "STARZPLAY FHD",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "drm_key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "drm_key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c8356a376467"
     },
     {
       "status": "UPCOMING",
@@ -2382,153 +2280,6 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Al-Khaleej vs Diriyah",
-      "eventInfo": {
-        "teamA": "Al-Khaleej",
-        "teamB": "Diriyah",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/167228/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/853574/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "18/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/LOLOLOAAAQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_77054b13b7de"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Taawoun vs Al Faisaly",
-      "eventInfo": {
-        "teamA": "Al-Taawoun",
-        "teamB": "Al Faisaly",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "18/12/2026 08:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/LOLOLOAAAQQQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_94fbab41c12a"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Amedspor vs Göztepe",
-      "eventInfo": {
-        "teamA": "Amedspor",
-        "teamB": "Göztepe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/IEEEAAAQQA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_15bb276d925c"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Aviron Bayonnais vs Anger",
-      "eventInfo": {
-        "teamA": "Aviron Bayonnais",
-        "teamB": "Angers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6914/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e280b769b2f2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Bayern vs Bremen",
-      "eventInfo": {
-        "teamA": "Bayern",
-        "teamB": "Bremen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "19/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jfxgo31onv/out/v1/70dc97a0b41d4a4eb0d89e8fe1671dd7/cenc.mpd",
-          "drm_key": "5fe1201dde505ef93be8fb34df404a13:9d8e2f6848ddf60493fab1049c2c42cd"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "channel_name": "SporTV BR FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-        },
-        {
-          "channel_name": "SKY SPORT DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-          "drm_key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
-        },
-        {
-          "channel_name": "SKY TOP EVENT FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62860/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/T666A.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e40f09c19a9f"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
       "event_name": "Bundesliga Conference vs Bundesliga Conference",
       "eventInfo": {
         "teamA": "Bundesliga Conference",
@@ -2553,82 +2304,6 @@
       ],
       "isHot": false,
       "id": "evt_f01da59ef0c2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Cambridge vs Stevenage",
-      "eventInfo": {
-        "teamA": "Cambridge",
-        "teamB": "Stevenage",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/63/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1d52323e9a18"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Clermont vs Red Star",
-      "eventInfo": {
-        "teamA": "Clermont",
-        "teamB": "Red Star",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1680/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/52874/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_53d3413d8f27"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Cottbus vs Kiel",
-      "eventInfo": {
-        "teamA": "Cottbus",
-        "teamB": "Kiel",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "18/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-          "drm_key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/ynnnq.m3u8"
-        },
-        {
-          "channel_name": "SIMULCAST FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-          "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_79c9baa2a301"
     },
     {
       "status": "ENDED",
@@ -2666,323 +2341,6 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Frosinone vs Lazio",
-      "eventInfo": {
-        "teamA": "Frosinone",
-        "teamB": "Lazio",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "18/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "SPORT 1 CZ FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/ynnn.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fd5539e84d0d"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Kasımpaşa vs Fenerbahçe",
-      "eventInfo": {
-        "teamA": "Kasımpaşa",
-        "teamB": "Fenerbahçe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
-          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "channel_name": "beIN Español FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
-          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/IEEEAAAQQQA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_49b3353357d4"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Lecce vs Inter",
-      "eventInfo": {
-        "teamA": "Lecce",
-        "teamB": "Inter",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ylny2ffeop/out/v1/e6ce936c775f420cbcaa5d1c32a37bc4/cenc.mpd",
-          "drm_key": "090a0e96b676c7e40b5dc4b32b00de09:b3053397a01f75bd09e5f413c331d7cf"
-        },
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/chowxsvm7v/out/v1/679ba8a6bbd148c0ade664d9cb4bdc3b/cenc.mpd",
-          "drm_key": "6648d981dc4421a08b8606663338d89f:f26f60bac73e4fec2d5883b215c353bd"
-        },
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
-          "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "SPORT 1 CZ FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62862/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/KVVV.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_652b3a3bc112"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Nice vs Toulouse",
-      "eventInfo": {
-        "teamA": "Nice",
-        "teamB": "Toulouse",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SportDigital Fussball",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "beIN SPORTS XTRA",
-          "stream_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/IEEEA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e05b62ba6eb7"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Nürnberg vs Osnabrück",
-      "eventInfo": {
-        "teamA": "Nürnberg",
-        "teamB": "Osnabrück",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "18/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-          "drm_key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/ynnnqqQQ.m3u8"
-        },
-        {
-          "channel_name": "SIMULCAST FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-          "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_81686c9fa570"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Oberlauterbach Eberbach vs Strasbourg",
-      "eventInfo": {
-        "teamA": "Oberlauterbach Eberbach",
-        "teamB": "Strasbourg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SportDigital Fussball FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/KVVVAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f31f4848b003"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Pontarlier vs Saint-Étienne",
-      "eventInfo": {
-        "teamA": "Pontarlier",
-        "teamB": "Saint-Étienne",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59241/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1678/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_852add6a31e9"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Reims vs Rouen",
-      "eventInfo": {
-        "teamA": "Reims",
-        "teamB": "Rouen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1682/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4493/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "18/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_87e5db38e45e"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "S. Bordelais vs Lorient",
-      "eventInfo": {
-        "teamA": "S. Bordelais",
-        "teamB": "Lorient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "beIN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        },
-        {
-          "channel_name": "beIN XTRA FHD",
-          "stream_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/KVVVAAAQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_88c94767ab94"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Telstar vs Willem II",
-      "eventInfo": {
-        "teamA": "Telstar",
-        "teamB": "Willem II",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "19/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/K8888QQQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0a77b8a9c1d1"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
       "event_name": "The Golazo Show vs The Golazo Show",
       "eventInfo": {
         "teamA": "The Golazo Show",
@@ -3016,88 +2374,6 @@
       ],
       "isHot": false,
       "id": "evt_c36a3aec573f"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Versailles vs Nante",
-      "eventInfo": {
-        "teamA": "Versailles",
-        "teamB": "Nantes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "19/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d2c6a33194f3"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "West Brom vs Sheffield Utd",
-      "eventInfo": {
-        "teamA": "West Brom",
-        "teamB": "Sheffield Utd",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "19/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omurr1ipxk/out/v1/87e88e0d916e4216a5e1bfd70e31f4b4/cenc.mpd",
-          "drm_key": "a4e0df31305a1121c180cfa558514c01:7c2219e3538fa6169689da09bebd589f"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        },
-        {
-          "channel_name": "SKY SPORT PL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/J555AAQQQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_abce5f4fea59"
-    },
-    {
-      "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Alabama vs Cincinnati",
-      "eventInfo": {
-        "teamA": "Alabama",
-        "teamB": "Cincinnati",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4312/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4316/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "19/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8ac23b67cf89"
     },
     {
       "status": "ENDED",
@@ -3144,24 +2420,19 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Celtics vs Jazz",
+      "event_name": "Bucks vs Sun",
       "eventInfo": {
-        "teamA": "Celtics",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamA": "Bucks",
+        "teamB": "Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
+        "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_fb2f772083a7"
+      "id": "evt_d8c26d0d04e8"
     },
     {
       "status": "ENDED",
@@ -3197,74 +2468,37 @@
     },
     {
       "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Florida Atlantic vs Connecticut",
+      "Category": "Basketball",
+      "event_name": "Grizzlies vs Rocket",
       "eventInfo": {
-        "teamA": "Florida Atlantic",
-        "teamB": "Connecticut",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/188055/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4382/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "18/12/2026 10:00:00 PM"
+        "teamA": "Grizzlies",
+        "teamB": "Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 3",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_291cd3edae54"
+      "id": "evt_8d1e193aff96"
     },
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Hornets vs Thunder",
+      "event_name": "Heat vs Clipper",
       "eventInfo": {
-        "teamA": "Hornets",
-        "teamB": "Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamA": "Heat",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
+        "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62875/load-playlist.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_492695db9ba7"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Nets vs Magic",
-      "eventInfo": {
-        "teamA": "Nets",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c2ef54d0f425"
+      "id": "evt_9edf9b48f5b2"
     },
     {
       "status": "ENDED",
@@ -3354,46 +2588,53 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Pistons vs Cavalier",
+      "event_name": "Pelicans vs King",
       "eventInfo": {
-        "teamA": "Pistons",
-        "teamB": "Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamA": "Pelicans",
+        "teamB": "Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:30:00 AM"
+        "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_139ef1723085"
+      "id": "evt_939901d2f53c"
     },
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Raptors vs Warrior",
+      "event_name": "Spurs vs Bull",
       "eventInfo": {
-        "teamA": "Raptors",
-        "teamB": "Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamA": "Spurs",
+        "teamB": "Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
+        "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62881/load-playlist.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_ee44e28cc4ba"
+      "id": "evt_04f3137d1609"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Laker",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "19/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34ab7f06cda2"
     },
     {
       "status": "ENDED",
@@ -3416,32 +2657,6 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Wizards vs Knick",
-      "eventInfo": {
-        "teamA": "Wizards",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "19/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62882/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 5",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62884/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_32bdfead8465"
     }
   ]
 }
