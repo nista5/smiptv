@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:51 AM 19-12-2026",
+  "last_update_time": "12:45:42 AM 19-12-2026",
   "total_matches": 135,
   "live_match": 17,
   "upcoming_match": 85,
@@ -75,12 +75,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_d8c26d0d04e8"
     },
@@ -174,12 +169,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8d1e193aff96"
     },
@@ -196,12 +186,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_9edf9b48f5b2"
     },
@@ -240,7 +225,16 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 06:30:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_c2ef54d0f425"
     },
@@ -257,12 +251,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_939901d2f53c"
     },
@@ -281,8 +270,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -370,12 +359,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_04f3137d1609"
     },
@@ -392,12 +376,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "19/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_34ab7f06cda2"
     },
@@ -786,8 +765,14 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "TSN SPORTS 1",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 5",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
         }
       ],
       "isHot": false,
@@ -808,8 +793,9 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
         }
       ],
       "isHot": false,
