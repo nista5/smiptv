@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:30:30 PM 19-12-2026",
+  "last_update_time": "01:45:25 PM 19-12-2026",
   "total_matches": 170,
-  "live_match": 31,
-  "upcoming_match": 127,
+  "live_match": 35,
+  "upcoming_match": 123,
   "ended_match": 12,
   "matches": [
     {
@@ -236,6 +236,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Augsburg vs Paderborn",
+      "eventInfo": {
+        "teamA": "Augsburg",
+        "teamB": "Paderborn",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "19/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e1704981a14c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Başakşehir vs Erzurumspor",
       "eventInfo": {
         "teamA": "Başakşehir",
@@ -385,6 +407,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Elversberg vs HSV",
+      "eventInfo": {
+        "teamA": "Elversberg",
+        "teamB": "HSV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "19/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8b82b43391a1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Karlsruhe vs Dresden",
       "eventInfo": {
         "teamA": "Karlsruhe",
@@ -408,6 +452,50 @@
       ],
       "isHot": false,
       "id": "evt_390967766064"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Leverkusen vs Frankfurt",
+      "eventInfo": {
+        "teamA": "Leverkusen",
+        "teamB": "Frankfurt",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "19/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_608adc71b99a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Mainz 05 vs Köln",
+      "eventInfo": {
+        "teamA": "Mainz 05",
+        "teamB": "Köln",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "19/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0719c738532d"
     },
     {
       "status": "LIVE",
@@ -473,8 +561,9 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SPORT1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "isHot": false,
@@ -494,6 +583,16 @@
         "startTime": "19/12/2026 07:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
         {
           "channel_name": "D SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
@@ -971,6 +1070,16 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+          "drm_key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
           "channel_name": "D SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
           "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
@@ -1361,28 +1470,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Augsburg vs Paderborn",
-      "eventInfo": {
-        "teamA": "Augsburg",
-        "teamB": "Paderborn",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "19/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e1704981a14c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Barcelona vs Real Sociedad",
       "eventInfo": {
         "teamA": "Barcelona",
@@ -1621,28 +1708,6 @@
       ],
       "isHot": false,
       "id": "evt_b3871c9378a2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Elversberg vs HSV",
-      "eventInfo": {
-        "teamA": "Elversberg",
-        "teamB": "HSV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "19/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8b82b43391a1"
     },
     {
       "status": "UPCOMING",
@@ -1897,28 +1962,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Leverkusen vs Frankfurt",
-      "eventInfo": {
-        "teamA": "Leverkusen",
-        "teamB": "Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "19/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_608adc71b99a"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Liverpool vs Tottenham",
       "eventInfo": {
         "teamA": "Liverpool",
@@ -1959,28 +2002,6 @@
       ],
       "isHot": false,
       "id": "evt_c6a829246cfe"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Mainz 05 vs Köln",
-      "eventInfo": {
-        "teamA": "Mainz 05",
-        "teamB": "Köln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "19/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0719c738532d"
     },
     {
       "status": "UPCOMING",
