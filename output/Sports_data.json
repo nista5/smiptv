@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:46 PM 19-12-2026",
+  "last_update_time": "09:15:27 PM 19-12-2026",
   "total_matches": 170,
-  "live_match": 21,
-  "upcoming_match": 96,
-  "ended_match": 53,
+  "live_match": 20,
+  "upcoming_match": 95,
+  "ended_match": 55,
   "matches": [
     {
       "status": "LIVE",
@@ -288,24 +288,35 @@
     {
       "status": "LIVE",
       "Category": "American football",
-      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
+      "event_name": "Eagles vs Seahawk",
       "eventInfo": {
-        "teamA": "Cortland Red Dragons",
-        "teamB": "Baldwin Wallace Yellow Jackets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
-        "eventName": "NCAA Division III National Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
-        "startTime": "19/12/2026 11:00:00 PM"
+        "teamA": "Eagles",
+        "teamB": "Seahawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "20/12/2026 04:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "TSN SPORTS 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "SKY SPORTS MIX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
         }
       ],
       "isHot": false,
-      "id": "evt_19f096d75923"
+      "id": "evt_760de934a3c6"
     },
     {
       "status": "LIVE",
@@ -382,34 +393,6 @@
       ],
       "isHot": false,
       "id": "evt_e9e6024f4e59"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Tennessee vs Iowa",
-      "eventInfo": {
-        "teamA": "Tennessee",
-        "teamB": "Iowa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "19/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN 4 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ce096846a95e"
     },
     {
       "status": "LIVE",
@@ -1546,39 +1529,6 @@
       ],
       "isHot": false,
       "id": "evt_f28053980935"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Eagles vs Seahawk",
-      "eventInfo": {
-        "teamA": "Eagles",
-        "teamB": "Seahawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "20/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 3 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "SKY SPORTS MIX FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_760de934a3c6"
     },
     {
       "status": "UPCOMING",
@@ -4633,6 +4583,28 @@
     },
     {
       "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
+      "eventInfo": {
+        "teamA": "Cortland Red Dragons",
+        "teamB": "Baldwin Wallace Yellow Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
+        "eventName": "NCAA Division III National Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+        "startTime": "19/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_19f096d75923"
+    },
+    {
+      "status": "ENDED",
       "Category": "Other",
       "event_name": "DARTS PDC vs DARTS PDC",
       "eventInfo": {
@@ -4724,6 +4696,34 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Tennessee vs Iowa",
+      "eventInfo": {
+        "teamA": "Tennessee",
+        "teamB": "Iowa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "19/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN 4 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ce096846a95e"
     },
     {
       "status": "ENDED",
