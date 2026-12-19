@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:32 AM 19-12-2026",
+  "last_update_time": "10:45:25 AM 19-12-2026",
   "total_matches": 175,
   "live_match": 10,
   "upcoming_match": 155,
@@ -220,8 +220,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/FIIIAAQA.m3u8"
         }
       ],
       "isHot": false,
