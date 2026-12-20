@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:41 PM 20-12-2026",
-  "total_matches": 130,
+  "last_update_time": "11:15:40 PM 20-12-2026",
+  "total_matches": 127,
   "live_match": 17,
-  "upcoming_match": 42,
-  "ended_match": 71,
+  "upcoming_match": 40,
+  "ended_match": 70,
   "matches": [
     {
       "status": "LIVE",
@@ -60,28 +60,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Santa Clara vs Vitória",
-      "eventInfo": {
-        "teamA": "Santa Clara",
-        "teamB": "Vitória",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "21/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0d893eb0fdcd"
-    },
-    {
-      "status": "LIVE",
       "Category": "American football",
       "event_name": "Cardinals vs Jet",
       "eventInfo": {
@@ -95,11 +73,19 @@
       },
       "streams": [
         {
-          "channel_name": "NBA LIVE",
+          "channel_name": "NFL FHD",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY",
+          "channel_name": "NFL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63097/load-playlist"
+        },
+        {
+          "channel_name": "NFL (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist"
+        },
+        {
+          "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
         }
       ],
@@ -121,8 +107,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63119/load-playlist"
         }
       ],
       "isHot": false,
@@ -175,16 +161,37 @@
       },
       "streams": [
         {
-          "channel_name": "NBA LIVE",
+          "channel_name": "NBA FHD",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63100/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_8d8c5942aa40"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hawks vs Thunder",
+      "eventInfo": {
+        "teamA": "Hawks",
+        "teamB": "Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ca2370e63e56"
     },
     {
       "status": "LIVE",
@@ -201,8 +208,13 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "NOVA SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63115/load-playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -211,32 +223,19 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Nets vs Wizard",
+      "event_name": "Pelicans vs Spur",
       "eventInfo": {
-        "teamA": "Nets",
-        "teamB": "Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamA": "Pelicans",
+        "teamB": "Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 02:00:00 AM"
+        "startTime": "21/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63085/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA LIVE",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/UYYY.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
-      "id": "evt_619baf00c891"
+      "id": "evt_b778dbfd6566"
     },
     {
       "status": "LIVE",
@@ -320,12 +319,20 @@
           "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
         },
         {
-          "channel_name": "NBA LIVE",
+          "channel_name": "NBA FHD",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63087/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63106/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a97f897-0789-4375-a8f8-349359630111/master.m3u8"
         }
       ],
       "isHot": false,
@@ -758,12 +765,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_10b360b51a14"
     },
@@ -780,12 +782,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_d59204b9e140"
     },
@@ -802,12 +799,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "21/12/2026 09:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_468a1d4703fc"
     },
@@ -873,28 +865,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Hawks vs Thunder",
-      "eventInfo": {
-        "teamA": "Hawks",
-        "teamB": "Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ca2370e63e56"
     },
     {
       "status": "UPCOMING",
@@ -970,28 +940,6 @@
       ],
       "isHot": false,
       "id": "evt_38747064c422"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Spur",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "21/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b778dbfd6566"
     },
     {
       "status": "UPCOMING",
@@ -3193,6 +3141,28 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Santa Clara vs Vitória",
+      "eventInfo": {
+        "teamA": "Santa Clara",
+        "teamB": "Vitória",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "21/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0d893eb0fdcd"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Schalke vs M'gladbach",
       "eventInfo": {
         "teamA": "Schalke",
@@ -3680,6 +3650,36 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Nets vs Wizard",
+      "eventInfo": {
+        "teamA": "Nets",
+        "teamB": "Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "21/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63085/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/UYYY.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_619baf00c891"
+    },
+    {
+      "status": "ENDED",
       "Category": "American football",
       "event_name": "NFL vs NFL",
       "eventInfo": {
@@ -3922,134 +3922,6 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Atalanta Vs SSC Napoli",
-      "eventInfo": {
-        "teamA": "Atalanta",
-        "teamB": "SSC Napoli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "21/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ioxm1c83m9/out/v1/d3dcc20f4b144ab2ad1077256bef36dd/cenc.mpd",
-          "drm_key": "be173377ce390f3018572aa529a512e1:aef5627da801345672281aa0c63b5d09"
-        },
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s37ojwbf5e/out/v1/94e615b29bb94706a5e26d6cb46660a3/cenc.mpd",
-          "drm_key": "766f423d103ead27728ae22f8a3eea49:287de9a34b96831bed14b5546d36d6b3"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eygaomv4pa/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
-          "drm_key": "503e7f828a8abf76a771cc5e20b1b190:966b4760a3964153da5d0cf5f7317b82"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "SPORT1 CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "CBS SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c6ab294d4c82"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "CD Castellón Vs Granada",
-      "eventInfo": {
-        "teamA": "CD Castellón",
-        "teamB": "Granada",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "21/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0249e0290839"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Deportivo de A Coruña Vs Real Madrid",
-      "eventInfo": {
-        "teamA": "Deportivo de A Coruña",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "21/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd",
-          "drm_key": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c"
-        },
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "D SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_35b0753b33fe"
     }
   ]
 }
