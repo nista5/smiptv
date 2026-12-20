@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:36 AM 20-12-2026",
+  "last_update_time": "09:45:26 AM 20-12-2026",
   "total_matches": 154,
-  "live_match": 9,
-  "upcoming_match": 138,
+  "live_match": 10,
+  "upcoming_match": 137,
   "ended_match": 7,
   "matches": [
     {
@@ -172,6 +172,28 @@
       ],
       "isHot": false,
       "id": "evt_a7f25e2a17a7"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Gençlerbirliği vs Çorum",
+      "eventInfo": {
+        "teamA": "Gençlerbirliği",
+        "teamB": "Çorum",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7802/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "20/12/2026 04:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3166bcd6fd40"
     },
     {
       "status": "LIVE",
@@ -1084,28 +1106,6 @@
       ],
       "isHot": false,
       "id": "evt_c81c7fd88ac0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Gençlerbirliği vs Çorum",
-      "eventInfo": {
-        "teamA": "Gençlerbirliği",
-        "teamB": "Çorum",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "20/12/2026 04:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3166bcd6fd40"
     },
     {
       "status": "UPCOMING",
