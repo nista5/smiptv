@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:01:01 AM 20-12-2026",
+  "last_update_time": "12:15:26 AM 20-12-2026",
   "total_matches": 165,
-  "live_match": 12,
-  "upcoming_match": 90,
-  "ended_match": 63,
+  "live_match": 13,
+  "upcoming_match": 88,
+  "ended_match": 64,
   "matches": [
     {
       "status": "LIVE",
@@ -195,6 +195,28 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Mavericks vs Bull",
+      "eventInfo": {
+        "teamA": "Mavericks",
+        "teamB": "Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "20/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_43e55d5470b0"
+    },
+    {
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Miami Hurricanes vs Texas Tech",
       "eventInfo": {
@@ -215,6 +237,28 @@
       ],
       "isHot": false,
       "id": "evt_6059068ef7f0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Montana State vs Stephen F. Austin",
+      "eventInfo": {
+        "teamA": "Montana State",
+        "teamB": "Stephen F. Austin",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/327920/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296525/image",
+        "eventName": "NCAA Division FCS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
+        "startTime": "20/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9275f30f247e"
     },
     {
       "status": "LIVE",
@@ -260,28 +304,6 @@
       ],
       "isHot": false,
       "id": "evt_f1fc5281ad99"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "UW-Whitewater Warhawks vs Wheaton Thunder",
-      "eventInfo": {
-        "teamA": "UW-Whitewater Warhawks",
-        "teamB": "Wheaton Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453880/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/454056/image",
-        "eventName": "NCAA Division III National Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
-        "startTime": "20/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7ec98d03acb8"
     },
     {
       "status": "LIVE",
@@ -1255,50 +1277,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Mavericks vs Bull",
-      "eventInfo": {
-        "teamA": "Mavericks",
-        "teamB": "Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "20/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_43e55d5470b0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Montana State vs Stephen F. Austin",
-      "eventInfo": {
-        "teamA": "Montana State",
-        "teamB": "Stephen F. Austin",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/327920/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296525/image",
-        "eventName": "NCAA Division FCS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
-        "startTime": "20/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9275f30f247e"
     },
     {
       "status": "UPCOMING",
@@ -4602,6 +4580,28 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "UW-Whitewater Warhawks vs Wheaton Thunder",
+      "eventInfo": {
+        "teamA": "UW-Whitewater Warhawks",
+        "teamB": "Wheaton Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/453880/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/454056/image",
+        "eventName": "NCAA Division III National Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+        "startTime": "20/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7ec98d03acb8"
     }
   ]
 }
