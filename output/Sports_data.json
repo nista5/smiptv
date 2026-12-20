@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:31 AM 20-12-2026",
+  "last_update_time": "03:45:24 AM 20-12-2026",
   "total_matches": 164,
   "live_match": 10,
-  "upcoming_match": 84,
-  "ended_match": 70,
+  "upcoming_match": 83,
+  "ended_match": 71,
   "matches": [
     {
       "status": "LIVE",
@@ -61,6 +61,28 @@
       ],
       "isHot": false,
       "id": "evt_251fbc7892be"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "SL-W vs AUS-W",
+      "eventInfo": {
+        "teamA": "SL-W",
+        "teamB": "AUS-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+        "eventName": "One Day International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+        "startTime": "20/12/2026 10:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_264f386fe31a"
     },
     {
       "status": "LIVE",
@@ -147,36 +169,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Mavericks vs Bull",
-      "eventInfo": {
-        "teamA": "Mavericks",
-        "teamB": "Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "20/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62997/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "FHD SERVER",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/300c5933-229e-4506-9935-677d7ae4c1c1/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/ssssA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_43e55d5470b0"
     },
     {
       "status": "LIVE",
@@ -659,28 +651,6 @@
       ],
       "isHot": false,
       "id": "evt_ed72be2cd888"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "SL-W vs AUS-W",
-      "eventInfo": {
-        "teamA": "SL-W",
-        "teamB": "AUS-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "eventName": "One Day International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "20/12/2026 10:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_264f386fe31a"
     },
     {
       "status": "UPCOMING",
@@ -4455,6 +4425,36 @@
       ],
       "isHot": false,
       "id": "evt_4452c992856d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Mavericks vs Bull",
+      "eventInfo": {
+        "teamA": "Mavericks",
+        "teamB": "Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "20/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62997/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "FHD SERVER",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/300c5933-229e-4506-9935-677d7ae4c1c1/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/ssssA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_43e55d5470b0"
     },
     {
       "status": "ENDED",
