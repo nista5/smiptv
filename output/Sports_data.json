@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:30 AM 20-12-2026",
-  "total_matches": 162,
-  "live_match": 6,
-  "upcoming_match": 82,
-  "ended_match": 74,
+  "last_update_time": "05:45:26 AM 20-12-2026",
+  "total_matches": 174,
+  "live_match": 5,
+  "upcoming_match": 94,
+  "ended_match": 75,
   "matches": [
     {
       "status": "LIVE",
@@ -83,60 +83,6 @@
       ],
       "isHot": false,
       "id": "evt_264f386fe31a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Bills vs Bear",
-      "eventInfo": {
-        "teamA": "Bills",
-        "teamB": "Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "20/12/2026 07:20:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 3 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SKY SPORTS MIX FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "channel_name": "NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63001/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NFL (S-2)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63000/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NFL (S-3)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63002/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NFL (S-4)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63006/load-playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f28053980935"
     },
     {
       "status": "LIVE",
@@ -1968,6 +1914,142 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Carolina Panthers Vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Carolina Panthers",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ed456ed8b1ea"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Green Bay Packers Vs Miami Dolphins",
+      "eventInfo": {
+        "teamA": "Green Bay Packers",
+        "teamB": "Miami Dolphins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_64b6d43ff894"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Houston Texans Vs Jacksonville Jaguars",
+      "eventInfo": {
+        "teamA": "Houston Texans",
+        "teamB": "Jacksonville Jaguars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6007d5d56300"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New York Giants Vs Cleveland Browns",
+      "eventInfo": {
+        "teamA": "New York Giants",
+        "teamB": "Cleveland Browns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b138a0dd64f7"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Pittsburgh Steelers Vs Baltimore Ravens",
+      "eventInfo": {
+        "teamA": "Pittsburgh Steelers",
+        "teamB": "Baltimore Ravens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_29259a57a65e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Tampa Bay Buccaneers Vs New Orleans Saints",
+      "eventInfo": {
+        "teamA": "Tampa Bay Buccaneers",
+        "teamB": "New Orleans Saints",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ab6dbd3fbafb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Tennessee Titans Vs Indianapolis Colts",
+      "eventInfo": {
+        "teamA": "Tennessee Titans",
+        "teamB": "Indianapolis Colts",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_24120b80425e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Washington Commanders Vs Atlanta Falcons",
+      "eventInfo": {
+        "teamA": "Washington Commanders",
+        "teamB": "Atlanta Falcons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d79eb5dc07d1"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "FC Schalke 04 Vs Borussia M'gladbach",
       "eventInfo": {
@@ -2053,6 +2135,57 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Arizona Cardinals Vs New York Jets",
+      "eventInfo": {
+        "teamA": "Arizona Cardinals",
+        "teamB": "New York Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:05:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_ab788b22d7d0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Las Vegas Raiders Vs Denver Broncos",
+      "eventInfo": {
+        "teamA": "Las Vegas Raiders",
+        "teamB": "Denver Broncos",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:25:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_1b264f695639"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Los Angeles Rams Vs Dallas Cowboys",
+      "eventInfo": {
+        "teamA": "Los Angeles Rams",
+        "teamB": "Dallas Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 03:25:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_5a29e991c3db"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "New Zealand Women Vs Bangladesh Women",
       "eventInfo": {
@@ -2082,6 +2215,23 @@
       ],
       "isHot": false,
       "id": "evt_109a12e5d3f0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings Vs Detroit Lions",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Detroit Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "21/12/2026 07:20:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9a4b2d8f75ea"
     },
     {
       "status": "UPCOMING",
@@ -4120,6 +4270,60 @@
       ],
       "isHot": false,
       "id": "evt_ea15df79b7fe"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Bills vs Bear",
+      "eventInfo": {
+        "teamA": "Bills",
+        "teamB": "Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "20/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SKY SPORTS MIX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "channel_name": "NFL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63001/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NFL (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63000/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NFL (S-3)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63002/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NFL (S-4)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63006/load-playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f28053980935"
     },
     {
       "status": "ENDED",
