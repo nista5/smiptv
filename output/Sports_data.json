@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:52 AM 21-12-2026",
+  "last_update_time": "10:45:27 AM 21-12-2026",
   "total_matches": 60,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 47,
-  "ended_match": 9,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -59,29 +59,6 @@
       ],
       "isHot": false,
       "id": "evt_e645262b25eb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Macarthur vs Central Coast",
-      "eventInfo": {
-        "teamA": "Macarthur",
-        "teamB": "Central Coast",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5966/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "21/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0a4dd51792ca"
     },
     {
       "status": "LIVE",
@@ -1695,6 +1672,29 @@
       ],
       "isHot": false,
       "id": "evt_d1ca08249045"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Macarthur vs Central Coast",
+      "eventInfo": {
+        "teamA": "Macarthur",
+        "teamB": "Central Coast",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5966/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "21/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0a4dd51792ca"
     },
     {
       "status": "ENDED",
