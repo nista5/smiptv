@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:33 AM 21-12-2026",
-  "total_matches": 61,
-  "live_match": 6,
-  "upcoming_match": 47,
+  "last_update_time": "06:45:28 AM 21-12-2026",
+  "total_matches": 62,
+  "live_match": 5,
+  "upcoming_match": 49,
   "ended_match": 8,
   "matches": [
     {
@@ -120,33 +120,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "New Zealand Women Vs Bangladesh Women",
-      "eventInfo": {
-        "teamA": "New Zealand Women",
-        "teamB": "Bangladesh Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "eventName": "One day International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "startTime": "21/12/2026 04:00:46 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f5faf4a1d7e3"
     },
     {
       "status": "LIVE",
@@ -1348,6 +1321,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Kansas City Chiefs Vs New England Patriots",
+      "eventInfo": {
+        "teamA": "Kansas City Chiefs",
+        "teamB": "New England Patriots",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "22/12/2026 07:15:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_35d82c2455c6"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Sydney Sixers Vs Melbourne Renegades",
       "eventInfo": {
@@ -1441,6 +1431,33 @@
       ],
       "isHot": false,
       "id": "evt_d2d0b434da41"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "New Zealand Women Vs Bangladesh Women",
+      "eventInfo": {
+        "teamA": "New Zealand Women",
+        "teamB": "Bangladesh Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+        "eventName": "One day International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "startTime": "23/12/2026 04:00:29 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f5faf4a1d7e3"
     },
     {
       "status": "UPCOMING",
