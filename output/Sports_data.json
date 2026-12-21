@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:44 PM 21-12-2026",
+  "last_update_time": "09:15:26 PM 21-12-2026",
   "total_matches": 154,
   "live_match": 17,
-  "upcoming_match": 117,
-  "ended_match": 20,
+  "upcoming_match": 116,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -182,23 +182,6 @@
       ],
       "isHot": false,
       "id": "evt_8164e402a2e1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Miami Hurricanes Vs South Carolina Upstate Spartans",
-      "eventInfo": {
-        "teamA": "Miami Hurricanes",
-        "teamB": "South Carolina Upstate Spartans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/101917/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "22/12/2026 12:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_191660afdce9"
     },
     {
       "status": "LIVE",
@@ -523,6 +506,28 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Vanderbilt Commodores Vs Wisconsin-Milwaukee Panthers",
+      "eventInfo": {
+        "teamA": "Vanderbilt Commodores",
+        "teamB": "Wisconsin-Milwaukee Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41200/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86654/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af2b1b21fbf7"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Celta Fortuna vs Eldense",
       "eventInfo": {
@@ -613,28 +618,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Vanderbilt Commodores Vs Wisconsin-Milwaukee Panthers",
-      "eventInfo": {
-        "teamA": "Vanderbilt Commodores",
-        "teamB": "Wisconsin-Milwaukee Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41200/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86654/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "22/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af2b1b21fbf7"
     },
     {
       "status": "UPCOMING",
@@ -4013,6 +3996,23 @@
       ],
       "isHot": false,
       "id": "evt_be67bb8627be"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Miami Hurricanes Vs South Carolina Upstate Spartans",
+      "eventInfo": {
+        "teamA": "Miami Hurricanes",
+        "teamB": "South Carolina Upstate Spartans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101917/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 12:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_191660afdce9"
     },
     {
       "status": "ENDED",
