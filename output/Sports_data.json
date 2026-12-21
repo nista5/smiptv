@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:38 AM 21-12-2026",
-  "total_matches": 60,
+  "last_update_time": "11:15:26 AM 21-12-2026",
+  "total_matches": 62,
   "live_match": 3,
-  "upcoming_match": 47,
+  "upcoming_match": 49,
   "ended_match": 10,
   "matches": [
     {
@@ -1479,6 +1479,40 @@
       "streams": [],
       "isHot": false,
       "id": "evt_2454d67d1aca"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Kaun Banega Crorepati",
+      "eventInfo": {
+        "teamA": "Kaun Banega Crorepati",
+        "teamB": "Kaun Banega Crorepati",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.66dd914e-7bae-479c-9262-1f3b4020b9f0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 9 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b90e38e14d47"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Sports",
+      "event_name": "Kon Honaar Crorepati",
+      "eventInfo": {
+        "teamA": "Kon Honaar Crorepati",
+        "teamB": "Kon Honaar Crorepati",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.affb6da9-07f7-4e20-ace8-ea59e66de913/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "Live at 9 PM BDT"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9517aa44b411"
     },
     {
       "status": "UPCOMING",
