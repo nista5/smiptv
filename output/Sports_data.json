@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:30 AM 21-12-2026",
-  "total_matches": 123,
+  "last_update_time": "03:45:26 AM 21-12-2026",
+  "total_matches": 125,
   "live_match": 11,
-  "upcoming_match": 33,
+  "upcoming_match": 35,
   "ended_match": 79,
   "matches": [
     {
@@ -941,6 +941,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Melbourne Stars Vs Brisbane Heat",
+      "eventInfo": {
+        "teamA": "Melbourne Stars",
+        "teamB": "Brisbane Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "21/12/2026 02:15:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_f3296597e8e0"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Al-Riyadh Vs Al-Hilal",
       "eventInfo": {
@@ -1074,6 +1091,23 @@
       "streams": [],
       "isHot": false,
       "id": "evt_fd84c097e88e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Sydney Sixers Vs Melbourne Renegades",
+      "eventInfo": {
+        "teamA": "Sydney Sixers",
+        "teamB": "Melbourne Renegades",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "22/12/2026 02:15:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_c116ece65c1c"
     },
     {
       "status": "UPCOMING",
