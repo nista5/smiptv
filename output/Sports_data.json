@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:41 PM 22-12-2026",
+  "last_update_time": "04:15:28 PM 22-12-2026",
   "total_matches": 141,
   "live_match": 13,
-  "upcoming_match": 119,
-  "ended_match": 9,
+  "upcoming_match": 118,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -117,30 +117,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Kasımpaşa Vs Malatya Yeşilyurt Belediyespor",
-      "eventInfo": {
-        "teamA": "Kasımpaşa",
-        "teamB": "Malatya Yeşilyurt Belediyespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/829847/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "22/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "http://193.47.62.41/hls/FTTTAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6db04298abf3"
     },
     {
       "status": "LIVE",
@@ -309,6 +285,28 @@
       ],
       "isHot": false,
       "id": "evt_80e7069b90b3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Beşiktaş JK Vs Fenerbahçe Tarfin",
+      "eventInfo": {
+        "teamA": "Beşiktaş JK",
+        "teamB": "Fenerbahçe Tarfin",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3514/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c4c19ca05ba0"
     },
     {
       "status": "LIVE",
@@ -520,28 +518,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Beşiktaş JK Vs Fenerbahçe Tarfin",
-      "eventInfo": {
-        "teamA": "Beşiktaş JK",
-        "teamB": "Fenerbahçe Tarfin",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3514/image",
-        "eventName": "Euroleague",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "22/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c4c19ca05ba0"
     },
     {
       "status": "UPCOMING",
@@ -3668,6 +3644,30 @@
       ],
       "isHot": false,
       "id": "evt_49249d34bdc5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Kasımpaşa Vs Malatya Yeşilyurt Belediyespor",
+      "eventInfo": {
+        "teamA": "Kasımpaşa",
+        "teamB": "Malatya Yeşilyurt Belediyespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/829847/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "22/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "http://193.47.62.41/hls/FTTTAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6db04298abf3"
     },
     {
       "status": "ENDED",
