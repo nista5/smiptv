@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:39 AM 22-12-2026",
-  "total_matches": 133,
-  "live_match": 5,
-  "upcoming_match": 122,
+  "last_update_time": "10:45:27 AM 22-12-2026",
+  "total_matches": 138,
+  "live_match": 7,
+  "upcoming_match": 125,
   "ended_match": 6,
   "matches": [
     {
@@ -113,6 +113,29 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Konyaspor Vs Ümraniyespor",
+      "eventInfo": {
+        "teamA": "Konyaspor",
+        "teamB": "Ümraniyespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3085/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/55625/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "22/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SportDigital FussBall",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_49249d34bdc5"
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "SIX vs REN",
       "eventInfo": {
@@ -165,6 +188,36 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "ISL vs ISL",
+      "eventInfo": {
+        "teamA": "ISL",
+        "teamB": "ISL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "22/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13d3cb1010ed"
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -194,29 +247,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Konyaspor Vs Ümraniyespor",
-      "eventInfo": {
-        "teamA": "Konyaspor",
-        "teamB": "Ümraniyespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3085/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/55625/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "22/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SportDigital FussBall",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_49249d34bdc5"
     },
     {
       "status": "UPCOMING",
@@ -365,6 +395,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Beşiktaş JK Vs Fenerbahçe Tarfin",
+      "eventInfo": {
+        "teamA": "Beşiktaş JK",
+        "teamB": "Fenerbahçe Tarfin",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3514/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c4c19ca05ba0"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Fenerbahçe Vs Erzincan Spor Kulübü",
       "eventInfo": {
@@ -457,6 +509,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Hapoel Tel-Aviv Vs KK Partizan Mozzart Bet",
+      "eventInfo": {
+        "teamA": "Hapoel Tel-Aviv",
+        "teamB": "KK Partizan Mozzart Bet",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6637/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "23/12/2026 12:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dcfcdf88badd"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Wycombe Wanderers Vs Arsenal U21",
       "eventInfo": {
@@ -546,6 +620,73 @@
       ],
       "isHot": false,
       "id": "evt_4d8375a48a07"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Bayern München Vs Olympiacos BC",
+      "eventInfo": {
+        "teamA": "Bayern München",
+        "teamB": "Olympiacos BC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "23/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_13eeec4a9a68"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Barça Basket",
+      "eventInfo": {
+        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
+        "teamB": "Barça Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "23/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4899419be280"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Virtus Bologna Vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Virtus Bologna",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "23/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DSPORTS+ ARG+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+          "drm_key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7166cd6dc598"
     },
     {
       "status": "UPCOMING",
@@ -829,12 +970,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "23/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_efcc5eea7466"
     },
@@ -874,12 +1010,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "23/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_1504cb3d646a"
     },
@@ -956,12 +1087,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "23/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_b0d463d8ef30"
     },
@@ -1002,12 +1128,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "23/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "STREAM+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_acb97450fcd3"
     },
@@ -2965,36 +3086,6 @@
       ],
       "isHot": false,
       "id": "evt_de51bb23cecb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "ISL vs ISL",
-      "eventInfo": {
-        "teamA": "ISL",
-        "teamB": "ISL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "22/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_13d3cb1010ed"
     },
     {
       "status": "UPCOMING",
