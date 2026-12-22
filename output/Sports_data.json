@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:38 AM 22-12-2026",
+  "last_update_time": "02:15:26 AM 22-12-2026",
   "total_matches": 154,
-  "live_match": 32,
-  "upcoming_match": 88,
+  "live_match": 35,
+  "upcoming_match": 85,
   "ended_match": 34,
   "matches": [
     {
@@ -534,6 +534,46 @@
     },
     {
       "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Vegas Golden Knights Vs Carolina Hurricanes",
+      "eventInfo": {
+        "teamA": "Vegas Golden Knights",
+        "teamB": "Carolina Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "22/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2306f5ebe3f3"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers Vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 09:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_1cdb48aa1b29"
+    },
+    {
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cavaliers vs Knick",
       "eventInfo": {
@@ -656,6 +696,28 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Lakers vs Pacer",
+      "eventInfo": {
+        "teamA": "Lakers",
+        "teamB": "Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_27cd7922f342"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Magic vs King",
       "eventInfo": {
         "teamA": "Magic",
@@ -762,46 +824,6 @@
       ],
       "isHot": false,
       "id": "evt_138014d0b142"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Vegas Golden Knights Vs Carolina Hurricanes",
-      "eventInfo": {
-        "teamA": "Vegas Golden Knights",
-        "teamB": "Carolina Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/257523/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "22/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2306f5ebe3f3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers Vs Indiana Pacers",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Indiana Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 09:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_1cdb48aa1b29"
     },
     {
       "status": "UPCOMING",
@@ -2968,28 +2990,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Lakers vs Pacer",
-      "eventInfo": {
-        "teamA": "Lakers",
-        "teamB": "Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_27cd7922f342"
     },
     {
       "status": "UPCOMING",
