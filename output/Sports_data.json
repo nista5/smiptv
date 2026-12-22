@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:41 AM 22-12-2026",
+  "last_update_time": "12:15:28 AM 22-12-2026",
   "total_matches": 154,
-  "live_match": 22,
-  "upcoming_match": 99,
+  "live_match": 29,
+  "upcoming_match": 92,
   "ended_match": 33,
   "matches": [
     {
@@ -413,6 +413,74 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Minnesota Timberwolves Vs Phoenix Suns",
+      "eventInfo": {
+        "teamA": "Minnesota Timberwolves",
+        "teamB": "Phoenix Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_b43afbb53701"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "San Antonio Spurs Vs Milwaukee Bucks",
+      "eventInfo": {
+        "teamA": "San Antonio Spurs",
+        "teamB": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_63ceb0f7fa3b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "New Orleans Pelicans Vs Memphis Grizzlies",
+      "eventInfo": {
+        "teamA": "New Orleans Pelicans",
+        "teamB": "Memphis Grizzlies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_f9f348f70e7d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Texas Longhorns Vs Prairie View A&M Panthers",
+      "eventInfo": {
+        "teamA": "Texas Longhorns",
+        "teamB": "Prairie View A&M Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34616/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/88334/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_f9895a405b71"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Cavaliers vs Knick",
       "eventInfo": {
         "teamA": "Cavaliers",
@@ -554,72 +622,70 @@
       "id": "evt_293b59734525"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Minnesota Timberwolves Vs Phoenix Suns",
+      "event_name": "Pelicans vs Grizzlie",
       "eventInfo": {
-        "teamA": "Minnesota Timberwolves",
-        "teamB": "Phoenix Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_b43afbb53701"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "San Antonio Spurs Vs Milwaukee Bucks",
-      "eventInfo": {
-        "teamA": "San Antonio Spurs",
-        "teamB": "Milwaukee Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 07:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_63ceb0f7fa3b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "New Orleans Pelicans Vs Memphis Grizzlies",
-      "eventInfo": {
-        "teamA": "New Orleans Pelicans",
-        "teamB": "Memphis Grizzlies",
+        "teamA": "Pelicans",
+        "teamB": "Grizzlies",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
         "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "22/12/2026 07:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
       "isHot": false,
-      "id": "evt_f9f348f70e7d"
+      "id": "evt_667f25e3fc2b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Texas Longhorns Vs Prairie View A&M Panthers",
+      "event_name": "Spurs vs Buck",
       "eventInfo": {
-        "teamA": "Texas Longhorns",
-        "teamB": "Prairie View A&M Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34616/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/88334/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "teamA": "Spurs",
+        "teamB": "Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "22/12/2026 07:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
       "isHot": false,
-      "id": "evt_f9895a405b71"
+      "id": "evt_3b7fda9d0ecc"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Sun",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_138014d0b142"
     },
     {
       "status": "UPCOMING",
@@ -3001,28 +3067,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Grizzlie",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Grizzlies",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_667f25e3fc2b"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "SmackDown vs SmackDown",
       "eventInfo": {
@@ -3051,50 +3095,6 @@
       ],
       "isHot": false,
       "id": "evt_a21b10ab40cc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Spurs vs Buck",
-      "eventInfo": {
-        "teamA": "Spurs",
-        "teamB": "Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3b7fda9d0ecc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Timberwolves vs Sun",
-      "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_138014d0b142"
     },
     {
       "status": "UPCOMING",
