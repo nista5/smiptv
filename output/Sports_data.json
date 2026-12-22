@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:32 AM 22-12-2026",
+  "last_update_time": "06:45:27 AM 22-12-2026",
   "total_matches": 154,
-  "live_match": 5,
+  "live_match": 3,
   "upcoming_match": 85,
-  "ended_match": 64,
+  "ended_match": 66,
   "matches": [
     {
       "status": "LIVE",
@@ -34,34 +34,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Los Angeles Clippers Vs Denver Nuggets",
-      "eventInfo": {
-        "teamA": "Los Angeles Clippers",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTSCAST",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/LMLMLMAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_376a7580267c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "New Zealand Breakers Vs Brisbane Bullets",
       "eventInfo": {
         "teamA": "New Zealand Breakers",
@@ -80,32 +52,6 @@
       ],
       "isHot": false,
       "id": "evt_1478f91597cf"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Clippers vs Nugget",
-      "eventInfo": {
-        "teamA": "Clippers",
-        "teamB": "Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "22/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/LMLMLMAAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e81caa36c9b5"
     },
     {
       "status": "LIVE",
@@ -3952,6 +3898,34 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers Vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/LMLMLMAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_376a7580267c"
+    },
+    {
+      "status": "ENDED",
       "Category": "Cricket",
       "event_name": "NZ-W vs BAN-W",
       "eventInfo": {
@@ -4291,6 +4265,32 @@
       ],
       "isHot": false,
       "id": "evt_13bec0d7d3c7"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Clippers vs Nugget",
+      "eventInfo": {
+        "teamA": "Clippers",
+        "teamB": "Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "22/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/LMLMLMAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e81caa36c9b5"
     },
     {
       "status": "ENDED",
