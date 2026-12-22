@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:37 AM 22-12-2026",
+  "last_update_time": "05:15:25 AM 22-12-2026",
   "total_matches": 154,
-  "live_match": 12,
+  "live_match": 10,
   "upcoming_match": 86,
-  "ended_match": 56,
+  "ended_match": 58,
   "matches": [
     {
       "status": "LIVE",
@@ -168,40 +168,6 @@
       ],
       "isHot": false,
       "id": "evt_0b979d3e355a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Vancouver Canucks Vs Utah Mammoth",
-      "eventInfo": {
-        "teamA": "Vancouver Canucks",
-        "teamB": "Utah Mammoth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/530472/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "22/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_67b223607e9c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Arizona Wildcats Vs Northern Illinois Huskies",
-      "eventInfo": {
-        "teamA": "Arizona Wildcats",
-        "teamB": "Northern Illinois Huskies",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86688/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "22/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_32d8714a1b26"
     },
     {
       "status": "LIVE",
@@ -4013,6 +3979,40 @@
       "streams": [],
       "isHot": false,
       "id": "evt_f9895a405b71"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Vancouver Canucks Vs Utah Mammoth",
+      "eventInfo": {
+        "teamA": "Vancouver Canucks",
+        "teamB": "Utah Mammoth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "22/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_67b223607e9c"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Arizona Wildcats Vs Northern Illinois Huskies",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "Northern Illinois Huskies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86688/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_32d8714a1b26"
     },
     {
       "status": "ENDED",
