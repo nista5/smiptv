@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:39 AM 22-12-2026",
+  "last_update_time": "01:15:30 AM 22-12-2026",
   "total_matches": 154,
-  "live_match": 31,
-  "upcoming_match": 90,
-  "ended_match": 33,
+  "live_match": 32,
+  "upcoming_match": 88,
+  "ended_match": 34,
   "matches": [
     {
       "status": "LIVE",
@@ -120,28 +120,6 @@
       ],
       "isHot": false,
       "id": "evt_799b352b2a78"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Vanderbilt Commodores Vs Wisconsin-Milwaukee Panthers",
-      "eventInfo": {
-        "teamA": "Vanderbilt Commodores",
-        "teamB": "Wisconsin-Milwaukee Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41200/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86654/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "22/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af2b1b21fbf7"
     },
     {
       "status": "LIVE",
@@ -522,6 +500,40 @@
     },
     {
       "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Vancouver Canucks Vs Utah Mammoth",
+      "eventInfo": {
+        "teamA": "Vancouver Canucks",
+        "teamB": "Utah Mammoth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "22/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_67b223607e9c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Arizona Wildcats Vs Northern Illinois Huskies",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "Northern Illinois Huskies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86688/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 08:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_32d8714a1b26"
+    },
+    {
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cavaliers vs Knick",
       "eventInfo": {
@@ -750,40 +762,6 @@
       ],
       "isHot": false,
       "id": "evt_138014d0b142"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Vancouver Canucks Vs Utah Mammoth",
-      "eventInfo": {
-        "teamA": "Vancouver Canucks",
-        "teamB": "Utah Mammoth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/530472/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "22/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_67b223607e9c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Arizona Wildcats Vs Northern Illinois Huskies",
-      "eventInfo": {
-        "teamA": "Arizona Wildcats",
-        "teamB": "Northern Illinois Huskies",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86688/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "22/12/2026 08:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_32d8714a1b26"
     },
     {
       "status": "UPCOMING",
@@ -3952,6 +3930,28 @@
       ],
       "isHot": false,
       "id": "evt_fd84c097e88e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Vanderbilt Commodores Vs Wisconsin-Milwaukee Panthers",
+      "eventInfo": {
+        "teamA": "Vanderbilt Commodores",
+        "teamB": "Wisconsin-Milwaukee Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41200/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86654/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "22/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af2b1b21fbf7"
     },
     {
       "status": "ENDED",
