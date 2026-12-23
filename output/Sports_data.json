@@ -2,47 +2,55 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:33 AM 23-12-2026",
-  "total_matches": 67,
-  "live_match": 1,
-  "upcoming_match": 54,
+  "last_update_time": "07:45:26 AM 23-12-2026",
+  "total_matches": 92,
+  "live_match": 2,
+  "upcoming_match": 77,
   "ended_match": 0,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Golden State Warriors vs Dallas Mavericks",
+      "Category": "Cricket",
+      "event_name": "Thailand vs Uzbekistan",
       "eventInfo": {
-        "teamA": "Golden State Warriors",
-        "teamB": "Dallas Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "23/12/2026 09:30:00 AM"
+        "teamA": "Thailand",
+        "teamB": "Uzbekistan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/419423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1239031/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "startTime": "23/12/2026 12:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "Sky Top Event- AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_594299c515f4"
+      "id": "evt_3a7a498059a5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Azad Jammu & Kashmir Region vs Lahore Eagles",
+      "eventInfo": {
+        "teamA": "Azad Jammu & Kashmir Region",
+        "teamB": "Lahore Eagles",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187798/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187803/image",
+        "eventName": "National T20 Silver League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark",
+        "startTime": "23/12/2026 12:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6383ff11bb9a"
     },
     {
       "status": "UPCOMING",
@@ -180,6 +188,248 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Jacksonville State Gamecocks vs Louisiana Ragin Cajuns",
+      "eventInfo": {
+        "teamA": "Jacksonville State Gamecocks",
+        "teamB": "Louisiana Ragin Cajuns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/305180/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4364/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "24/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d810d95f26c9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Air Force Falcons vs UTSA Roadrunners",
+      "eventInfo": {
+        "teamA": "Air Force Falcons",
+        "teamB": "UTSA Roadrunners",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "24/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7abb1150e196"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Orlando Magic vs Charlotte Hornets",
+      "eventInfo": {
+        "teamA": "Orlando Magic",
+        "teamB": "Charlotte Hornets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=50619be0e3456a8596a280c27bd1687fad0b7310-a2-1798029009-1797975009"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4df44c030b94"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Washington Wizards vs Cleveland Cavaliers",
+      "eventInfo": {
+        "teamA": "Washington Wizards",
+        "teamB": "Cleveland Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.44/hls/BDDD.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c2adbb3ea2a1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Atlanta Hawks vs Detroit Pistons",
+      "eventInfo": {
+        "teamA": "Atlanta Hawks",
+        "teamB": "Detroit Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_afcfb1f5aa9f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Miami Heat vs Chicago Bulls",
+      "eventInfo": {
+        "teamA": "Miami Heat",
+        "teamB": "Chicago Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=61b7fd25bf4a233b3d6a652d52cef2675d7841c0-f6-1798029012-1797975012"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0457109045b3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Philadelphia 76ers vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Philadelphia 76ers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=f61c3d6379bde332a50ce8f2341e292ab7c1030e-fe-1798029015-1797975015"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ea03cd76a98"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New York Knicks vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "New York Knicks",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=03726775b7e1ed9cf64a23d5941bf6c5923b7ee7-45-1798029014-1797975014"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3268f6dc82c2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Brooklyn Nets vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "Brooklyn Nets",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=c59dcb97e4da9c3a035facb17ca895ebef7dec7a-b7-1798029013-1797975013"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_58289c17b448"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics vs Portland Trail Blazers",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Portland Trail Blazers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=dd85bdb1bede1ff71fb980874b9df87636abe2b2-a4-1798029011-1797975011"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e9d9c1e86e2d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Oregon State Beavers vs Stanford Cardinal",
+      "eventInfo": {
+        "teamA": "Oregon State Beavers",
+        "teamB": "Stanford Cardinal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4299/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4379/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "24/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3931c387d964"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "DYNAMITE vs DYNAMITE",
       "eventInfo": {
@@ -219,6 +469,182 @@
       ],
       "isHot": false,
       "id": "evt_8ad6a8072866"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Milwaukee Bucks vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Milwaukee Bucks",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=143489f1187672f36d186cea9955c470e399bca3-24-1798029017-1797975017"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fe9c09a5bc01"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Memphis Grizzlies vs Toronto Raptors",
+      "eventInfo": {
+        "teamA": "Memphis Grizzlies",
+        "teamB": "Toronto Raptors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.44/hls/BDDD.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d5f3e0f68bde"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New Orleans Pelicans vs Oklahoma City Thunder",
+      "eventInfo": {
+        "teamA": "New Orleans Pelicans",
+        "teamB": "Oklahoma City Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6eca2d609e31"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=e598fa821ccc7894f59012cdf583c1899cfe8319-e9-1798029018-1797975018"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f3ff3e528584"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New Mexico Lobos vs Liberty Flames",
+      "eventInfo": {
+        "teamA": "New Mexico Lobos",
+        "teamB": "Liberty Flames",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4384/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/290824/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "24/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4fcf8c88939c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=dcb952e863e531df3c3e8fad3c9140d6e852b478-cc-1798029019-1797975019"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0a16302ce59c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings vs Dallas Mavericks",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Dallas Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c03cb0b89240"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers vs Golden State Warriors",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Golden State Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "24/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_adb2bc0adc22"
     },
     {
       "status": "UPCOMING",
@@ -1309,6 +1735,72 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Team Balkh vs Nangarhar Cosmic",
+      "eventInfo": {
+        "teamA": "Team Balkh",
+        "teamB": "Nangarhar Cosmic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1321879/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1321880/image",
+        "eventName": "Afghanistan Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark",
+        "startTime": "08/01/2027 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f8ff9f7f4822"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Royal Challengers Bengaluru vs Mumbai Indians",
+      "eventInfo": {
+        "teamA": "Royal Challengers Bengaluru",
+        "teamB": "Mumbai Indians",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/463895/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/463894/image",
+        "eventName": "Women's Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",
+        "startTime": "14/01/2027 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bf231dd65c34"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Delhi Capitals vs Royal Challengers Bengaluru",
+      "eventInfo": {
+        "teamA": "Delhi Capitals",
+        "teamB": "Royal Challengers Bengaluru",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/463896/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/463895/image",
+        "eventName": "Women's Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",
+        "startTime": "16/01/2027 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_079b12067d12"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "Smaili vs Afakir",
       "eventInfo": {
@@ -1360,6 +1852,28 @@
       ],
       "isHot": false,
       "id": "evt_b850a2e765de"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Sunrisers Eastern Cape vs Pretoria Capitals",
+      "eventInfo": {
+        "teamA": "Sunrisers Eastern Cape",
+        "teamB": "Pretoria Capitals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/456850/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/456851/image",
+        "eventName": "SA20 league",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark",
+        "startTime": "17/01/2027 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0fc28200ddb3"
     },
     {
       "status": "UPCOMING",
@@ -2066,6 +2580,42 @@
       ],
       "isHot": false,
       "id": "evt_a5179b3944d0"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors vs Dallas Mavericks",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Dallas Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "23/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "Sky Top Event- AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/BDDDA.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_594299c515f4"
     }
   ]
 }
