@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:43 PM 23-12-2026",
+  "last_update_time": "03:15:28 PM 23-12-2026",
   "total_matches": 95,
   "live_match": 7,
   "upcoming_match": 78,
@@ -216,7 +216,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.55/hls/CCCCAAAA.m3u8"
         }
       ],
       "isHot": false,
@@ -255,6 +255,10 @@
           "channel_name": "FANCODE - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SETANTA SPORTS RU AQ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setantaprem.m3u8"
         }
       ],
       "isHot": false,
