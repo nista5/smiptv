@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:37 AM 23-12-2026",
+  "last_update_time": "11:45:29 AM 23-12-2026",
   "total_matches": 96,
-  "live_match": 5,
-  "upcoming_match": 81,
+  "live_match": 6,
+  "upcoming_match": 80,
   "ended_match": 0,
   "matches": [
     {
@@ -173,7 +173,7 @@
       "id": "evt_4717ebf8da3c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sivasspor vs Samsunspor",
       "eventInfo": {
@@ -232,8 +232,12 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV LIVE",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         }
       ],
       "isHot": false,
