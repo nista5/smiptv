@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:39 PM 23-12-2026",
+  "last_update_time": "10:15:25 PM 23-12-2026",
   "total_matches": 91,
-  "live_match": 3,
-  "upcoming_match": 78,
+  "live_match": 4,
+  "upcoming_match": 77,
   "ended_match": 0,
   "matches": [
     {
@@ -89,7 +89,7 @@
       "id": "evt_4fff64886bc3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Air Force Falcons vs UTSA Roadrunners",
       "eventInfo": {
