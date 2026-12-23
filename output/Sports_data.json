@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:41 AM 23-12-2026",
+  "last_update_time": "04:15:29 AM 23-12-2026",
   "total_matches": 37,
-  "live_match": 6,
+  "live_match": 4,
   "upcoming_match": 12,
-  "ended_match": 19,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -98,38 +98,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Thunder vs Piston",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Pistons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "23/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 4 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "SKY TOP EVENT FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63317/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_80e4de141b57"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Warriors vs Maverick",
       "eventInfo": {
         "teamA": "Warriors",
@@ -159,40 +127,6 @@
       ],
       "isHot": false,
       "id": "evt_a8ea0141e96c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "WWE NXT vs WWE NXT",
-      "eventInfo": {
-        "teamA": "WWE NXT",
-        "teamB": "WWE NXT",
-        "teamAFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-        "teamBFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-        "eventName": "WWE NXT",
-        "event_logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
-        "startTime": "23/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WWE NXT HD",
-          "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-        },
-        {
-          "channel_name": "WWE NXT ALT",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
-        },
-        {
-          "channel_name": "WWE NXT HD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_41c37aa9edfb"
     },
     {
       "status": "UPCOMING",
@@ -1315,6 +1249,38 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Thunder vs Piston",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "23/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN 4 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "SKY TOP EVENT FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63317/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_80e4de141b57"
+    },
+    {
+      "status": "ENDED",
       "Category": "Boxing",
       "event_name": "TNA iMPACT vs TNA iMPACT",
       "eventInfo": {
@@ -1360,6 +1326,40 @@
       ],
       "isHot": false,
       "id": "evt_e01afbb98cb4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "WWE NXT vs WWE NXT",
+      "eventInfo": {
+        "teamA": "WWE NXT",
+        "teamB": "WWE NXT",
+        "teamAFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+        "teamBFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+        "eventName": "WWE NXT",
+        "event_logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+        "startTime": "23/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WWE NXT HD",
+          "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
+        },
+        {
+          "channel_name": "WWE NXT ALT",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
+        },
+        {
+          "channel_name": "WWE NXT HD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_41c37aa9edfb"
     }
   ]
 }
