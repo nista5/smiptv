@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:30:34 AM 23-12-2026",
+  "last_update_time": "01:45:26 AM 23-12-2026",
   "total_matches": 131,
   "live_match": 24,
-  "upcoming_match": 76,
-  "ended_match": 31,
+  "upcoming_match": 75,
+  "ended_match": 32,
   "matches": [
     {
       "status": "LIVE",
@@ -273,35 +273,6 @@
       ],
       "isHot": false,
       "id": "evt_102baa829560"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Georgia Southern Eagles Vs Toledo Rockets",
-      "eventInfo": {
-        "teamA": "Georgia Southern Eagles",
-        "teamB": "Toledo Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/46394/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "23/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "ESPN DEPORTES+ FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_96b1ae6fa11d"
     },
     {
       "status": "LIVE",
@@ -702,6 +673,29 @@
     },
     {
       "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Anaheim Ducks Vs Vegas Golden Knights",
+      "eventInfo": {
+        "teamA": "Anaheim Ducks",
+        "teamB": "Vegas Golden Knights",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "23/12/2026 08:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8e37380035c3"
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -781,29 +775,6 @@
       ],
       "isHot": false,
       "id": "evt_e01afbb98cb4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Anaheim Ducks Vs Vegas Golden Knights",
-      "eventInfo": {
-        "teamA": "Anaheim Ducks",
-        "teamB": "Vegas Golden Knights",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/257523/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "23/12/2026 08:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8e37380035c3"
     },
     {
       "status": "UPCOMING",
@@ -3325,6 +3296,35 @@
       ],
       "isHot": false,
       "id": "evt_c510791204be"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Georgia Southern Eagles Vs Toledo Rockets",
+      "eventInfo": {
+        "teamA": "Georgia Southern Eagles",
+        "teamB": "Toledo Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46394/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "23/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "ESPN DEPORTES+ FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_96b1ae6fa11d"
     },
     {
       "status": "ENDED",
