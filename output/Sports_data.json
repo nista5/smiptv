@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:36 AM 23-12-2026",
-  "total_matches": 60,
+  "last_update_time": "07:15:28 AM 23-12-2026",
+  "total_matches": 67,
   "live_match": 1,
-  "upcoming_match": 47,
+  "upcoming_match": 54,
   "ended_match": 0,
   "matches": [
     {
@@ -110,6 +110,28 @@
       ],
       "isHot": false,
       "id": "evt_0d5a2ed28591"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "23/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV LIVE",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b4ed1595ad98"
     },
     {
       "status": "UPCOMING",
@@ -966,6 +988,72 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Central Hinds vs Wellington Blaze",
+      "eventInfo": {
+        "teamA": "Central Hinds",
+        "teamB": "Wellington Blaze",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/447949/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/414008/image",
+        "eventName": "Women's Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
+        "startTime": "27/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c1bc9ce46a58"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Auckland Hearts vs Northern Brave Women",
+      "eventInfo": {
+        "teamA": "Auckland Hearts",
+        "teamB": "Northern Brave Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/414007/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/414006/image",
+        "eventName": "Women's Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
+        "startTime": "27/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1c99653f5903"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Otago Sparks vs Canterbury Magicians",
+      "eventInfo": {
+        "teamA": "Otago Sparks",
+        "teamB": "Canterbury Magicians",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/414009/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/447948/image",
+        "eventName": "Women's Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
+        "startTime": "27/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72dcb7b88918"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "COLLISION vs COLLISION",
       "eventInfo": {
@@ -1012,6 +1100,72 @@
       ],
       "isHot": false,
       "id": "evt_3378794e5fb2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Central Stags vs Wellington Firebirds",
+      "eventInfo": {
+        "teamA": "Central Stags",
+        "teamB": "Wellington Firebirds",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/241848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241847/image",
+        "eventName": "Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
+        "startTime": "27/12/2026 08:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7ba03d27ba82"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Auckland Aces vs Northern Districts",
+      "eventInfo": {
+        "teamA": "Auckland Aces",
+        "teamB": "Northern Districts",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/241849/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187778/image",
+        "eventName": "Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
+        "startTime": "27/12/2026 09:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_09323fdcf623"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Otago Volts vs Canterbury",
+      "eventInfo": {
+        "teamA": "Otago Volts",
+        "teamB": "Canterbury",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/189202/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241846/image",
+        "eventName": "Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
+        "startTime": "27/12/2026 09:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e087e5d76368"
     },
     {
       "status": "UPCOMING",
