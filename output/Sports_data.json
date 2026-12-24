@@ -2,129 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:41 PM 24-12-2026",
+  "last_update_time": "06:15:28 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 4,
+  "live_match": 0,
   "upcoming_match": 58,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Göztepe vs Çorum FK",
-      "eventInfo": {
-        "teamA": "Göztepe",
-        "teamB": "Çorum FK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "24/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/YYYYAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1744f8bb3858"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Sharjah vs Al-Ain",
-      "eventInfo": {
-        "teamA": "Al-Sharjah",
-        "teamB": "Al-Ain",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "24/12/2026 09:35:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/YYYYAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c64378c8d676"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Trabzonspor vs Sebat Spor Kulübü",
-      "eventInfo": {
-        "teamA": "Trabzonspor",
-        "teamB": "Sebat Spor Kulübü",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "24/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Sportdigital FUSSBALL",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2a1ab23292e3"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Beşiktaş JK vs Eskişehirspor",
-      "eventInfo": {
-        "teamA": "Beşiktaş JK",
-        "teamB": "Eskişehirspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6364/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "24/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
-          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/MMMM.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_46ea620ff79a"
-    },
     {
       "status": "UPCOMING",
       "Category": "Boxing",
@@ -1187,7 +1070,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/BBBBAx.m3u8"
+          "stream_url": "http://193.47.62.41/hls/BBBBA.m3u8"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -2945,6 +2828,123 @@
       ],
       "isHot": false,
       "id": "evt_0e05ebefc9e0"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Göztepe vs Çorum FK",
+      "eventInfo": {
+        "teamA": "Göztepe",
+        "teamB": "Çorum FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "24/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/YYYYAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1744f8bb3858"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Al-Sharjah vs Al-Ain",
+      "eventInfo": {
+        "teamA": "Al-Sharjah",
+        "teamB": "Al-Ain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "24/12/2026 09:35:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/YYYYAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c64378c8d676"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Trabzonspor vs Sebat Spor Kulübü",
+      "eventInfo": {
+        "teamA": "Trabzonspor",
+        "teamB": "Sebat Spor Kulübü",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "24/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Sportdigital FUSSBALL",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2a1ab23292e3"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Beşiktaş JK vs Eskişehirspor",
+      "eventInfo": {
+        "teamA": "Beşiktaş JK",
+        "teamB": "Eskişehirspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6364/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "24/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
+          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/MMMM.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_46ea620ff79a"
     }
   ]
 }
