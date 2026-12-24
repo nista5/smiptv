@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:38 PM 24-12-2026",
+  "last_update_time": "07:15:28 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 1,
-  "upcoming_match": 57,
+  "live_match": 2,
+  "upcoming_match": 56,
   "ended_match": 0,
   "matches": [
     {
@@ -48,7 +48,7 @@
       "id": "evt_cf1a3ad985ad"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Tulane Green Wave vs Wyoming Cowboys",
       "eventInfo": {
