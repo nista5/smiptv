@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:35 AM 24-12-2026",
+  "last_update_time": "12:45:47 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 10,
-  "upcoming_match": 68,
+  "live_match": 14,
+  "upcoming_match": 64,
   "ended_match": 0,
   "matches": [
     {
@@ -265,7 +265,7 @@
       "id": "evt_3931c387d964"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "DYNAMITE vs DYNAMITE",
       "eventInfo": {
@@ -307,7 +307,7 @@
       "id": "evt_8ad6a8072866"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks vs Minnesota Timberwolves",
       "eventInfo": {
@@ -333,7 +333,7 @@
       "id": "evt_fe9c09a5bc01"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Memphis Grizzlies vs Toronto Raptors",
       "eventInfo": {
@@ -368,7 +368,7 @@
       "id": "evt_d5f3e0f68bde"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New Orleans Pelicans vs Oklahoma City Thunder",
       "eventInfo": {
