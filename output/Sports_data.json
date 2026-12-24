@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:30:33 AM 24-12-2026",
+  "last_update_time": "01:45:24 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 14,
-  "upcoming_match": 64,
+  "live_match": 16,
+  "upcoming_match": 62,
   "ended_match": 0,
   "matches": [
     {
@@ -394,7 +394,7 @@
       "id": "evt_6eca2d609e31"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns vs Indiana Pacers",
       "eventInfo": {
@@ -420,7 +420,7 @@
       "id": "evt_f3ff3e528584"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "New Mexico Lobos vs Liberty Flames",
       "eventInfo": {
