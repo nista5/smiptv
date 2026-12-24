@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:55 AM 24-12-2026",
+  "last_update_time": "12:15:26 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 4,
-  "upcoming_match": 74,
+  "live_match": 10,
+  "upcoming_match": 68,
   "ended_match": 0,
   "matches": [
     {
@@ -113,7 +113,7 @@
       "id": "evt_afcfb1f5aa9f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Miami Heat vs Chicago Bulls",
       "eventInfo": {
@@ -139,7 +139,7 @@
       "id": "evt_0457109045b3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Philadelphia 76ers vs Houston Rockets",
       "eventInfo": {
@@ -165,7 +165,7 @@
       "id": "evt_1ea03cd76a98"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New York Knicks vs Utah Jazz",
       "eventInfo": {
@@ -191,7 +191,7 @@
       "id": "evt_3268f6dc82c2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Brooklyn Nets vs San Antonio Spurs",
       "eventInfo": {
@@ -217,7 +217,7 @@
       "id": "evt_58289c17b448"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Boston Celtics vs Portland Trail Blazers",
       "eventInfo": {
@@ -243,7 +243,7 @@
       "id": "evt_e9d9c1e86e2d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Oregon State Beavers vs Stanford Cardinal",
       "eventInfo": {
