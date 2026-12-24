@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:40 AM 24-12-2026",
+  "last_update_time": "03:15:27 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 17,
-  "upcoming_match": 60,
+  "live_match": 18,
+  "upcoming_match": 59,
   "ended_match": 0,
   "matches": [
     {
@@ -472,7 +472,7 @@
       "id": "evt_c03cb0b89240"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Clippers vs Golden State Warriors",
       "eventInfo": {
