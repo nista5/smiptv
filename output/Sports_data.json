@@ -2,14 +2,14 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:35 PM 24-12-2026",
+  "last_update_time": "06:45:47 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 0,
-  "upcoming_match": 58,
+  "live_match": 1,
+  "upcoming_match": 57,
   "ended_match": 0,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Jack Paul vs Cedric Doumbe",
       "eventInfo": {
