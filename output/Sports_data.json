@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:39 AM 24-12-2026",
+  "last_update_time": "08:15:26 AM 24-12-2026",
   "total_matches": 90,
-  "live_match": 1,
-  "upcoming_match": 57,
+  "live_match": 2,
+  "upcoming_match": 56,
   "ended_match": 0,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_b4ed1595ad98"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Melbourne Renegades vs Hobart Hurricanes",
       "eventInfo": {
