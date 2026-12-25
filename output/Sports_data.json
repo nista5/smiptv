@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:35 PM 25-12-2026",
+  "last_update_time": "04:00:49 PM 25-12-2026",
   "total_matches": 85,
-  "live_match": 5,
-  "upcoming_match": 63,
+  "live_match": 6,
+  "upcoming_match": 62,
   "ended_match": 0,
   "matches": [
     {
@@ -161,7 +161,7 @@
       "id": "evt_327be9b92876"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Shabab Al-Ahli Dubai vs Al-Wahda FC",
       "eventInfo": {
