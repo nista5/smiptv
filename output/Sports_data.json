@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:35 PM 25-12-2026",
+  "last_update_time": "02:45:27 PM 25-12-2026",
   "total_matches": 85,
-  "live_match": 3,
-  "upcoming_match": 65,
+  "live_match": 5,
+  "upcoming_match": 63,
   "ended_match": 0,
   "matches": [
     {
@@ -109,7 +109,7 @@
       "id": "evt_8f6584e3db72"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al Ittifaq vs A'ali",
       "eventInfo": {
@@ -131,7 +131,7 @@
       "id": "evt_875a103e059c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Manama vs Al Najma",
       "eventInfo": {
