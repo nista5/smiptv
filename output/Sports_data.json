@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:45 PM 25-12-2026",
+  "last_update_time": "09:15:27 PM 25-12-2026",
   "total_matches": 78,
-  "live_match": 2,
-  "upcoming_match": 63,
+  "live_match": 3,
+  "upcoming_match": 62,
   "ended_match": 0,
   "matches": [
     {
@@ -130,7 +130,7 @@
       "id": "evt_88cc09cff688"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Denver Broncos vs Buffalo Bills",
       "eventInfo": {
@@ -301,7 +301,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=2ce346f411a6e9ef0f46146e2c4ecb0393184612-01-1798162214-1798108214"
+          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=75cdb805293bdef50e997b8ce9f5bc42f03033ce-5a-1798275609-1798221609"
         },
         {
           "channel_name": "HD SERVER",
@@ -375,7 +375,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218"
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=ac1aaca3df16918ce2c46c10e49292a1473c0d97-7b-1798275610-1798221610"
         },
         {
           "channel_name": "HD SERVER",
@@ -797,7 +797,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/BBBBA.m3u8"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -1461,7 +1461,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/BBBBA.m3u8"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
