@@ -2,74 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:31 PM 25-12-2026",
-  "total_matches": 78,
+  "last_update_time": "09:45:27 PM 25-12-2026",
+  "total_matches": 77,
   "live_match": 3,
-  "upcoming_match": 62,
+  "upcoming_match": 61,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Chicago Bears vs Green Bay Packers",
-      "eventInfo": {
-        "teamA": "Chicago Bears",
-        "teamB": "Green Bay Packers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "26/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NETFLIX EN/DE/FR/POR - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd",
-          "drm_key": "46660163452187025df2db9c03034c22:4c7f3b53524c3822792ff50cf0a5f926"
-        },
-        {
-          "channel_name": "NETFLIX ES AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd",
-          "drm_key": "74c4cb6d4298eff6b20e9826097537d9:58f17e1af3bedbf08c1b9d5b21fa960a"
-        },
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 3 AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63394/load-playlist"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63393/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "SERVER 3 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "SERVER 4 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63394\\/load-playlist"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/L000.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_412c754713bb"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -154,15 +92,35 @@
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         },
         {
-          "channel_name": "SD STREAM",
+          "channel_name": "SPORTCAST - AQ",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 4 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/L000.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_12de06666b0b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Lakers vs Philadelphia 76ers",
       "eventInfo": {
@@ -301,7 +259,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=75cdb805293bdef50e997b8ce9f5bc42f03033ce-5a-1798275609-1798221609"
+          "stream_url": "https://9.ftlly.com:443/disney5/mono.m3u8?token=1a69556056d5c4148b8a25e5f6773537c7236405-47-1798249510-1798231510"
         },
         {
           "channel_name": "HD SERVER",
