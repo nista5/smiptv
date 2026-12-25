@@ -2,14 +2,14 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:53 AM 25-12-2026",
+  "last_update_time": "01:15:34 AM 25-12-2026",
   "total_matches": 96,
-  "live_match": 0,
-  "upcoming_match": 56,
+  "live_match": 1,
+  "upcoming_match": 55,
   "ended_match": 0,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Philadelphia Eagles vs Houston Texans",
       "eventInfo": {
