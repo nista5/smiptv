@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:40 PM 25-12-2026",
+  "last_update_time": "11:15:27 PM 25-12-2026",
   "total_matches": 77,
-  "live_match": 3,
-  "upcoming_match": 61,
+  "live_match": 4,
+  "upcoming_match": 60,
   "ended_match": 0,
   "matches": [
     {
@@ -142,13 +142,37 @@
           "channel_name": "TSN SPORTS 5 AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
           "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63405/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63406/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63408/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 4 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63407/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_d08d6008a9e3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Australia vs New Zealand",
       "eventInfo": {
@@ -755,7 +779,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=84ddfb431c6423da7e86457cb16e9f49e380555d-1f-1798282808-1798228808"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -995,7 +1019,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=6bbec832d7591adc5babcca69fae0312fa5a454e-0a-1798282834-1798228834"
         }
       ],
       "isHot": false,
@@ -1061,7 +1085,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=f5ef49393b7fa9e6548a41df5f181ff514e6d070-6b-1798282820-1798228820"
         }
       ],
       "isHot": false,
@@ -1083,7 +1107,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=28137fb3471566ad4a6fcbd367d6d6bf3630a088-d2-1798282822-1798228822"
         }
       ],
       "isHot": false,
@@ -1105,7 +1129,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=c241a3351ef5f0cdbd1b48b1e0c0da6033de829b-64-1798282824-1798228824"
         }
       ],
       "isHot": false,
@@ -1127,7 +1151,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=ccac20a9ddb7e4bf2eac3f515fbbd9320782f0a5-f1-1798282822-1798228822"
         }
       ],
       "isHot": false,
@@ -1194,7 +1218,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney8/index.m3u8?token=9d281b5dd6385004802fe0f615949d5ed5f1bd73-c8-1798282825-1798228825"
         }
       ],
       "isHot": false,
@@ -1216,7 +1240,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney9/index.m3u8?token=95835301013c8c6757575f17c3150b8483d61a60-2f-1798282828-1798228828"
         }
       ],
       "isHot": false,
