@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:40 PM 25-12-2026",
+  "last_update_time": "01:15:27 PM 25-12-2026",
   "total_matches": 85,
-  "live_match": 2,
-  "upcoming_match": 66,
+  "live_match": 3,
+  "upcoming_match": 65,
   "ended_match": 0,
   "matches": [
     {
@@ -77,7 +77,7 @@
       "id": "evt_73c50ed00f5d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE vs ONE",
       "eventInfo": {
