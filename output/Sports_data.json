@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:38 AM 25-12-2026",
-  "total_matches": 83,
+  "last_update_time": "06:15:37 AM 25-12-2026",
+  "total_matches": 85,
   "live_match": 0,
-  "upcoming_match": 69,
+  "upcoming_match": 71,
   "ended_match": 0,
   "matches": [
     {
@@ -161,6 +161,50 @@
       ],
       "isHot": false,
       "id": "evt_8f6584e3db72"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al Ittifaq vs A'ali",
+      "eventInfo": {
+        "teamA": "Al Ittifaq",
+        "teamB": "A'ali",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213603/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/448068/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "25/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_875a103e059c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Manama vs Al Najma",
+      "eventInfo": {
+        "teamA": "Manama",
+        "teamB": "Al Najma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45478/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/45475/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "25/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_327be9b92876"
     },
     {
       "status": "UPCOMING",
