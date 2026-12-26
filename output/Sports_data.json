@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:42 PM 26-12-2026",
+  "last_update_time": "05:45:39 PM 26-12-2026",
   "total_matches": 92,
-  "live_match": 21,
-  "upcoming_match": 64,
+  "live_match": 23,
+  "upcoming_match": 62,
   "ended_match": 0,
   "matches": [
     {
@@ -629,8 +629,16 @@
           "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
         },
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/C666A.m3u8"
         }
       ],
       "isHot": false,
@@ -734,7 +742,7 @@
       "id": "evt_25d92711334b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Kilmarnock vs Rangers",
       "eventInfo": {
@@ -757,7 +765,7 @@
       "id": "evt_edb7c61d8e1e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Washington Wizards vs Portland Trail Blazers",
       "eventInfo": {
@@ -1771,7 +1779,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=d3db16ff94efd9d05de14e67a0910266efe73982-5c-1798349429-1798295429"
         }
       ],
       "isHot": false,
@@ -1815,7 +1823,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=1c5e6a7a3cfd3a0f5eded5bbe0b06633e9ffbde9-d4-1798349439-1798295439"
         }
       ],
       "isHot": false,
@@ -1837,7 +1845,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=6e0c607fb8eb7b175876f62f64066f7e62549b09-cb-1798349432-1798295432"
         }
       ],
       "isHot": false,
@@ -1859,7 +1867,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=4fba72500825df24fac7d4d238022caf107ab45a-35-1798349435-1798295435"
         }
       ],
       "isHot": false,
