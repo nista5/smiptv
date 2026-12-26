@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:34 PM 26-12-2026",
+  "last_update_time": "06:45:44 PM 26-12-2026",
   "total_matches": 92,
-  "live_match": 1,
-  "upcoming_match": 62,
+  "live_match": 2,
+  "upcoming_match": 61,
   "ended_match": 0,
   "matches": [
     {
@@ -39,6 +39,10 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist/63426/load-playlist-multi?&.m3u8"
         },
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=f389c3593451a259f865e550ccadca07&wsABSTime=1798347659"
+        },
+        {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.41/hls/CZZZ.m3u8"
         }
@@ -47,7 +51,7 @@
       "id": "evt_204ebe759124"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Pittsburgh Panthers vs James Madison Dukes",
       "eventInfo": {
