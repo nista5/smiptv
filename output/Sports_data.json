@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:40 AM 26-12-2026",
+  "last_update_time": "01:30:32 AM 26-12-2026",
   "total_matches": 77,
-  "live_match": 5,
-  "upcoming_match": 58,
+  "live_match": 6,
+  "upcoming_match": 57,
   "ended_match": 0,
   "matches": [
     {
@@ -235,7 +235,7 @@
       "id": "evt_1ab839d2b3da"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Seattle Seahawks vs Los Angeles Rams",
       "eventInfo": {
