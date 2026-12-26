@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:33 PM 26-12-2026",
+  "last_update_time": "10:45:38 PM 26-12-2026",
   "total_matches": 83,
-  "live_match": 7,
-  "upcoming_match": 50,
+  "live_match": 9,
+  "upcoming_match": 48,
   "ended_match": 0,
   "matches": [
     {
@@ -276,7 +276,7 @@
       "id": "evt_44753653f249"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Brooklyn Nets vs New Orleans Pelicans",
       "eventInfo": {
@@ -302,7 +302,7 @@
       "id": "evt_fd3b1501b4a5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Florida Panthers vs Tampa Bay Lightning",
       "eventInfo": {
