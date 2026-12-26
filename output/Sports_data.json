@@ -2,38 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:53 PM 26-12-2026",
+  "last_update_time": "11:15:30 PM 26-12-2026",
   "total_matches": 83,
-  "live_match": 9,
+  "live_match": 8,
   "upcoming_match": 48,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Pittsburgh Panthers vs James Madison Dukes",
-      "eventInfo": {
-        "teamA": "Pittsburgh Panthers",
-        "teamB": "James Madison Dukes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47362/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296503/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "27/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/CZZZAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f99460d73aeb"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -291,7 +265,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=e247f390ed94b0749f4556fb3a48ae1692aaf958-ae-1798358410-1798304410"
+          "stream_url": "http://193.47.62.44/hls/VRVRVR.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -317,7 +291,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8"
         }
       ],
       "isHot": false,
@@ -339,7 +313,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=78cdf3e1064d65cc7a00f1bf691c33ac2f1f6d66-9b-1798358412-1798304412"
+          "stream_url": "http://193.47.62.59/hls/VRVRVRAA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -365,7 +339,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8"
         }
       ],
       "isHot": false,
@@ -387,7 +361,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8"
         }
       ],
       "isHot": false,
@@ -409,7 +383,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8"
         }
       ],
       "isHot": false,
@@ -431,7 +405,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8"
         }
       ],
       "isHot": false,
@@ -453,7 +427,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8"
         }
       ],
       "isHot": false,
@@ -475,7 +449,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8"
         }
       ],
       "isHot": false,
@@ -618,7 +592,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=b9138defb8d628bea4b30aeb5d2930cdf83c9627-02-1798358413-1798304413"
+          "stream_url": "http://193.47.62.41/hls/VRVRVRAAAA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -644,7 +618,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=e040e06286c1faa48b826fdd45d52f4904b2267c-d0-1798358413-1798304413"
+          "stream_url": "http://193.47.62.44/hls/VRVRVRA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -670,7 +644,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8"
         }
       ],
       "isHot": false,
@@ -692,7 +666,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8"
         }
       ],
       "isHot": false,
@@ -714,7 +688,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8"
         }
       ],
       "isHot": false,
@@ -736,7 +710,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8"
         }
       ],
       "isHot": false,
@@ -758,7 +732,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=66396ca88472630f08123dc78e31ed3fb811c3cd-ae-1798358414-1798304414"
+          "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -1007,7 +981,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=d3db16ff94efd9d05de14e67a0910266efe73982-5c-1798349429-1798295429"
+          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=85175705aa9371dea369b40dede953a50b21e196-5d-1798369229-1798315229"
         }
       ],
       "isHot": false,
@@ -1051,7 +1025,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=1c5e6a7a3cfd3a0f5eded5bbe0b06633e9ffbde9-d4-1798349439-1798295439"
+          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=da08abfa920e8eb2e28baf6f8112c5e28d622453-72-1798369239-1798315239"
         }
       ],
       "isHot": false,
@@ -1073,7 +1047,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=6e0c607fb8eb7b175876f62f64066f7e62549b09-cb-1798349432-1798295432"
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=f106b00eab50298ad5838df5e4204d5299407a64-7a-1798369232-1798315232"
         }
       ],
       "isHot": false,
@@ -1095,7 +1069,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=4fba72500825df24fac7d4d238022caf107ab45a-35-1798349435-1798295435"
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=73fe4525a139a5a7f41c9cdef62710a96473cf92-45-1798369235-1798315235"
         }
       ],
       "isHot": false,
@@ -2641,6 +2615,32 @@
       ],
       "isHot": false,
       "id": "evt_25d92711334b"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Pittsburgh Panthers vs James Madison Dukes",
+      "eventInfo": {
+        "teamA": "Pittsburgh Panthers",
+        "teamB": "James Madison Dukes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47362/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296503/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "27/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/CZZZAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f99460d73aeb"
     }
   ]
 }
