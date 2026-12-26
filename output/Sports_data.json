@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:35 AM 26-12-2026",
+  "last_update_time": "06:15:31 AM 26-12-2026",
   "total_matches": 82,
-  "live_match": 1,
-  "upcoming_match": 61,
+  "live_match": 2,
+  "upcoming_match": 60,
   "ended_match": 0,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "id": "evt_2399ca513d28"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 vs D3 Trophy T20",
       "eventInfo": {
