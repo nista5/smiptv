@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:47 PM 26-12-2026",
+  "last_update_time": "11:45:29 PM 26-12-2026",
   "total_matches": 83,
-  "live_match": 8,
-  "upcoming_match": 48,
+  "live_match": 15,
+  "upcoming_match": 41,
   "ended_match": 0,
   "matches": [
     {
@@ -298,7 +298,7 @@
       "id": "evt_7c5bee3f9b20"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic vs Toronto Raptors",
       "eventInfo": {
@@ -324,7 +324,7 @@
       "id": "evt_1584e13fb8d3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Carolina Hurricanes vs Pittsburgh Penguins",
       "eventInfo": {
@@ -346,7 +346,7 @@
       "id": "evt_a7e47a488f86"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Nashville Predators vs Detroit Red Wings",
       "eventInfo": {
@@ -368,7 +368,7 @@
       "id": "evt_510a9aab6198"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Minnesota Wild vs Winnipeg Jets",
       "eventInfo": {
@@ -390,7 +390,7 @@
       "id": "evt_6d3374b1f9d4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Montréal Canadiens vs Toronto Maple Leafs",
       "eventInfo": {
@@ -412,7 +412,7 @@
       "id": "evt_9a6cb108a70d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Buffalo Sabres vs New Jersey Devils",
       "eventInfo": {
@@ -434,7 +434,7 @@
       "id": "evt_af4679e60f10"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Boston Bruins vs New York Islanders",
       "eventInfo": {
@@ -570,7 +570,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=3f294bed518e79b572b80419b51db07787a962d9-c1-1798358417-1798304417"
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8"
         }
       ],
       "isHot": false,
