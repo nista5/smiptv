@@ -2,46 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:40 PM 26-12-2026",
+  "last_update_time": "04:15:24 PM 26-12-2026",
   "total_matches": 78,
-  "live_match": 18,
+  "live_match": 17,
   "upcoming_match": 37,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
-      "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "26/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b4ed1595ad98"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -611,13 +577,9 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        },
-        {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
         },
         {
           "channel_name": "SKY CRICKET AQ",
@@ -625,8 +587,8 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
         },
         {
           "channel_name": "A SPORTS - AQ",
@@ -1042,7 +1004,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=71da734ec6840882af5b8ad6243fc4260820aa1b-e6-1798338608-1798284608"
+          "stream_url": "http://193.47.62.41/hls/KFFFAAAA.m3u8"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -2725,6 +2687,40 @@
       ],
       "isHot": false,
       "id": "evt_6bee4b811d85"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "26/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b4ed1595ad98"
     }
   ]
 }
