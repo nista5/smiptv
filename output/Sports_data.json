@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:15:38 AM 26-12-2026",
+  "last_update_time": "12:45:25 AM 26-12-2026",
   "total_matches": 77,
-  "live_match": 3,
-  "upcoming_match": 60,
+  "live_match": 5,
+  "upcoming_match": 58,
   "ended_match": 0,
   "matches": [
     {
@@ -158,7 +158,7 @@
       "id": "evt_3cbd1b8727b9"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "SmackDown vs SmackDown",
       "eventInfo": {
@@ -209,7 +209,7 @@
       "id": "evt_1ff37acdb8e2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "eventInfo": {
