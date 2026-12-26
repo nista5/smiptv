@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:45:25 AM 26-12-2026",
+  "last_update_time": "10:15:44 AM 26-12-2026",
   "total_matches": 83,
-  "live_match": 8,
-  "upcoming_match": 55,
+  "live_match": 9,
+  "upcoming_match": 54,
   "ended_match": 0,
   "matches": [
     {
@@ -60,10 +60,6 @@
           "channel_name": "WILLOW - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd",
           "drm_key": "be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
         },
         {
           "channel_name": "WILLOW S2 - AQ",
@@ -277,7 +273,7 @@
       "id": "evt_6bee4b811d85"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Perth Scorchers vs Melbourne Stars",
       "eventInfo": {
