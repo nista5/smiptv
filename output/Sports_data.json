@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:00:37 AM 26-12-2026",
-  "total_matches": 83,
-  "live_match": 8,
-  "upcoming_match": 54,
+  "last_update_time": "11:15:26 AM 26-12-2026",
+  "total_matches": 82,
+  "live_match": 7,
+  "upcoming_match": 58,
   "ended_match": 0,
   "matches": [
     {
@@ -108,29 +108,6 @@
       ],
       "isHot": false,
       "id": "evt_6426d24dcffd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hong Kong Eastern Long Lions vs Taoyuan Pilots",
-      "eventInfo": {
-        "teamA": "Hong Kong Eastern Long Lions",
-        "teamB": "Taoyuan Pilots",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/411504/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "26/12/2026 02:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0838531207c3"
     },
     {
       "status": "LIVE",
@@ -254,13 +231,13 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "drm_key": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
+          "drm_key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
         },
         {
           "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "channel_name": "AUSTRALIA TV AQ",
@@ -272,12 +249,12 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "drm_key": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
+          "drm_key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
         },
         {
           "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
         },
         {
           "channel_name": "EUROSPORT EN AQ",
@@ -302,6 +279,40 @@
       ],
       "isHot": false,
       "id": "evt_5333b1ee2ccf"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "26/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b4ed1595ad98"
     },
     {
       "status": "UPCOMING",
@@ -1501,6 +1512,126 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "DYNAMITE vs DYNAMITE",
+      "eventInfo": {
+        "teamA": "DYNAMITE",
+        "teamB": "DYNAMITE",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "eventName": "AEW Dynamite",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "startTime": "31/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "channel_name": "WWE LIVE FHD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
+        },
+        {
+          "channel_name": "FOX SPORTS ES AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "drm_key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
+        },
+        {
+          "channel_name": "EUROSPORT - AQ",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        },
+        {
+          "channel_name": "AEW TV AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "drm_key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8ad6a8072866"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Mixed Martial Arts",
+      "event_name": "ONE vs ONE",
+      "eventInfo": {
+        "teamA": "ONE",
+        "teamB": "ONE",
+        "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "teamBFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "eventName": "ONE FRIDAY FIGHTS 184",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",
+        "startTime": "01/01/2027 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "ONE PPV - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
+          "drm_key": "308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
+        },
+        {
+          "channel_name": "ONE FIGHT - AQ",
+          "stream_url": "https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8"
+        },
+        {
+          "channel_name": "BEIN SPORTS AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8f6584e3db72"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "SmackDown vs SmackDown",
+      "eventInfo": {
+        "teamA": "SmackDown",
+        "teamB": "SmackDown",
+        "teamAFlag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
+        "teamBFlag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
+        "eventName": "Friday Night SmackDown",
+        "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
+        "startTime": "02/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WWE LIVE FHD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
+        },
+        {
+          "channel_name": "NETFLIX FHD",
+          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
+        },
+        {
+          "channel_name": "SMACKDOWN HD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
+        },
+        {
+          "channel_name": "NETFLIX HD",
+          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8"
+        },
+        {
+          "channel_name": "SMACKDOWN SD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
+        },
+        {
+          "channel_name": "NETFLIX SD",
+          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8"
+        },
+        {
+          "channel_name": "SM IPTV HD",
+          "stream_url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ff37acdb8e2"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Akcel United Kabul vs Kandahar Warriors",
       "eventInfo": {
@@ -2255,48 +2386,6 @@
     },
     {
       "status": "FINISHED",
-      "Category": "WWE",
-      "event_name": "DYNAMITE vs DYNAMITE",
-      "eventInfo": {
-        "teamA": "DYNAMITE",
-        "teamB": "DYNAMITE",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "eventName": "AEW Dynamite",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "startTime": "24/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
-        },
-        {
-          "channel_name": "WWE LIVE FHD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
-        },
-        {
-          "channel_name": "FOX SPORTS ES AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "drm_key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
-        },
-        {
-          "channel_name": "EUROSPORT - AQ",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        },
-        {
-          "channel_name": "AEW TV AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
-          "drm_key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8ad6a8072866"
-    },
-    {
-      "status": "FINISHED",
       "Category": "Boxing",
       "event_name": "Jack Paul vs Cedric Doumbe",
       "eventInfo": {
@@ -2328,38 +2417,6 @@
       ],
       "isHot": false,
       "id": "evt_cf1a3ad985ad"
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Mixed Martial Arts",
-      "event_name": "ONE vs ONE",
-      "eventInfo": {
-        "teamA": "ONE",
-        "teamB": "ONE",
-        "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "teamBFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "eventName": "ONE FRIDAY FIGHTS 184",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",
-        "startTime": "25/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "ONE PPV - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
-          "drm_key": "308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
-        },
-        {
-          "channel_name": "ONE FIGHT - AQ",
-          "stream_url": "https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8"
-        },
-        {
-          "channel_name": "BEIN SPORTS AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8f6584e3db72"
     },
     {
       "status": "FINISHED",
@@ -2526,52 +2583,6 @@
     },
     {
       "status": "FINISHED",
-      "Category": "WWE",
-      "event_name": "SmackDown vs SmackDown",
-      "eventInfo": {
-        "teamA": "SmackDown",
-        "teamB": "SmackDown",
-        "teamAFlag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
-        "teamBFlag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
-        "eventName": "Friday Night SmackDown",
-        "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
-        "startTime": "26/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WWE LIVE FHD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX FHD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-        },
-        {
-          "channel_name": "SMACKDOWN HD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX HD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8"
-        },
-        {
-          "channel_name": "SMACKDOWN SD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
-        },
-        {
-          "channel_name": "NETFLIX SD",
-          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8"
-        },
-        {
-          "channel_name": "SM IPTV HD",
-          "stream_url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1ff37acdb8e2"
-    },
-    {
-      "status": "FINISHED",
       "Category": "Basketball",
       "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "eventInfo": {
@@ -2731,40 +2742,6 @@
       ],
       "isHot": false,
       "id": "evt_2399ca513d28"
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
-      "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "26/12/2026 12:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b4ed1595ad98"
     }
   ]
 }
