@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:37 AM 26-12-2026",
+  "last_update_time": "07:15:28 AM 26-12-2026",
   "total_matches": 82,
-  "live_match": 2,
-  "upcoming_match": 60,
+  "live_match": 3,
+  "upcoming_match": 59,
   "ended_match": 0,
   "matches": [
     {
@@ -85,7 +85,7 @@
       "id": "evt_b4ed1595ad98"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Sydney Sixers vs Brisbane Heat",
       "eventInfo": {
