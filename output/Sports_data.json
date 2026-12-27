@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:54 PM 27-12-2026",
+  "last_update_time": "10:45:26 PM 27-12-2026",
   "total_matches": 62,
-  "live_match": 8,
-  "upcoming_match": 45,
+  "live_match": 15,
+  "upcoming_match": 38,
   "ended_match": 0,
   "matches": [
     {
@@ -280,7 +280,7 @@
       "id": "evt_99b1a0df7ce6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic vs Milwaukee Bucks",
       "eventInfo": {
@@ -310,7 +310,7 @@
       "id": "evt_2d9861be3cd8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Sacramento Kings vs Utah Jazz",
       "eventInfo": {
@@ -336,7 +336,7 @@
       "id": "evt_8e7e43e9618b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cleveland Cavaliers vs Washington Wizards",
       "eventInfo": {
@@ -351,14 +351,14 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=d5c89997bd8d6af5ba270dc70e7c5ee424d86081-27-1798444810-1798390810"
+          "stream_url": "https://mycelgrid.s3.eu-north-1.amazonaws.com/cavaliers.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_e67850177be8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New York Knicks vs Brooklyn Nets",
       "eventInfo": {
@@ -384,7 +384,7 @@
       "id": "evt_1ac4d568e78e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Miami Heat vs Charlotte Hornets",
       "eventInfo": {
@@ -410,7 +410,7 @@
       "id": "evt_500da93a8859"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Columbus Blue Jackets vs Edmonton Oilers",
       "eventInfo": {
@@ -430,14 +430,14 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://ym9yzq.fubo18.com/disney13/mono.m3u8?token=4d4ab4c390b2c320d818ae45622febfd7862173a-3a-1798427713-1798409713"
         }
       ],
       "isHot": false,
       "id": "evt_31c71aae924a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Switzerland U20 vs Norway U20",
       "eventInfo": {
