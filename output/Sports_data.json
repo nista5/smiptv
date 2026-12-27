@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:34 AM 27-12-2026",
+  "last_update_time": "02:45:27 AM 27-12-2026",
   "total_matches": 81,
-  "live_match": 15,
-  "upcoming_match": 35,
+  "live_match": 18,
+  "upcoming_match": 32,
   "ended_match": 0,
   "matches": [
     {
@@ -508,7 +508,7 @@
       "id": "evt_4bbbd8036f5d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Los Angeles Kings vs Utah Mammoth",
       "eventInfo": {
@@ -530,7 +530,7 @@
       "id": "evt_2f8d5207eb81"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Calgary Flames vs Vancouver Canucks",
       "eventInfo": {
@@ -552,7 +552,7 @@
       "id": "evt_47ac73f5da6e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "San Jose Sharks vs Vegas Golden Knights",
       "eventInfo": {
