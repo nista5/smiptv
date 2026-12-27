@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:33 PM 27-12-2026",
-  "total_matches": 74,
-  "live_match": 8,
-  "upcoming_match": 48,
+  "last_update_time": "06:45:28 PM 27-12-2026",
+  "total_matches": 73,
+  "live_match": 10,
+  "upcoming_match": 47,
   "ended_match": 0,
   "matches": [
     {
@@ -31,6 +31,11 @@
           "channel_name": "TSN",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
           "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
+        },
+        {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
+          "drm_key": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2"
         },
         {
           "channel_name": "SM IPTV LIVE",
@@ -79,6 +84,11 @@
           "channel_name": "TSN",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd",
+          "drm_key": "798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec"
         },
         {
           "channel_name": "SKY",
@@ -133,14 +143,19 @@
           "drm_key": "6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e"
         },
         {
-          "channel_name": "NOVA",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd",
+          "drm_key": "e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb"
         },
         {
           "channel_name": "FOX STATION FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd",
           "drm_key": "b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834"
+        },
+        {
+          "channel_name": "NOVA",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         },
         {
           "channel_name": "SM IPTV",
@@ -186,6 +201,11 @@
           "drm_key": "b089235f64a17017cca8cf32d83f070a:94fe146490d5a144e9be26ad7591feb5"
         },
         {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd",
+          "drm_key": "e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b"
+        },
+        {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63484/load-playlist"
         },
@@ -227,6 +247,11 @@
           "channel_name": "NFL GAMEPASS (Multi-Audio)",
           "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd",
           "drm_key": "b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb"
+        },
+        {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
+          "drm_key": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a"
         },
         {
           "channel_name": "SM IPTV Live",
@@ -272,6 +297,11 @@
           "drm_key": "3cf31d39c064af36f751169ca7ea152e:4db5e454322371065ef3787597ad46d1"
         },
         {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k6vkvkrlcj/out/v1/874b37b03c734d2ab674f14d9d613cbd/cenc.mpd",
+          "drm_key": "3d8187b5fe7f1a864c94c7eb05c3cb1c:90232bf60ac487361e0ac66dc0361728"
+        },
+        {
           "channel_name": "CBS STATION FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd",
           "drm_key": "a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48"
@@ -315,7 +345,7 @@
       },
       "streams": [
         {
-          "channel_name": "TSN+",
+          "channel_name": "TSN SPORTS AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
         }
@@ -350,7 +380,49 @@
       "id": "evt_cbc3672724e0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "Category": "Darts",
+      "event_name": "Darts vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "28/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN EN AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd",
+          "drm_key": "e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37"
+        },
+        {
+          "channel_name": "DAZN DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd",
+          "drm_key": "bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_cec275d186cf"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Crystal Palace vs Arsenal",
       "eventInfo": {
@@ -364,8 +436,22 @@
       },
       "streams": [
         {
+          "channel_name": "Sky PL DE - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+        },
+        {
+          "channel_name": "Sky Top Event- AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SKY SPORTS PL - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055"
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63493\\/load-playlist-multi"
         }
       ],
       "isHot": false,
@@ -387,7 +473,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.44/hls/JRRR.m3u8"
         }
       ],
       "isHot": false,
@@ -2106,7 +2192,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798379841-0-0-9a66aba57400e0dfa5f7fd18253cce10&token=6eded84ce93cd6c1&device=4&platform=rrty"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -2123,48 +2209,6 @@
       ],
       "isHot": false,
       "id": "evt_da3bc2da93e5"
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Darts",
-      "event_name": "Darts vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "27/12/2026 06:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN EN AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd",
-          "drm_key": "e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37"
-        },
-        {
-          "channel_name": "DAZN DE AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd",
-          "drm_key": "bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_cec275d186cf"
     },
     {
       "status": "FINISHED",
@@ -2192,33 +2236,6 @@
       ],
       "isHot": false,
       "id": "evt_65217d5d1cd5"
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Cesena vs Pisa",
-      "eventInfo": {
-        "teamA": "Cesena",
-        "teamB": "Pisa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2742/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2737/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "27/12/2026 10:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LAB IT AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd",
-          "drm_key": "23f83b085d7818b8c694d0d6d2e03012:24007fe63eda8b13c7aa55b5a2868184"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/JNNNNAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ee09baeda933"
     },
     {
       "status": "FINISHED",
