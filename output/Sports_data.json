@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:31 AM 27-12-2026",
+  "last_update_time": "11:45:28 AM 27-12-2026",
   "total_matches": 87,
-  "live_match": 4,
-  "upcoming_match": 76,
+  "live_match": 5,
+  "upcoming_match": 75,
   "ended_match": 0,
   "matches": [
     {
@@ -159,7 +159,11 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.44/hls/LTTTAAAA.m3u8"
         }
       ],
@@ -167,7 +171,7 @@
       "id": "evt_cd27565b4591"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Heart of Midlothian vs Hibernian",
       "eventInfo": {
