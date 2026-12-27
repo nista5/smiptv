@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:32 AM 27-12-2026",
+  "last_update_time": "09:45:28 AM 27-12-2026",
   "total_matches": 87,
   "live_match": 4,
   "upcoming_match": 77,
@@ -247,28 +247,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Benetton Treviso vs Zebre Rugby",
-      "eventInfo": {
-        "teamA": "Benetton Treviso",
-        "teamB": "Zebre Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "27/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0dc88016283a"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "India vs Sri Lanka",
       "eventInfo": {
@@ -352,6 +330,28 @@
       ],
       "isHot": false,
       "id": "evt_d2d0b434da41"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Benetton Treviso vs Zebre Rugby",
+      "eventInfo": {
+        "teamA": "Benetton Treviso",
+        "teamB": "Zebre Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "27/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0dc88016283a"
     },
     {
       "status": "UPCOMING",
