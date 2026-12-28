@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:40 AM 28-12-2026",
+  "last_update_time": "01:15:25 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 18,
-  "upcoming_match": 30,
+  "live_match": 21,
+  "upcoming_match": 27,
   "ended_match": 0,
   "matches": [
     {
@@ -505,7 +505,7 @@
       "id": "evt_dd463135b31a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Dallas Cowboys vs Jacksonville Jaguars",
       "eventInfo": {
@@ -547,7 +547,7 @@
       "id": "evt_2c4bc66c8409"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Golden State Warriors vs Minnesota Timberwolves",
       "eventInfo": {
@@ -573,7 +573,7 @@
       "id": "evt_82876ca9523b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Germany U20 vs Finland U20",
       "eventInfo": {
