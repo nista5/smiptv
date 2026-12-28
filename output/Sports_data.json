@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:30:34 PM 28-12-2026",
+  "last_update_time": "11:45:25 PM 28-12-2026",
   "total_matches": 96,
-  "live_match": 4,
-  "upcoming_match": 83,
+  "live_match": 9,
+  "upcoming_match": 78,
   "ended_match": 0,
   "matches": [
     {
@@ -141,7 +141,7 @@
       "id": "evt_9ea2e395b25c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Carolina Hurricanes vs Tampa Bay Lightning",
       "eventInfo": {
@@ -158,7 +158,7 @@
       "id": "evt_8c8cc22b85d4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Winnipeg Jets vs San Jose Sharks",
       "eventInfo": {
@@ -173,14 +173,14 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_505f90a60ced"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Florida Panthers vs Nashville Predators",
       "eventInfo": {
@@ -195,14 +195,14 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_c8c5d04ea3e1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Buffalo Sabres vs Detroit Red Wings",
       "eventInfo": {
@@ -217,14 +217,14 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_35bb04e80b32"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Washington Capitals vs Edmonton Oilers",
       "eventInfo": {
@@ -312,7 +312,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba1/mono.m3u8?token=094039c1f37e813ddf82b5ecad10c5abc719e6cd-c3-1798506905-1798488905"
+          "stream_url": "http://193.47.62.44/hls/KKKKfA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
@@ -430,7 +430,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=0a0b632403751929c16a6a70b0e1d71507309b72-7a-1798506905-1798488905"
+          "stream_url": "http://193.47.62.44/hls/KKKKfAA.m3u8"
         },
         {
           "channel_name": "HD SERVER",
