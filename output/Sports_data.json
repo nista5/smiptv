@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:37 PM 28-12-2026",
+  "last_update_time": "09:45:29 PM 28-12-2026",
   "total_matches": 96,
-  "live_match": 6,
-  "upcoming_match": 85,
+  "live_match": 7,
+  "upcoming_match": 84,
   "ended_match": 0,
   "matches": [
     {
@@ -216,13 +216,21 @@
           "channel_name": "SPORTDIGITAL DE AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
           "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel4.flv"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/DNNNAA.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_b8c522aecf09"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Arizona Wildcats vs Duke Blue Devils",
       "eventInfo": {
