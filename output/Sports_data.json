@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:30:35 PM 28-12-2026",
+  "last_update_time": "10:45:26 PM 28-12-2026",
   "total_matches": 96,
-  "live_match": 7,
-  "upcoming_match": 84,
+  "live_match": 8,
+  "upcoming_match": 83,
   "ended_match": 0,
   "matches": [
     {
@@ -252,7 +252,7 @@
       "id": "evt_b1212fccb63a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Canada U20 vs Latvia U20",
       "eventInfo": {
