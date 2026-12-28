@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:33 AM 28-12-2026",
+  "last_update_time": "07:45:28 AM 28-12-2026",
   "total_matches": 83,
-  "live_match": 1,
-  "upcoming_match": 73,
+  "live_match": 3,
+  "upcoming_match": 71,
   "ended_match": 0,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_b4ed1595ad98"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa vs England",
       "eventInfo": {
@@ -96,7 +96,7 @@
       "id": "evt_6426d24dcffd"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sydney FC vs Macarthur FC",
       "eventInfo": {
