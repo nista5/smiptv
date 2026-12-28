@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:33 AM 28-12-2026",
+  "last_update_time": "03:45:25 AM 28-12-2026",
   "total_matches": 57,
   "live_match": 13,
   "upcoming_match": 25,
@@ -43,7 +43,7 @@
           "stream_url": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=8554eb1e2a5faef9a71025e87ee6fc72&wsABSTime=1798439823"
         },
         {
-          "channel_name": "SM IPTV Live",
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/ZZZZAA.m3u8"
         }
       ],
@@ -1923,7 +1923,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/ZZZZA.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=dcca29026ffc927ce2e02e897185419f6770e954-23-1798464611-1798410611"
         },
         {
           "channel_name": "HD SERVER",
@@ -1953,7 +1953,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/IIIIA.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63509/load-playlist"
         },
         {
           "channel_name": "HD SERVER",
@@ -1979,7 +1979,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/ZZZZ.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63508/load-playlist"
         }
       ],
       "isHot": false,
@@ -2001,7 +2001,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.59/hls/SSSS.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=d568f40ad29a6671656f0fa845d9c24f6d04ddc1-9f-1798464610-1798410610"
         },
         {
           "channel_name": "HD SERVER",
@@ -2027,7 +2027,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/IIII.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=206b451a6c528eafb6198948006b63c25cff7c25-67-1798464608-1798410608"
         },
         {
           "channel_name": "HD SERVER",
