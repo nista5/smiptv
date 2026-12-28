@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:52 PM 28-12-2026",
+  "last_update_time": "10:15:27 PM 28-12-2026",
   "total_matches": 96,
   "live_match": 7,
   "upcoming_match": 84,
@@ -245,7 +245,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1"
         }
       ],
       "isHot": false,
@@ -483,10 +483,6 @@
         {
           "channel_name": "SM IPTV",
           "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM BK",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
