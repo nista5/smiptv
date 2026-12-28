@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:37 AM 28-12-2026",
-  "total_matches": 83,
-  "live_match": 3,
-  "upcoming_match": 71,
+  "last_update_time": "08:15:27 AM 28-12-2026",
+  "total_matches": 86,
+  "live_match": 4,
+  "upcoming_match": 73,
   "ended_match": 0,
   "matches": [
     {
@@ -57,11 +57,6 @@
       },
       "streams": [
         {
-          "channel_name": "WILLOW AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "drm_key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
           "channel_name": "FANCODE - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
@@ -78,18 +73,6 @@
         {
           "channel_name": "EUROSPORT EN AQ",
           "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/QAQAQAAAAAa.m3u8"
-        },
-        {
-          "channel_name": "FANCODE AQ (IND)",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8"
         }
       ],
       "isHot": false,
@@ -119,7 +102,7 @@
       "id": "evt_7e9f5e0a178e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Brisbane Heat vs Adelaide Strikers",
       "eventInfo": {
@@ -799,6 +782,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Hapoel Tel-Aviv vs Maccabi Tel Aviv",
+      "eventInfo": {
+        "teamA": "Hapoel Tel-Aviv",
+        "teamB": "Maccabi Tel Aviv",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6655/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "30/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_08524dda6192"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Tottenham Hotspur vs Brighton & Hove Albion",
       "eventInfo": {
@@ -840,6 +845,28 @@
       ],
       "isHot": false,
       "id": "evt_fb6f873fc9f0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Kosner Baskonia vs Valencia Basket",
+      "eventInfo": {
+        "teamA": "Kosner Baskonia",
+        "teamB": "Valencia Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3553/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3545/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "30/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e62b1b52f4b6"
     },
     {
       "status": "UPCOMING",
@@ -1060,6 +1087,28 @@
       ],
       "isHot": false,
       "id": "evt_7e03c59e728b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Real Madrid vs BC Dubai",
+      "eventInfo": {
+        "teamA": "Real Madrid",
+        "teamB": "BC Dubai",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/526165/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "30/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4c42264b349a"
     },
     {
       "status": "UPCOMING",
