@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:46 PM 28-12-2026",
+  "last_update_time": "09:15:39 PM 28-12-2026",
   "total_matches": 96,
   "live_match": 6,
   "upcoming_match": 85,
@@ -59,8 +59,8 @@
         },
         {
           "channel_name": "DAZN DE AQ",
-          "stream_url": "https://fuckyoSportzxxx@otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
-          "drm_key": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d457188"
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
+          "drm_key": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d45718"
         },
         {
           "channel_name": "SPORT 1 DE AQ",
@@ -289,12 +289,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "29/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8c8cc22b85d4"
     },
@@ -453,7 +448,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba1/mono.m3u8?token=52746ed0c774de9dd187a25d3763a66e1f6eb5af-8e-1798487105-1798469105"
+          "stream_url": "https://khala.futvivosk.com:443/nba1/mono.m3u8?token=094039c1f37e813ddf82b5ecad10c5abc719e6cd-c3-1798506905-1798488905"
         },
         {
           "channel_name": "HD SERVER",
@@ -575,7 +570,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=76c79e7bdc54931455ef5fe9bb17680e10009708-a3-1798487105-1798469105"
+          "stream_url": "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=0a0b632403751929c16a6a70b0e1d71507309b72-7a-1798506905-1798488905"
         },
         {
           "channel_name": "HD SERVER",
