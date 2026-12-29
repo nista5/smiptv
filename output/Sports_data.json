@@ -2,47 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:33 AM 29-12-2026",
+  "last_update_time": "06:45:28 AM 29-12-2026",
   "total_matches": 86,
-  "live_match": 3,
+  "live_match": 2,
   "upcoming_match": 71,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Vancouver Canucks vs Los Angeles Kings",
-      "eventInfo": {
-        "teamA": "Vancouver Canucks",
-        "teamB": "Los Angeles Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "29/12/2026 08:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63589\\/load-playlist"
-        },
-        {
-          "channel_name": "AQ",
-          "stream_url": "https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63589/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6c3b755e4b42"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -2392,6 +2357,41 @@
       ],
       "isHot": false,
       "id": "evt_ffef2bfab1d5"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Vancouver Canucks vs Los Angeles Kings",
+      "eventInfo": {
+        "teamA": "Vancouver Canucks",
+        "teamB": "Los Angeles Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "29/12/2026 08:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63589\\/load-playlist"
+        },
+        {
+          "channel_name": "AQ",
+          "stream_url": "https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63589/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6c3b755e4b42"
     }
   ]
 }
