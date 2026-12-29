@@ -2,54 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:38 AM 29-12-2026",
+  "last_update_time": "06:15:27 AM 29-12-2026",
   "total_matches": 86,
   "live_match": 3,
-  "upcoming_match": 72,
+  "upcoming_match": 71,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Phoenix Suns vs Golden State Warriors",
-      "eventInfo": {
-        "teamA": "Phoenix Suns",
-        "teamB": "Golden State Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "29/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SUNS CAM. FHD",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?"
-        },
-        {
-          "channel_name": "WARRIORS CAM. FHD",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/KKKKfAA.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ffef2bfab1d5"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -123,7 +81,7 @@
       "id": "evt_5da26a412f10"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 vs D3 Trophy T20",
       "eventInfo": {
@@ -2392,6 +2350,48 @@
       ],
       "isHot": false,
       "id": "evt_a7cf64d81910"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns vs Golden State Warriors",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Golden State Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "29/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SUNS CAM. FHD",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/default/hls-clear/playlist.m3u8?"
+        },
+        {
+          "channel_name": "WARRIORS CAM. FHD",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8?"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.44/hls/KKKKfAA.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ffef2bfab1d5"
     }
   ]
 }
