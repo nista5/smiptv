@@ -2,34 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:41 AM 29-12-2026",
+  "last_update_time": "02:15:32 AM 29-12-2026",
   "total_matches": 96,
   "live_match": 13,
-  "upcoming_match": 72,
+  "upcoming_match": 71,
   "ended_match": 0,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Arizona Wildcats vs Duke Blue Devils",
-      "eventInfo": {
-        "teamA": "Arizona Wildcats",
-        "teamB": "Duke Blue Devils",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "29/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b1212fccb63a"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -368,7 +346,7 @@
       "id": "evt_ffef2bfab1d5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Vancouver Canucks vs Los Angeles Kings",
       "eventInfo": {
@@ -2606,6 +2584,28 @@
       ],
       "isHot": false,
       "id": "evt_b8c522aecf09"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Arizona Wildcats vs Duke Blue Devils",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "Duke Blue Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "29/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b1212fccb63a"
     }
   ]
 }
