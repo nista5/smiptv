@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:43 PM 29-12-2026",
-  "total_matches": 95,
-  "live_match": 25,
+  "last_update_time": "09:15:28 PM 29-12-2026",
+  "total_matches": 94,
+  "live_match": 24,
   "upcoming_match": 57,
   "ended_match": 0,
   "matches": [
@@ -86,40 +86,6 @@
       ],
       "isHot": false,
       "id": "evt_8c7f376c4a9b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Casa Pia vs Famalicão",
-      "eventInfo": {
-        "teamA": "Casa Pia",
-        "teamB": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "30/12/2026 12:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel3.flv"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce135b00c5d6&txTime=6B34118D"
-        },
-        {
-          "channel_name": "HD STREAM [BK]",
-          "stream_url": "https://live2.zktsva.app/live/303098.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FRRRAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e3fb8cc106e8"
     },
     {
       "status": "LIVE",
