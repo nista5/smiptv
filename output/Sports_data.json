@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:30:36 PM 29-12-2026",
+  "last_update_time": "02:45:28 PM 29-12-2026",
   "total_matches": 98,
-  "live_match": 4,
-  "upcoming_match": 88,
+  "live_match": 6,
+  "upcoming_match": 86,
   "ended_match": 0,
   "matches": [
     {
@@ -23,20 +23,16 @@
       },
       "streams": [
         {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
+        },
+        {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         },
         {
           "channel_name": "T SPORTS HD",
           "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8"
         }
       ],
       "isHot": false,
@@ -141,7 +137,7 @@
       "id": "evt_c214abed249d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Tala'ea El-Gaish vs Cleopatra FC",
       "eventInfo": {
@@ -163,7 +159,7 @@
       "id": "evt_24332419806d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Wadi Degla vs Asyut Petroleum",
       "eventInfo": {
