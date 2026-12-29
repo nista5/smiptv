@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:40 AM 29-12-2026",
+  "last_update_time": "03:15:40 AM 29-12-2026",
   "total_matches": 91,
-  "live_match": 12,
-  "upcoming_match": 73,
+  "live_match": 13,
+  "upcoming_match": 72,
   "ended_match": 0,
   "matches": [
     {
@@ -472,7 +472,7 @@
       "id": "evt_6c3b755e4b42"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Denver Nuggets vs Minnesota Timberwolves",
       "eventInfo": {
