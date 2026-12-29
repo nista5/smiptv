@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:36 PM 29-12-2026",
+  "last_update_time": "03:45:30 PM 29-12-2026",
   "total_matches": 102,
-  "live_match": 6,
-  "upcoming_match": 91,
+  "live_match": 10,
+  "upcoming_match": 87,
   "ended_match": 0,
   "matches": [
     {
@@ -193,7 +193,7 @@
       "id": "evt_8a179f26e86c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Wahda FC vs Al-Jazira",
       "eventInfo": {
@@ -215,7 +215,7 @@
       "id": "evt_2e7d6a6fe3f4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Khor Fakkan vs Al-Ittihad Kalba",
       "eventInfo": {
@@ -245,7 +245,7 @@
       "id": "evt_888163bed8b5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ain vs Ajman",
       "eventInfo": {
@@ -267,7 +267,7 @@
       "id": "evt_67ecfb038483"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Women vs India Women",
       "eventInfo": {
