@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:15:32 PM 30-12-2026",
+  "last_update_time": "09:30:34 PM 30-12-2026",
   "total_matches": 43,
   "live_match": 12,
   "upcoming_match": 23,
@@ -982,6 +982,10 @@
         {
           "channel_name": "NBA FHD (2)",
           "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
+        },
+        {
+          "channel_name": "5Sport FHD",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -1033,8 +1037,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "5Sport LIVE",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -1085,6 +1089,14 @@
         {
           "channel_name": "NBA FHD (2)",
           "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
+        },
+        {
+          "channel_name": "5Sport FHD",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "5Sport 4K",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8"
         }
       ],
       "isHot": false,
