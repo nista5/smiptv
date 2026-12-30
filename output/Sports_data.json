@@ -2,38 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:34 PM 30-12-2026",
+  "last_update_time": "04:45:27 PM 30-12-2026",
   "total_matches": 45,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 33,
-  "ended_match": 8,
+  "ended_match": 9,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "D3 T20 vs D3 T20",
-      "eventInfo": {
-        "teamA": "D3 T20",
-        "teamB": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "eventName": "D3 T20 Trophy",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "startTime": "30/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS SD",
-          "stream_url": "http://80.97.161.64/r/d3/master.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_64090e6e8695"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -1086,6 +1060,32 @@
       ],
       "isHot": false,
       "id": "evt_8f5061725661"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "D3 T20 vs D3 T20",
+      "eventInfo": {
+        "teamA": "D3 T20",
+        "teamB": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "eventName": "D3 T20 Trophy",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "startTime": "30/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS SD",
+          "stream_url": "http://80.97.161.64/r/d3/master.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_64090e6e8695"
     },
     {
       "status": "ENDED",
