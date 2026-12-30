@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:15:31 PM 30-12-2026",
+  "last_update_time": "07:30:34 PM 30-12-2026",
   "total_matches": 44,
-  "live_match": 11,
-  "upcoming_match": 26,
+  "live_match": 14,
+  "upcoming_match": 23,
   "ended_match": 7,
   "matches": [
     {
@@ -59,6 +59,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Aston Villa vs Liverpool",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "Liverpool",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_42c75030c588"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Coventry vs Brentford",
       "eventInfo": {
         "teamA": "Coventry",
@@ -71,8 +93,22 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "drm_key": "75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab"
+        },
+        {
+          "channel_name": "SKY SPORT PL FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63693/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/GGGGAA.m3u8"
         }
       ],
       "isHot": false,
@@ -93,8 +129,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63696/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/GGGGAAA.m3u8"
         }
       ],
       "isHot": false,
@@ -125,6 +165,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Estoril vs Alverca",
+      "eventInfo": {
+        "teamA": "Estoril",
+        "teamB": "Alverca",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4500/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "31/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5db0d21642f5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Fulham vs Arsenal",
       "eventInfo": {
         "teamA": "Fulham",
@@ -137,12 +199,42 @@
       },
       "streams": [
         {
+          "channel_name": "SKY SPORTS HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/GGGGAAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_45035b2fa202"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Ipswich vs Chelsea",
+      "eventInfo": {
+        "teamA": "Ipswich",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
           "channel_name": "Link 1",
           "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
-      "id": "evt_45035b2fa202"
+      "id": "evt_0ed6e469f1fa"
     },
     {
       "status": "LIVE",
@@ -181,8 +273,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63695/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/UUUUD.m3u8"
         }
       ],
       "isHot": false,
@@ -502,28 +598,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Aston Villa vs Liverpool",
-      "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "Liverpool",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "31/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_42c75030c588"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Central Coast vs Melbourne City",
       "eventInfo": {
         "teamA": "Central Coast",
@@ -542,50 +616,6 @@
       ],
       "isHot": false,
       "id": "evt_be0f3a2d0262"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Estoril vs Alverca",
-      "eventInfo": {
-        "teamA": "Estoril",
-        "teamB": "Alverca",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4500/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "31/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5db0d21642f5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Ipswich vs Chelsea",
-      "eventInfo": {
-        "teamA": "Ipswich",
-        "teamB": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "31/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0ed6e469f1fa"
     },
     {
       "status": "UPCOMING",
