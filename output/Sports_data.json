@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:41 AM 31-12-2026",
+  "last_update_time": "01:15:26 AM 31-12-2026",
   "total_matches": 43,
-  "live_match": 6,
-  "upcoming_match": 18,
+  "live_match": 8,
+  "upcoming_match": 16,
   "ended_match": 19,
   "matches": [
     {
@@ -93,6 +93,28 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Jazz vs Knick",
+      "eventInfo": {
+        "teamA": "Jazz",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e4590299cef6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Pistons vs Pelican",
       "eventInfo": {
         "teamA": "Pistons",
@@ -152,6 +174,28 @@
       ],
       "isHot": false,
       "id": "evt_40308d1b8511"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Suns vs 76er",
+      "eventInfo": {
+        "teamA": "Suns",
+        "teamB": "76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "5Sport LIVE",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_abf29f81e329"
     },
     {
       "status": "LIVE",
@@ -509,28 +553,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Jazz vs Knick",
-      "eventInfo": {
-        "teamA": "Jazz",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e4590299cef6"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsport",
       "event_name": "MotoGP vs MotoGP",
       "eventInfo": {
@@ -634,28 +656,6 @@
       ],
       "isHot": false,
       "id": "evt_a21b10ab40cc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Suns vs 76er",
-      "eventInfo": {
-        "teamA": "Suns",
-        "teamB": "76ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "5Sport LIVE",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_abf29f81e329"
     },
     {
       "status": "UPCOMING",
