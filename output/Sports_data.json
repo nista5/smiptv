@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:15:27 PM 31-12-2026",
+  "last_update_time": "05:30:32 PM 31-12-2026",
   "total_matches": 70,
   "live_match": 5,
   "upcoming_match": 54,
@@ -127,8 +127,17 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
+          "channel_name": "CFB HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63750/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "CFB (2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist.m3u8"
         }
       ],
       "isHot": false,
@@ -1211,8 +1220,9 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
         }
       ],
       "isHot": false,
