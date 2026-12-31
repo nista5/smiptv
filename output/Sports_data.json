@@ -2,40 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:15:30 PM 31-12-2026",
+  "last_update_time": "07:30:36 PM 31-12-2026",
   "total_matches": 69,
-  "live_match": 7,
+  "live_match": 6,
   "upcoming_match": 50,
-  "ended_match": 12,
+  "ended_match": 13,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Ittihad vs Al-Taawoun",
-      "eventInfo": {
-        "teamA": "Al-Ittihad",
-        "teamB": "Al-Taawoun",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "31/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        },
-        {
-          "channel_name": "FOX SOCCER+ HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_abc535d55b69"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -1651,6 +1623,34 @@
       ],
       "isHot": false,
       "id": "evt_12ac3de6ea26"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Ittihad vs Al-Taawoun",
+      "eventInfo": {
+        "teamA": "Al-Ittihad",
+        "teamB": "Al-Taawoun",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "FOX SOCCER+ HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "drm_key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_abc535d55b69"
     },
     {
       "status": "ENDED",
