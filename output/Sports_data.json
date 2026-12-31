@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:54 AM 31-12-2026",
+  "last_update_time": "02:15:46 AM 31-12-2026",
   "total_matches": 43,
-  "live_match": 8,
-  "upcoming_match": 16,
+  "live_match": 9,
+  "upcoming_match": 15,
   "ended_match": 19,
   "matches": [
     {
@@ -287,6 +287,53 @@
       ],
       "isHot": false,
       "id": "evt_46d80fa194ee"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Warriors vs Rocket",
+      "eventInfo": {
+        "teamA": "Warriors",
+        "teamB": "Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/9719745504/load-playlist"
+        },
+        {
+          "channel_name": "NBA TV FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
+          "drm_key": "84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
+        },
+        {
+          "channel_name": "NBA FHD (2)",
+          "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
+        },
+        {
+          "channel_name": "5Sport FHD",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "5Sport 4K",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_88aa7b671d87"
     },
     {
       "status": "UPCOMING",
@@ -724,53 +771,6 @@
       ],
       "isHot": false,
       "id": "evt_a21b10ab40cc"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Warriors vs Rocket",
-      "eventInfo": {
-        "teamA": "Warriors",
-        "teamB": "Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/9719745504/load-playlist"
-        },
-        {
-          "channel_name": "NBA TV FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "drm_key": "84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-        },
-        {
-          "channel_name": "NBA FHD (2)",
-          "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8"
-        },
-        {
-          "channel_name": "5Sport FHD",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
-        },
-        {
-          "channel_name": "5Sport 4K",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_88aa7b671d87"
     },
     {
       "status": "UPCOMING",
