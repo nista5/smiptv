@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:39 AM 31-12-2026",
+  "last_update_time": "03:15:35 AM 31-12-2026",
   "total_matches": 43,
-  "live_match": 9,
+  "live_match": 8,
   "upcoming_match": 15,
-  "ended_match": 19,
+  "ended_match": 20,
   "matches": [
     {
       "status": "LIVE",
@@ -131,40 +131,6 @@
       ],
       "isHot": false,
       "id": "evt_e4590299cef6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pistons vs Pelican",
-      "eventInfo": {
-        "teamA": "Pistons",
-        "teamB": "Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/1aaaeb3c-7090-4f81-83af-ea8093216c2f/master.m3u8"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63716/load-playlist"
-        },
-        {
-          "channel_name": "NBA (S-2)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63715/load-playlist"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_74af8c80d123"
     },
     {
       "status": "LIVE",
@@ -1573,6 +1539,40 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pistons vs Pelican",
+      "eventInfo": {
+        "teamA": "Pistons",
+        "teamB": "Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/1aaaeb3c-7090-4f81-83af-ea8093216c2f/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63716/load-playlist"
+        },
+        {
+          "channel_name": "NBA (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63715/load-playlist"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_74af8c80d123"
     },
     {
       "status": "ENDED",
