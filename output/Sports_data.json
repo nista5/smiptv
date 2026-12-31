@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:33 PM 31-12-2026",
+  "last_update_time": "03:45:27 PM 31-12-2026",
   "total_matches": 70,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 57,
-  "ended_match": 9,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -33,32 +33,6 @@
       ],
       "isHot": false,
       "id": "evt_64090e6e8695"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Ettifaq vs Al-Fayha",
-      "eventInfo": {
-        "teamA": "Al-Ettifaq",
-        "teamB": "Al-Fayha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "31/12/2026 07:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pull.niues.live/live/stream-327159_lsd.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_12ac3de6ea26"
     },
     {
       "status": "LIVE",
@@ -1637,6 +1611,32 @@
       ],
       "isHot": false,
       "id": "evt_83424e510a68"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pull.niues.live/live/stream-327159_lsd.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12ac3de6ea26"
     },
     {
       "status": "ENDED",
