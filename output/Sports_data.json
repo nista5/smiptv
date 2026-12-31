@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:15:25 AM 31-12-2026",
+  "last_update_time": "08:30:33 AM 31-12-2026",
   "total_matches": 70,
   "live_match": 4,
   "upcoming_match": 59,
@@ -50,8 +50,8 @@
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "drm_key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
         },
         {
           "channel_name": "FANCODE FHD",
@@ -60,8 +60,8 @@
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "drm_key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
         },
         {
           "channel_name": "PTV SPORTS HD",
@@ -77,7 +77,7 @@
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/55666.m3u8"
+          "stream_url": "http://193.47.62.55/hls/JJJJAA.m3u8"
         }
       ],
       "isHot": false,
