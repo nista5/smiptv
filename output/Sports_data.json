@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:54 PM 31-12-2026",
+  "last_update_time": "10:15:23 PM 31-12-2026",
   "total_matches": 69,
-  "live_match": 6,
-  "upcoming_match": 48,
+  "live_match": 7,
+  "upcoming_match": 47,
   "ended_match": 15,
   "matches": [
     {
@@ -23,8 +23,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.59/hls/SBBBA.m3u8"
         }
       ],
       "isHot": false,
@@ -77,12 +81,46 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/SBBB.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_07ceef718c87"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Kings vs Net",
+      "eventInfo": {
+        "teamA": "Kings",
+        "teamB": "Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 05:00:00 AM"
+      },
+      "streams": [
+        {
           "channel_name": "Link 1",
           "stream_url": "https://no.link"
         }
       ],
       "isHot": false,
-      "id": "evt_07ceef718c87"
+      "id": "evt_62856bc48e73"
     },
     {
       "status": "LIVE",
@@ -122,8 +160,16 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/SBBBAA.m3u8"
         }
       ],
       "isHot": false,
@@ -144,8 +190,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8"
         }
       ],
       "isHot": false,
@@ -1092,28 +1142,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Kings vs Net",
-      "eventInfo": {
-        "teamA": "Kings",
-        "teamB": "Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_62856bc48e73"
     },
     {
       "status": "UPCOMING",
