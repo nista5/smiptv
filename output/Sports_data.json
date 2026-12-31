@@ -2,7 +2,7 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:15:26 PM 31-12-2026",
+  "last_update_time": "01:30:40 PM 31-12-2026",
   "total_matches": 70,
   "live_match": 3,
   "upcoming_match": 58,
@@ -49,8 +49,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pull.niues.live/live/stream-327159_lsd.m3u8"
         }
       ],
       "isHot": false,
