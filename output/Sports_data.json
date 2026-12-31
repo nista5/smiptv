@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:15:25 PM 31-12-2026",
+  "last_update_time": "12:30:38 PM 31-12-2026",
   "total_matches": 70,
-  "live_match": 3,
-  "upcoming_match": 59,
+  "live_match": 4,
+  "upcoming_match": 58,
   "ended_match": 8,
   "matches": [
     {
@@ -82,6 +82,28 @@
       ],
       "isHot": false,
       "id": "evt_83424e510a68"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12ac3de6ea26"
     },
     {
       "status": "LIVE",
@@ -273,28 +295,6 @@
       ],
       "isHot": false,
       "id": "evt_b7cd25127fa5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Ettifaq vs Al-Fayha",
-      "eventInfo": {
-        "teamA": "Al-Ettifaq",
-        "teamB": "Al-Fayha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "31/12/2026 07:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_12ac3de6ea26"
     },
     {
       "status": "UPCOMING",
