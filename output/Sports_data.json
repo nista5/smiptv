@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:58 AM 01-01-2027",
+  "last_update_time": "04:15:27 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 7,
+  "live_match": 5,
   "upcoming_match": 41,
-  "ended_match": 21,
+  "ended_match": 23,
   "matches": [
     {
       "status": "LIVE",
@@ -138,32 +138,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Pelicans vs Laker",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/OPPPAAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c6bf6d02640d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Suns vs Knick",
       "eventInfo": {
         "teamA": "Suns",
@@ -199,32 +173,6 @@
       ],
       "isHot": false,
       "id": "evt_592513c09050"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Thunder vs Heat",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/OPPPAA.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34c5f316ba0b"
     },
     {
       "status": "UPCOMING",
@@ -1966,6 +1914,58 @@
       ],
       "isHot": false,
       "id": "evt_02d39b524fa1"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pelicans vs Laker",
+      "eventInfo": {
+        "teamA": "Pelicans",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/OPPPAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c6bf6d02640d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Thunder vs Heat",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/OPPPAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_34c5f316ba0b"
     },
     {
       "status": "ENDED",
