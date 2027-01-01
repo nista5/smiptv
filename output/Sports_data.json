@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:35 AM 01-01-2027",
+  "last_update_time": "02:15:24 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 7,
+  "live_match": 6,
   "upcoming_match": 42,
-  "ended_match": 20,
+  "ended_match": 21,
   "matches": [
     {
       "status": "LIVE",
@@ -85,36 +85,6 @@
       ],
       "isHot": false,
       "id": "evt_feef5606912f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Kings vs Net",
-      "eventInfo": {
-        "teamA": "Kings",
-        "teamB": "Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8"
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_62856bc48e73"
     },
     {
       "status": "LIVE",
@@ -1824,6 +1794,36 @@
       ],
       "isHot": false,
       "id": "evt_ba5f8ba0ef11"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Kings vs Net",
+      "eventInfo": {
+        "teamA": "Kings",
+        "teamB": "Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_62856bc48e73"
     },
     {
       "status": "ENDED",
