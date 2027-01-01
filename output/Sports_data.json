@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:41 AM 01-01-2027",
+  "last_update_time": "12:15:44 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 5,
-  "upcoming_match": 46,
-  "ended_match": 18,
+  "live_match": 6,
+  "upcoming_match": 44,
+  "ended_match": 19,
   "matches": [
     {
       "status": "LIVE",
@@ -55,8 +55,16 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8"
         }
       ],
       "isHot": false,
@@ -77,8 +85,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "CFB HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/J888.m3u8"
         }
       ],
       "isHot": false,
@@ -110,28 +122,54 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Timberwolves vs Nugget",
+      "event_name": "Pelicans vs Laker",
       "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamA": "Pelicans",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 03:00:00 AM"
+        "startTime": "01/01/2027 07:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8"
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/OPPPAAA.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_fb18a747d0a9"
+      "id": "evt_c6bf6d02640d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Thunder vs Heat",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/OPPPAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_34c5f316ba0b"
     },
     {
       "status": "UPCOMING",
@@ -1007,6 +1045,10 @@
         {
           "channel_name": "5Sport LIVE",
           "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8"
+        },
+        {
+          "channel_name": "NFL FHD",
+          "stream_url": "http://193.47.62.55/hls/NNNN.m3u8"
         }
       ],
       "isHot": false,
@@ -1152,28 +1194,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Laker",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c6bf6d02640d"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "SmackDown vs SmackDown",
       "eventInfo": {
@@ -1233,28 +1253,6 @@
       ],
       "isHot": false,
       "id": "evt_592513c09050"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Thunder vs Heat",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34c5f316ba0b"
     },
     {
       "status": "UPCOMING",
@@ -1959,6 +1957,32 @@
       ],
       "isHot": false,
       "id": "evt_02d39b524fa1"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Nugget",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fb18a747d0a9"
     },
     {
       "status": "ENDED",
