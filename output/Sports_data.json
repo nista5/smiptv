@@ -2,10 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "11:45:23 PM 31-12-2026",
+  "last_update_time": "12:00:41 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 4,
-  "upcoming_match": 47,
+  "live_match": 5,
+  "upcoming_match": 46,
   "ended_match": 18,
   "matches": [
     {
@@ -61,6 +61,28 @@
       ],
       "isHot": false,
       "id": "evt_62856bc48e73"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Missouri vs Baylor",
+      "eventInfo": {
+        "teamA": "Missouri",
+        "teamB": "Baylor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "01/01/2027 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5b96a8b76f64"
     },
     {
       "status": "LIVE",
@@ -1052,28 +1074,6 @@
       ],
       "isHot": false,
       "id": "evt_3732f052f625"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Missouri vs Baylor",
-      "eventInfo": {
-        "teamA": "Missouri",
-        "teamB": "Baylor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "01/01/2027 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5b96a8b76f64"
     },
     {
       "status": "UPCOMING",
