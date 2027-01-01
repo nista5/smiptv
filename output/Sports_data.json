@@ -2,11 +2,11 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "LiveZoneTV",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:31 AM 01-01-2027",
+  "last_update_time": "12:45:25 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 7,
+  "live_match": 6,
   "upcoming_match": 43,
-  "ended_match": 19,
+  "ended_match": 20,
   "matches": [
     {
       "status": "LIVE",
@@ -141,29 +141,6 @@
       ],
       "isHot": false,
       "id": "evt_5b96a8b76f64"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Ole Miss vs USC",
-      "eventInfo": {
-        "teamA": "Ole Miss",
-        "teamB": "USC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "01/01/2027 02:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7d16b5090dd4"
     },
     {
       "status": "LIVE",
@@ -1936,6 +1913,29 @@
       ],
       "isHot": false,
       "id": "evt_fee377b267c9"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Ole Miss vs USC",
+      "eventInfo": {
+        "teamA": "Ole Miss",
+        "teamB": "USC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "01/01/2027 02:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7d16b5090dd4"
     },
     {
       "status": "ENDED",
